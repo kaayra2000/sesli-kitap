@@ -326,9 +326,15 @@ class QwenHakem:
     def __init__(self, ad: str = "Qwen/Qwen2.5-Omni-7B"):
         import transformers
         nicem = transformers.BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                                                bnb_4bit_compute_dtype=torch.float16)
+                                                bnb_4bit_compute_dtype=torch.float16,
+                                                llm_int8_enable_fp32_cpu_offload=True)
+        # T4'te (16 GB) seslendirme modelleriyle birlikte sığmaz: boş GPU belleği kadarı GPU'ya, kalanı CPU'ya
+        bos = torch.cuda.mem_get_info()[0] / 2**30 if torch.cuda.is_available() else 0
+        bellek = {0: f"{max(1, int(bos - 1.5))}GiB", "cpu": "40GiB"}
+        log(f"Qwen yükleniyor: boş GPU {bos:.1f} GB, sınır {bellek}")
         model = transformers.Qwen2_5OmniForConditionalGeneration.from_pretrained(
-            ad, dtype=torch.float16, device_map="auto", enable_audio_output=False, quantization_config=nicem)
+            ad, dtype=torch.float16, device_map="auto", max_memory=bellek, enable_audio_output=False,
+            quantization_config=nicem)
         self.thinker = model.thinker.eval()
         self.proc = transformers.Qwen2_5OmniProcessor.from_pretrained(ad)
         self.rakam = [self.proc.tokenizer.encode(str(i), add_special_tokens=False)[0] for i in range(1, 6)]
