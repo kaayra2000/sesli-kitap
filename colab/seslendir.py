@@ -314,6 +314,38 @@ class Ses:
         return np.concatenate(parcalar)
 
 
+class QwenHakem:
+    """Qwen2.5-Omni 7B (4-bit NF4) doğallık hakemi: "ne kadar doğal?" sorusuna 1-5 rakamlarının olasılık ağırlıklı ortalaması.
+
+    2026-11-28 kulak testinde kullanıcı puanıyla uyum 0,62 (Audiobox PQ 0,41, UTMOS 0,16); deneyler/2026-11-28-olcum-yarisi.md.
+    Yalnız birden fazla aday olduğunda sıralamak için çağrılır; tek aday temizse hiç çalışmaz."""
+
+    SORU = ("Bu ses, «{metin}» metninin Türkçe seslendirmesi. Ne kadar doğal, insan okuması gibi? "
+            "1 çok yapay, 5 tamamen insan gibi. Yalnız bir rakam yaz.")
+
+    def __init__(self, ad: str = "Qwen/Qwen2.5-Omni-7B"):
+        import transformers
+        nicem = transformers.BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
+                                                bnb_4bit_compute_dtype=torch.float16)
+        model = transformers.Qwen2_5OmniForConditionalGeneration.from_pretrained(
+            ad, dtype=torch.float16, device_map="auto", enable_audio_output=False, quantization_config=nicem)
+        self.thinker = model.thinker.eval()
+        self.proc = transformers.Qwen2_5OmniProcessor.from_pretrained(ad)
+        self.rakam = [self.proc.tokenizer.encode(str(i), add_special_tokens=False)[0] for i in range(1, 6)]
+
+    @torch.inference_mode()
+    def puan(self, x: np.ndarray, sr: int, metin: str) -> float:
+        x16 = resample(x, sr, 16000)
+        mesaj = [{"role": "user", "content": [{"type": "audio", "audio": x16},
+                                              {"type": "text", "text": self.SORU.format(metin=metin)}]}]
+        sablon = self.proc.apply_chat_template(mesaj, add_generation_prompt=True, tokenize=False)
+        girdi = self.proc(text=sablon, audio=[x16], return_tensors="pt", padding=True,
+                          sampling_rate=16000).to(self.thinker.device)
+        son = self.thinker(**girdi).logits[0, -1].float()
+        olas = torch.softmax(son[self.rakam], -1).cpu().numpy()
+        return round(float((olas * np.arange(1, 6)).sum()), 3)
+
+
 class Hakem:
     def __init__(self, ayar: dict):
         from faster_whisper import WhisperModel
@@ -449,7 +481,8 @@ def anahtar(p: dict, ayar: dict) -> tuple:
     ctc = p.get("ctc_esit", p.get("ctc", {})).get("cer", 0)
     hata_top = p["whisper"]["cer"] + 0.5 * ctc
     return (yanlis(p, ayar), p["kuyruk"] > ayar["kuyruk_sinir"], p["bosluk"] > ayar["sessizlik_sinir"],
-            int(p["whisper"]["cer"] * 100), len(p.get("yersiz_ara", [])) + len(p.get("yanlis_uzama", [])), p.get("tonlama_sapma", 0), round(hata_top, 4), -p.get("pq", p["mos"]))
+            int(p["whisper"]["cer"] * 100), len(p.get("yersiz_ara", [])) + len(p.get("yanlis_uzama", [])),
+            -round(p.get("qwen", 0), 1), p.get("tonlama_sapma", 0), round(hata_top, 4), -p.get("pq", p["mos"]))
 
 
 def tonlama_ekle(p: dict, x: np.ndarray, sr: int, metin: str, prof: dict | None) -> None:
@@ -645,6 +678,13 @@ def main() -> None:
         if prof_yol.exists() else None
     ses = VoxSes(ayar, cikti) if ayar["motor"] == "voxcpm" else Ses(ayar, cikti)
     hakem = Hakem(ayar)
+    qwen = None
+    if ayar.get("qwen_hakem"):
+        try:
+            qwen = QwenHakem(ayar.get("qwen_model", "Qwen/Qwen2.5-Omni-7B"))
+            log("doğallık sıralayıcısı: Qwen2.5-Omni (4-bit)")
+        except Exception as e:  # noqa: BLE001
+            log(f"Qwen yüklenemedi, sıralama Audiobox PQ ile: {e}")
     ref = ses.referans_kur(hakem)
     log(f"cihaz {DEV}, referans {ref}, sıcaklık {ayar['sicaklik']}, yükleme {time.time() - t0:.0f} sn")
 
@@ -701,6 +741,14 @@ def main() -> None:
                 if temiz(p, ayar):
                     break
             ses.model.temp = ayar["sicaklik"]
+        if qwen is not None and len(adaylar) > 1:
+            try:
+                for a in adaylar:
+                    a[0]["qwen"] = qwen.puan(a[2], ses.sr, parca.get("hedef", parca["okunus"]))
+            except Exception as e:  # noqa: BLE001  (bellek yetmezse sıralayıcı kapanır, üretim sürer)
+                log(f"Qwen puanlayamadı, kapatılıyor: {e}")
+                qwen = None
+                torch.cuda.empty_cache()
         p, tohum, x = min(adaylar, key=lambda a: anahtar(a[0], ayar))
         x = x * min(1.0, 0.9 / max(1e-6, float(np.abs(x).max())))  # tepe -1 dBFS altı (son ses ayrıca loudnorm'dan geçer)
         # Uzun ünlü süresi her zaman ölçülür; uzatma > 1 ise seste uzatılır.
