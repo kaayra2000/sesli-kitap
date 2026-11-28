@@ -90,3 +90,9 @@ python3 video/bolum.py marifetname 05
 Bu komut `kitaplar/<kitap>/ses/<slug>.opus` ve `.srt` dosyalarını, `kitap.json`'daki başlık bilgisini ve kapağı kullanır. Çıktı `dist/<kitap>-video/` klasörüne yazılır: mp4, küçük resim ve altyazı. Başlık ve açıklama `kitaplar/<kitap>/yukleme-bilgileri.md` dosyasındadır.
 
 Parça parça seslendirilip henüz birleştirilmemiş bölümlerin parçaları `ses/parca/ornekNNN.opus` ve `.srt` olarak durur. NNN, bölüm numarası ile parça sırasıdır. Bunlar `video/parcalari_birlestir.py` ile birleştirilir.
+
+## Oynatma listesi sırası
+
+Her kitabın oynatma listesi kitap sırasındadır: en üstte ilk bölüm, en altta son bölüm (Mektûblar'da "Tamamı" en altta).
+Yeni bölüm yüklenince liste yeniden dizilir: `video/oynatma_listesi_sirala.js` (Playwright `browser_run_code`), listenin
+YouTube sayfasında videoları anahtar sırasıyla "En alta taşı" yapar. `globalThis.__SIRA` yerine bölüm anahtarları yazılır.
