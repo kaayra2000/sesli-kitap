@@ -1,5 +1,6 @@
 dist/
-iterasyonlar/*/
+# Ara çıktılar: indirme parçaları, ölçüm ham dosyaları (sonuçlar deneyler/ altında)
+iterasyonlar/*
 !iterasyonlar/gecmis.tsv
 kitaplar/*/parcalar.json
 __pycache__/
