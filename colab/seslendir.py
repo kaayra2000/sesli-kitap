@@ -367,7 +367,7 @@ class Hakem:
                 break
             except Exception as e:  # noqa: BLE001
                 log(f"CTC {ad} yüklenemedi: {e}")
-        self.utmos = torch.jit.load(hf_hub_download("balacoon/utmos", "utmos.jit"), map_location="cpu").eval()  # yalnız kayıt için; GPU'da yer tutmasın
+        self.utmos = torch.jit.load(hf_hub_download("balacoon/utmos", "utmos.jit"), map_location=DEV).eval()  # iz kaydı; jit içinde cuda:0 sabit, CPU'da çalışmıyor
         self.pq = None
         try:  # Audiobox Aesthetics PQ: 2026-11-28 kulak testinde kullanıcı puanıyla uyum 0.41 (UTMOS 0.16)
             from audiobox_aesthetics.infer import initialize_predictor
@@ -398,7 +398,7 @@ class Hakem:
             sonuc["ctc_duyulan"] = ctc_metin
             sonuc["ctc"] = hata(hedef, ctc_metin)
             sonuc["ctc_esit"] = hata(hedef, ctc_metin, esit=True)
-        sonuc["mos"] = round(self.utmos(torch.from_numpy(x16).unsqueeze(0)).item(), 3)
+        sonuc["mos"] = round(self.utmos(torch.from_numpy(x16).unsqueeze(0).to(DEV)).item(), 3)
         if self.pq is not None:
             try:
                 r = self.pq.forward([{"path": torch.from_numpy(x16).unsqueeze(0), "sample_rate": 16000}])[0]
