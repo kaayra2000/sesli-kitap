@@ -685,7 +685,10 @@ def main() -> None:
     ses = VoxSes(ayar, cikti) if ayar["motor"] == "voxcpm" else Ses(ayar, cikti)
     hakem = Hakem(ayar)
     qwen = None
-    if ayar.get("qwen_hakem"):
+    gpu_gb = torch.cuda.get_device_properties(0).total_memory / 2**30 if torch.cuda.is_available() else 0
+    if ayar.get("qwen_hakem") and gpu_gb < ayar.get("qwen_en_az_gb", 20):
+        log(f"Qwen atlandı: GPU {gpu_gb:.0f} GB (en az {ayar.get('qwen_en_az_gb', 20)} GB; T4'te CPU offload takılıyor)")
+    elif ayar.get("qwen_hakem"):
         try:
             qwen = QwenHakem(ayar.get("qwen_model", "Qwen/Qwen2.5-Omni-7B"))
             log("doğallık sıralayıcısı: Qwen2.5-Omni (4-bit)")
