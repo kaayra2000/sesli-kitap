@@ -1189,3 +1189,104 @@ Dosya: `sadelestirilmis/09-fenn-i-salis-bab-2-fasl-5.md`. Denetim betiğiyle blo
 - s. 347 nazım 2. ve 4. beyit (*Niye beñzer nem*, *Nice meyyit mi tevhîd olur … Hudâvend ‘atâ söyler*) anlam paragrafında yorumla verildi: "Rızkını Allah verirken halka “efendi bağışladı” diyen o himmeti düşük kimse ölü gibi nasıl tevhit eder?"
 - s. 342 nazım 7. beyit (*‘Akl bürhânı gibi gerçe sen ‘aşk olsa ‘ıyân*) ve s. 345 gazel 3–4. beyit (*Kıl anı bir bahâne ile bîrûn*, *Sen saña hoş sarıl*) anlamı kapalı; kelimesi kelimesine verildi.
 - s. 340 *berk-ı hâtıf* "göz kamaştıran şimşek", s. 343 *nûr-ı fâ’iz* "taşan nur", s. 346 *mugberrsin* "tozlanmışsın" okumalara dayanıyor.
+
+## 10 · Fenn-i Sâlis, Bâb 2, Fasıl 6 (s. 347–354)
+
+Dosya: `aktarim/10-fenn-i-salis-bab-2-fasl-6.md`. Kaynak: PDF s. 362–369 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Aktarım s. 347’nin alt üçte birindeki **Fasl-ı Sâdis** başlığıyla başlar (üstteki nesir ve “Ne haddi var bu hâkiñ” nazmı 09’da kaldı), s. 354’teki «﴿باب ثالث﴾» başlığından hemen önce, “Göñül ferah dileme” nazmının sonunda biter. Plan notundaki “s. 354 başında uzun ahlâk sıralaması” bu bölüme dahildir.
+- Takdim cümlesi (“beş nev‘ ile”) ve beş nev‘ başlığının hepsi var: s. 347, 348, 349, 350, 352. Başlıklar baskıda satır içinde «❁ … ❁» ile verilmiş; 09’daki gibi başlık ve alt cümle ayrıldı.
+- PDF s. 362–369 görüntüleri 220 dpi üretildi; sayfalar 1,4 kat büyütülmüş örtüşen şeritlerle (`scratchpad/m10/sNNN-K.png`), şüpheli yerler 2–3 kat ayrı kırpıntılarla okundu. Gömülü OCR katmanı kullanılmadı.
+- Sayfa imleri sayfanın başladığı yere kondu; s. 348, 349, 350, 351, 352, 354 imleri cümle ortasına düşer, paragraf orada bölündü. s. 353 yeni cümleyle (“Ve ammâ ‘acele”) başlar; orada paragraf açıldı. Hiçbir im manzûme içine düşmez.
+- Manzûmeler: s. 348 (9 beyit), 349 (9), 350 (7), 354 (7) Türkçe nazımları ve s. 352’deki ilk Farsça mesnevî (7 beyit) iki sütundur; her satırda sağ sütun birinci, sol sütun ikinci mısra‘. **s. 352’deki ikinci Farsça mesnevî (5 beyit) üç sütunludur**; 09’daki gibi satır satır sağ, orta, sol sütun sırasıyla okundu, kâfiye bu sırayı doğruluyor. s. 351’deki dört kıt‘a (biri Arapça-Türkçe mülemma‘) baskıda nesir içinde «(قطعه)» ile, mısra‘lar ✱ ile ayrılarak dizilmiş; 09’daki gibi blok alıntıya alındı (bir satırda bir beyit, mısra‘lar ✱ ile). s. 347, 348 ve 352’deki tek Arapça beyitler baskıdaki gibi nesir içinde «(بيت)» ile bırakıldı.
+- s. 354’teki iki uzun sıralama (elli âfet ve yetmiş yedi fazîlet) baskıda arada “ve” olmadan, kelime kelime dizilmiştir; okunabilirlik için virgülle ayrıldı (dn. 40). Bu ayırışla âfetler 50, fazîletler 78 çıkar; baskı “yetmiş yedi” der.
+- Baskıdaki biçimle bırakılıp dipnotta anılan yerler: s. 350 hadîsinde «صلحت» düşmüş (dn. 15); s. 353 «والله لا يحب كل متكبر جبار» bu lafızla âyet değil (dn. 35); s. 349 «يعلم ما فى قلوبكم انه عليم بذات الصدور» iki âyetten birleşik (dn. 13); s. 349 hadîste “ebdân/niyyât” lafzı (dn. 14).
+- Kaynak ve atıflar ezberden verildi; hepsi kontrol edilmeli. Özellikle: tefekkür hadîsleri (dn. 4), Ebû Dâvûd Edeb 110 duâsı (dn. 10), Tirmizî Birr 66 (dn. 30), haset hadîsi (dn. 33), kibriyâ hadîs-i kudsîsi (dn. 36), İbrâhîm bin Edhem kıssasının Kuşeyrî’deki yeri (dn. 38), bezâzet hadîsi (dn. 39), Mesnevî beyitleri (dn. 24). Kaynağı bulunamayanlar: Arapça beyitler (s. 347, 348, 352), mülemma‘ kıt‘a (s. 351), Türkçe kıt‘alar (s. 351), Farsça mesnevî (s. 352, ikincisi tamamen, birincisinin ilk dört beyti), “‘Ârifden bismillâh” sözü, hadîs-i kudsî “Ecelüke yadhaku min emelike” (s. 352), “Emelleriñizi kasîr idüb”, “dünyâ üç gündür”, “kapusın kibr eylemişdir” (s. 353), «الحسود لا يسود»; dipnotlarına “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: müteakip kelime işaretleri, süslü sayfa numaraları, forma işareti «( ـ ٤٥ ـ معرفتنامه ـ )» (s. 353), görüntülerin altındaki “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime: yaklaşık 6.480 (dipnotlar dahil). Dipnot: 41. Metinde `[?]` yoktur; tahmini okuma: 48 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 347 | «مؤمنك ظن بالى فراست قالدر» | "zann u bâli firâset kâlidir" | "zann-ı bâli"; ma‘nâ "müminin zannı ve gönlünden geçen firasetin sözüdür". |
+| 347 | «ميزان دقايق معادر» | "mîzân-ı dekâ’ik-ı ma‘âddır" | "ma‘ânîdir". |
+| 347 | «مقدحهٔ شرارت نوادردر» | "mikdaha-i şerârât-ı nevâdirdir" | "mukaddime-i şerâret". |
+| 347 | Arapça beyit 2. mısra‘ «التذوقا بالمعانى واشتهى» | baskıdaki harfler, tahminî hareke | Vezin ve ma‘nâ kapalı; en zayıf okumalardandır. |
+| 347 | «تحركله تحصيل ملامتدر» | "taharrükle" | "tahrîkle". |
+| 348 | «قلبك اذن يمناسى» | "üzn-i yümnâsı" (sağ kulak) | "üzn-i yemânîsi". |
+| 348 | nazım «سن نلر بوله‌سن» | "sen neler bulasın" | Harfler bitişik. |
+| 348 | nazım «تا بكى كدر» | "tâ be-key keder" | Ma‘nâ "ne zamana dek". |
+| 348 | nazım «خيال وخوابى قوى اول» | "Hayâl ü hâbı koy ol" | "kavî ol". |
+| 348 | «توفيق وهدايت ولطيف وعنايت» | "latîf" | "lutf" kastedilmiş olabilir; sadeleştirmede "lütuf". |
+| 348 | «اندن بى نفرت خشيت حق نفرت طبع ايله» | "bî-nefret-i haşyet-i Hak" | Ma‘nâ "Allah korkusundan doğmayan bir tiksintiyle". |
+| 349 | «مائل اولورسه شردر كه شردر» | "şerrdir ki şerrdir" | İlk kelime "şerîrdir" olabilir ya da tekrar dizilmiş olabilir. |
+| 349 | «نفس مكاره» | "nefs-i mekkâre" | "mekâre". |
+| 349 | «قومز يقار» | "komaz, yakar" | "bakar"; "nâr" benzetmesi "yakar"ı destekler. |
+| 349 | «عارفدن بسم الله اللهدن كن كيدر» | "kün gibidir" | Bilinen sûfî sözüne göre. |
+| 349 | «يانه رتبه» «يانيجه» «يانه شكل» «يانه حالت» | "yâ ne … / yâ nice …" | Cümle yapısı kapalı; soru olarak okundu; en zayıf okumalardandır. |
+| 349 | «برهانى صنيعدر» | "sanî‘dir" | "san‘atıdır". |
+| 349 | «قاهر جباره‌در» | "kâhir-i cebâbiredir" | "kâhir-i cebbârdır". |
+| 349 | «انك انسى بولور» | "anıñ ünsi bulur" | "ünsün". |
+| 349 | nazım «عالمى يوغ اكه كيم» | "‘Âlemi yoğ añ ki" | "âgeh ol", "aña kim". |
+| 349 | «اطلاعى قوانى خواطر شروره» | "kuvâyı havâtır-ı şürûra" | "kavânî". |
+| 350 | «غليان قدر انقلابندن» | "gelyân-ı kıdr" (kaynayan tencere) | — |
+| 350 | «خواطر حق طرفندن» | "Hak tarafından" (baskıdaki gibi) | "her tarafdan" kastedilmiş olabilir. |
+| 350 | nazım 2. beyit «برك وبارى جسمى قوى جان دلبرندن بى برى» | "Berg ü bârı cismi koy cân dilberinden bî-berî" | Ma‘nâ kapalı; en zayıf okumalardandır. |
+| 350 | nazım 5. beyit «آره‌مم بو جسم وجانى خانمانى سر سرى» | "Ârâmım bu cism ü cânı hânmânı ser-serî" | Ma‘nâ kapalı; en zayıf okumalardandır. |
+| 350 | nazım son mısra‘ «بوسرى» | "bu seri" (bu başı) | "bu sırrı"; kâfiye -erî. |
+| 351 | kıt‘a «حالا كه فكر درسكا سرچشمهٔ زحير» | "fikr dur saña ser-çeşme-i zahîr" | "fikr dersiñe". |
+| 351 | kıt‘a «هيچ الله غم» | "hîç illâ gam" | «الا» yerine «الله» dizilmiş olmalı. |
+| 351 | «حالت وسطاده نظافت» | "hâlet-i vasatda" | "hâlet ve bisâtda" (بساط), "visâde". |
+| 351 | «نقصانى كالده» / «صفاتى كالده» | "kemâlde" (iki yerde) | م harfi görünmüyor; karşıtlık "kemâl" ister. |
+| 351 | «بك مأوى الوحوش» | baskıdaki gibi | "يا مأوى". |
+| 352 | «عجبا نه شكل بهايم سيرتنده» | "‘acebâ ne şekl" | — |
+| 352 | mesnevî «زحى ذو المنن» | "zi Hayy-ı Zü’l-minen" | "zihî". |
+| 352 | mesnevî «ما بقايت» / «همان» | baskıdaki gibi | Mesnevî’de «ما بقى خود» / «همه». |
+| 352 | «كرامات حللدر» | "kerâmât hulelidir" (ikram elbiseleri) | "kerâmât hâllerdir". |
+| 352 | «بو اولديغك بر كوندر» | "bu oldıgıñ bir gündür" | — |
+| 352 | «رحم مادردن مسافر كاش لحد مزاره» | "müsâfir gelmiş" | "müsâfir-gâh-ı lahd". |
+| 352 | Arapça beyit «تأمل الى الدنيا» | «تَأَمَّلُ» | «تُؤَمِّلُ». |
+| 352 | ikinci mesnevî «كرتهى كشتى» / «پرشدى» | "Ger tehî geştî" / "Pür şüdî" | — |
+| 352 | «ودود الطاف» | "Vedûdü’l-eltâf" | "Vedûd ü eltâf". |
+| 353 | «امر واضريدر» | "emarr ve ezarrıdır" | — |
+| 353 | «رأس ثمال احرار» | "re’s-i mâl-i ahrâr" | "re’s-i semâl". |
+| 353 | «حمار وحشى ياليسنى» | "yalısını" (yelesini) | — |
+| 353 | «اكا رذالت لاحق اولدقده» | "rezâlet" | "zillet". |
+| 353 | «ياغلقلرى مدام قولتقلرى ايدى» | "yaglıkları müdâm koltukları idi" | Gazzâlî’de "mendilleri ayaklarının içiydi"; s. 354 «ياغلى الن قولتوغنه سيلسه» bu okumayı destekler. |
+| 354 | âfetler «خوف فيه غش» | "havf-ı fakr, gış" | "havf, sefeh, gış"; "havf-ı fakr" okununca âfetler baskıdaki gibi elli eder. |
+| 354 | nazım «اول سكسار» | "ol segsâr" (köpek tabiatlı) | "sengsâr". |
+| 354 | nazım «تابيد اوله» / «كليمه» | "nâ-bedîd ola" / "Kilîme" | "tâ-be-bîd"; "Gelime". |
+
+### Notlar
+
+- s. 347’nin üst yarısı 09’a aittir; Fasl-ı Sâdis başlığı “Ne haddi var” nazmının altındadır.
+- s. 354’te Bâb-ı Sâlis başlığından sonrası (Tevekkül faslı) 11’e aittir.
+- Baskıda «تخليه» ve «تحليه» (arındırma / süsleme) aynı Latin harfleriyle “tahliye” olur; aktarımda ayrım yapılamadı, sadeleştirmede “arındırma” ve “süsleme” diye ayrıldı.
+
+## 10 · Sadeleştirme
+
+Dosya: `sadelestirilmis/10-fenn-i-salis-bab-2-fasl-6.md`. Denetim betiğiyle blok eşleşmesi: aktarım 57 blok, sadeleştirme 57 eşlenen blok + 10 italik anlam paragrafı; bloklardaki ✱ ve dipnot imleri birebir aynı. Dipnot 41/41, `[?]` 0, «…» ibareleri aktarımla aynı. `hazirla.py` 558 parça, yaklaşık 5.540 kelime (~43 dk) üretti; okunuşta Arap harfi, `s. N`, dipnot imi sızıntısı yok.
+
+### Uygulanan kararlar
+
+- Âyet, hadîs ve duâ mealleri metin içine alındı; dipnotlarda yalnız kaynak ve baskı notu kaldı. Baskıda ayraç içindeki âyet ve hadîsler (s. 348, 349, 350, 352, 353) Karar 03 gereği ayraçsız yazıldı.
+- Nazım ve kıt‘a bloklarının (10 blok) altına italik anlam paragrafı yazıldı. Nesir içinde satır içi bırakılan üç Arapça beytin (s. 347, 348, 352) meali, ayrı paragraf açılmadan ibarenin ardından “…” içinde verildi (yeni karar, aşağıda).
+- Türkçe hadîs dizileri “Yine buyurmuştur: “…”” kalıbıyla verildi (Karar 07). İbrâhîm bin Edhem kıssası doğrudan söz olarak tırnağa alındı (sayfa imini aşmıyor); ilk geçişte (ö. 161/778).
+- Esmâ (Alîm, Habîr, Allâmü’l-guyûb, Semî, Basîr, Hayy, Vedûd, Vâhid, Kerîm) Karar 03 gereği korunup Türkçe karşılığıyla verildi.
+- s. 354 âfet ve fazîlet listeleri Karar 04 (ad listeleri) gereği Türkçe karşılıklarıyla verildi; tek kelimeyle karşılanamayan terimler (îsâr, fütüvvet, tefviz, murâbata, müşârata, muhâsebe, muâtebe, muâkabe) ayraçta kaldı.
+- s. 351 “noksânı kemâlde” "eksikliği son derecedeyken" diye verildi. s. 349 “şerrdir ki şerrdir” "şerdir, gerçekten şerdir" diye pekiştirme olarak verildi.
+- Sözlüğe 23 satır eklendi. Sözlükte açıklanmış terimler (vâridât, mükâşefe, tevfîk ve hızlân, Mukallib, ism-i âzam, Bârî, Yezdân, kût-ı lâ-yemût, murakabe) yeniden açıklanmadı; yalnız cümle içindeki Türkçe karşılıkları kullanıldı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 349 “Bu dâr-ı şakâda yâ ne rütbe bulur …” dört cümlelik dizi soru olarak verildi ("Bu bedbahtlık yurdunda bunun ne değeri bilinir? O kavuşma yurdunda ise bu O’nun ismidir."); anlam kapalı.
+- s. 350 nazmın 2. ve 5. beyitleri anlam paragrafında yorumla verildi.
+- s. 351 “ve hâlet-i vasatda nezâfet ve râhata irmekle” "orta bir hâlde temizlik ve rahat içinde tutarak" diye verildi; okuma tahminidir.
+- s. 347 Arapça beytin ikinci mısraının meali tahminidir.
+- s. 353 “anlarıñ yaglıkları müdâm koltukları idi” "peşkirleri daima koltuk altlarıydı" diye verildi.
