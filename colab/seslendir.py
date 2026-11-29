@@ -681,10 +681,10 @@ def main() -> None:
     hakem = Hakem(ayar)
     qwen = None
     if ayar.get("qwen_hakem") and torch.cuda.is_available():
-        # Boş GPU belleğine göre: >= 6 GB 7B, >= 3 GB 3B (4-bit, tamamen GPU'da; CPU offload T4'te takılıyordu)
+        # Yalnız 7B 4-bit (kullanıcı kararı: 3B olmaz; kulak testinde 7B 0,62). Tamamen GPU'da; CPU offload T4'te takılıyordu
         torch.cuda.empty_cache()
         bos = torch.cuda.mem_get_info()[0] / 2**30
-        adaylar_q = [a for g, a in ((6.5, "Qwen/Qwen2.5-Omni-7B"), (3.5, "Qwen/Qwen2.5-Omni-3B")) if bos >= g]
+        adaylar_q = [a for g, a in ((5.0, "Qwen/Qwen2.5-Omni-7B"),) if bos >= g]
         for ad in adaylar_q:
             try:
                 qwen = QwenHakem(ad)
