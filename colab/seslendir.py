@@ -326,15 +326,9 @@ class QwenHakem:
     def __init__(self, ad: str = "Qwen/Qwen2.5-Omni-7B"):
         import transformers
         nicem = transformers.BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
-                                                bnb_4bit_compute_dtype=torch.float16,
-                                                llm_int8_enable_fp32_cpu_offload=True)
-        # T4'te (16 GB) seslendirme modelleriyle birlikte sığmaz: boş GPU belleği kadarı GPU'ya, kalanı CPU'ya
-        bos = torch.cuda.mem_get_info()[0] / 2**30 if torch.cuda.is_available() else 0
-        bellek = {0: f"{max(1, int(bos - 1.5))}GiB", "cpu": "40GiB"}
-        log(f"Qwen yükleniyor: boş GPU {bos:.1f} GB, sınır {bellek}")
+                                                bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=torch.float16)
         model = transformers.Qwen2_5OmniForConditionalGeneration.from_pretrained(
-            ad, dtype=torch.float16, device_map="auto", max_memory=bellek, enable_audio_output=False,
-            quantization_config=nicem)
+            ad, dtype=torch.float16, device_map={"": 0}, enable_audio_output=False, quantization_config=nicem)
         self.thinker = model.thinker.eval()
         self.proc = transformers.Qwen2_5OmniProcessor.from_pretrained(ad)
         self.rakam = [self.proc.tokenizer.encode(str(i), add_special_tokens=False)[0] for i in range(1, 6)]
@@ -358,7 +352,8 @@ class Hakem:
         from huggingface_hub import hf_hub_download
         from transformers import Wav2Vec2CTCTokenizer, Wav2Vec2FeatureExtractor, Wav2Vec2ForCTC
 
-        self.asr = WhisperModel(ayar["hakem"], device=DEV, compute_type="float16" if DEV == "cuda" else "int8")
+        self.asr = WhisperModel(ayar["hakem"], device=DEV,  # int8: ~1,5 GB az bellek, Qwen T4'e sığsın
+                                   compute_type=ayar.get("whisper_tur", "int8_float16") if DEV == "cuda" else "int8")
         self.ctc = None
         for ad in ayar["ctc"]:
             try:
@@ -370,7 +365,7 @@ class Hakem:
                 break
             except Exception as e:  # noqa: BLE001
                 log(f"CTC {ad} yüklenemedi: {e}")
-        self.utmos = torch.jit.load(hf_hub_download("balacoon/utmos", "utmos.jit"), map_location=DEV).eval()
+        self.utmos = torch.jit.load(hf_hub_download("balacoon/utmos", "utmos.jit"), map_location="cpu").eval()  # yalnız kayıt için; GPU'da yer tutmasın
         self.pq = None
         try:  # Audiobox Aesthetics PQ: 2026-11-28 kulak testinde kullanıcı puanıyla uyum 0.41 (UTMOS 0.16)
             from audiobox_aesthetics.infer import initialize_predictor
@@ -401,7 +396,7 @@ class Hakem:
             sonuc["ctc_duyulan"] = ctc_metin
             sonuc["ctc"] = hata(hedef, ctc_metin)
             sonuc["ctc_esit"] = hata(hedef, ctc_metin, esit=True)
-        sonuc["mos"] = round(self.utmos(torch.from_numpy(x16).unsqueeze(0).to(DEV)).item(), 3)
+        sonuc["mos"] = round(self.utmos(torch.from_numpy(x16).unsqueeze(0)).item(), 3)
         if self.pq is not None:
             try:
                 r = self.pq.forward([{"path": torch.from_numpy(x16).unsqueeze(0), "sample_rate": 16000}])[0]
@@ -685,15 +680,22 @@ def main() -> None:
     ses = VoxSes(ayar, cikti) if ayar["motor"] == "voxcpm" else Ses(ayar, cikti)
     hakem = Hakem(ayar)
     qwen = None
-    gpu_gb = torch.cuda.get_device_properties(0).total_memory / 2**30 if torch.cuda.is_available() else 0
-    if ayar.get("qwen_hakem") and gpu_gb < ayar.get("qwen_en_az_gb", 20):
-        log(f"Qwen atlandı: GPU {gpu_gb:.0f} GB (en az {ayar.get('qwen_en_az_gb', 20)} GB; T4'te CPU offload takılıyor)")
-    elif ayar.get("qwen_hakem"):
-        try:
-            qwen = QwenHakem(ayar.get("qwen_model", "Qwen/Qwen2.5-Omni-7B"))
-            log("doğallık sıralayıcısı: Qwen2.5-Omni (4-bit)")
-        except Exception as e:  # noqa: BLE001
-            log(f"Qwen yüklenemedi, sıralama Audiobox PQ ile: {e}")
+    if ayar.get("qwen_hakem") and torch.cuda.is_available():
+        # Boş GPU belleğine göre: >= 6 GB 7B, >= 3 GB 3B (4-bit, tamamen GPU'da; CPU offload T4'te takılıyordu)
+        torch.cuda.empty_cache()
+        bos = torch.cuda.mem_get_info()[0] / 2**30
+        adaylar_q = [a for g, a in ((6.5, "Qwen/Qwen2.5-Omni-7B"), (3.5, "Qwen/Qwen2.5-Omni-3B")) if bos >= g]
+        for ad in adaylar_q:
+            try:
+                qwen = QwenHakem(ad)
+                log(f"doğallık sıralayıcısı: {ad} (4-bit), boş GPU {bos:.1f} GB")
+                break
+            except Exception as e:  # noqa: BLE001
+                log(f"{ad} yüklenemedi: {str(e)[:200]}")
+                qwen = None
+                torch.cuda.empty_cache()
+        if qwen is None:
+            log(f"Qwen yok (boş GPU {bos:.1f} GB), sıralama Audiobox PQ ile")
     ref = ses.referans_kur(hakem)
     log(f"cihaz {DEV}, referans {ref}, sıcaklık {ayar['sicaklik']}, yükleme {time.time() - t0:.0f} sn")
 
@@ -714,9 +716,20 @@ def main() -> None:
         adaylar, t_ses, t_hakem = [], 0.0, 0.0
         for tohum in range(ayar["aday"]):
             t1 = time.time()
-            x = ses.soyle(parca["okunus"], tohum, parca.get("vox_referans"), parca.get("vox_mod"), parca.get("vox_stil"),
-                           parca.get("vox_model"), parca.get("vox_cfg"), parca.get("vox_adim"),
-                           parca.get("virgul_bol_ara"))
+            try:
+                x = ses.soyle(parca["okunus"], tohum, parca.get("vox_referans"), parca.get("vox_mod"), parca.get("vox_stil"),
+                               parca.get("vox_model"), parca.get("vox_cfg"), parca.get("vox_adim"),
+                               parca.get("virgul_bol_ara"))
+            except torch.OutOfMemoryError:
+                if qwen is None:
+                    raise
+                log("GPU belleği yetmedi: Qwen bırakılıyor, cümle yeniden üretiliyor")
+                del qwen
+                qwen = None
+                torch.cuda.empty_cache()
+                x = ses.soyle(parca["okunus"], tohum, parca.get("vox_referans"), parca.get("vox_mod"), parca.get("vox_stil"),
+                               parca.get("vox_model"), parca.get("vox_cfg"), parca.get("vox_adim"),
+                               parca.get("virgul_bol_ara"))
             t2 = time.time()
             p = hakem.olc(x, ses.sr, parca.get("hedef", parca["okunus"]))
             tonlama_ekle(p, x, ses.sr, parca["okunus"], prof)
