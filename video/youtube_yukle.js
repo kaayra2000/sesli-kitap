@@ -1,0 +1,75 @@
+// YouTube yükleme, 4 adım: A (video seç) / B (başlık, küçük resim seç) / C (ayarlar, altyazı seç) / D (yayınla).
+// Dosya seçme pencereleri Playwright MCP browser_file_upload ile doldurulur; __BILGI yerine bölüm bilgisi yazılır.
+
+// A
+async (page) => {
+  await page.goto('https://studio.youtube.com/channel/UCsIpNwWtvHmQfXkpOsa_n4w/videos/upload?d=ud');
+  await page.waitForTimeout(4000);
+  await page.getByRole('button', { name: 'Dosya seç' }).click();
+  return 'video dosyası seçilecek';
+}
+// B
+async (page) => {
+  const B = __BILGI;
+  await page.waitForTimeout(7000);
+  await page.evaluate(async (B) => {
+    const tb = [...document.querySelectorAll('ytcp-uploads-dialog #textbox')];
+    for (const [el, val] of [[tb[0], B.baslik], [tb[1], B.acik]]) {
+      el.focus(); document.execCommand('selectAll'); document.execCommand('insertText', false, val);
+      await new Promise(r => setTimeout(r, 500));
+    }
+  }, B);
+  await page.locator('ytcp-uploads-dialog').getByRole('button', { name: 'Dosya yükle' }).first().click();
+  return 'küçük resim seçilecek';
+}
+// C
+async (page) => {
+  const B = __BILGI;
+  const d = page.locator('ytcp-uploads-dialog');
+  await page.waitForTimeout(2500);
+  await d.locator('ytcp-video-metadata-playlists ytcp-dropdown-trigger').click();
+  await page.waitForTimeout(1500);
+  const kutu = page.getByRole('checkbox', { name: B.liste });
+  await kutu.locator('xpath=..').click();
+  await page.waitForTimeout(600);
+  await page.getByRole('button', { name: 'Bitti' }).click();
+  await page.waitForTimeout(1000);
+  const pl = (await d.locator('ytcp-video-metadata-playlists').innerText()).replace(/\s+/g, ' ');
+  await d.locator('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]').click();
+  const toggle = d.locator('#toggle-button');
+  if (/göster|Daha fazla/.test(await toggle.innerText())) await toggle.click();
+  await page.waitForTimeout(1500);
+  await page.getByRole('radio', { name: 'Hayır, videom ücretli tanıtım' }).click();
+  await page.getByRole('radio', { name: 'Evet, yapay zeka kullanıldı' }).click();
+  const tag = d.locator('#tags-container input').first();
+  await tag.click(); await tag.fill(B.etiketler + ','); await page.keyboard.press('Enter');
+  const dil = d.locator('ytcp-form-language-input, #language-input').first();
+  await dil.locator('ytcp-dropdown-trigger, #select').first().click();
+  await page.waitForTimeout(1200);
+  await page.locator('tp-yt-paper-item').filter({ hasText: /^\s*Türkçe\s*$/ }).first().click();
+  await page.waitForTimeout(800);
+  const dl = (await dil.innerText()).replace(/\s+/g, ' ');
+  await d.locator('#next-button').click();
+  await page.waitForTimeout(2500);
+  await d.locator('#subtitles-button').first().click();
+  await page.waitForTimeout(2500);
+  await page.getByRole('button', { name: /^Dosya yükle Altyazı/ }).click();
+  await page.waitForTimeout(1500);
+  await page.getByRole('button', { name: 'Devam' }).click();
+  return 'liste: ' + pl + ' | ' + dl + ' | altyazı dosyası seçilecek';
+}
+// D
+async (page) => {
+  const d = page.locator('ytcp-uploads-dialog');
+  await page.waitForTimeout(6000);
+  await page.getByRole('button', { name: 'Bitti' }).last().click();
+  await page.waitForTimeout(3000);
+  await d.locator('#next-button').click(); await page.waitForTimeout(2000);
+  await d.locator('#next-button').click(); await page.waitForTimeout(2500);
+  await d.locator('tp-yt-paper-radio-button[name="PUBLIC"]').click();
+  await page.waitForTimeout(1000);
+  const link = await d.locator('a[href*="youtu.be"]').first().getAttribute('href').catch(() => null);
+  await d.locator('#done-button').click();
+  await page.waitForTimeout(5000);
+  return 'LINK ' + link;
+}
