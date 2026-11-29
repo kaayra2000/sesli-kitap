@@ -360,7 +360,7 @@ class Hakem:
                 self.tok = Wav2Vec2CTCTokenizer.from_pretrained(ad)
                 self.fe = Wav2Vec2FeatureExtractor.from_pretrained(ad)
                 # Qwen açıkken CTC işlemcide: T4'te ~1,2 GB yer açılır (kısa klipte CPU yeterince hızlı)
-                self.ctc_dev = "cpu" if ayar.get("qwen_hakem") else DEV
+                self.ctc_dev = DEV  # T4'te Qwen üretimden sonra yüklenir (qwen_sirala), CTC GPU'da kalabilir
                 self.ctc = Wav2Vec2ForCTC.from_pretrained(ad).to(self.ctc_dev).eval()
                 self.ctc_ad = ad
                 log("CTC hakem:", ad)
@@ -666,6 +666,57 @@ def srt_zaman(t: float) -> str:
     return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
 
 
+def qwen_sirala(bekleyen, rapor, iz, ses, hakem, ayar, prof, cikti, son_isle, rapor_satiri):
+    """İkinci aşama: VoxCPM bırakılır, Qwen 7B (4-bit) yüklenir; çok adaylı cümlelerin adayları yeniden sıralanır.
+    Seçim değişen cümle yeniden ölçülüp işlenir; secilen/<id>.wav, iz ve rapor güncellenir."""
+    import gc
+    sr = ses.sr
+    for ad in ("vox", "model_tts", "tts"):
+        if hasattr(ses, ad):
+            setattr(ses, ad, None)
+    ses.model = None
+    gc.collect()
+    torch.cuda.empty_cache()
+    log(f"Qwen sıralaması: {len(bekleyen)} cümle; boş GPU {torch.cuda.mem_get_info()[0] / 2**30:.1f} GB")
+    qwen = QwenHakem("Qwen/Qwen2.5-Omni-7B")
+    degisen = 0
+    for n in bekleyen:
+        r, parca = rapor[n], iz[n][0]
+        metin = parca.get("hedef", parca["okunus"])
+        sesler = {}
+        for a in r["adaylar"]:
+            f = cikti / "aday" / f"{r['id']}_{a['tohum']}.wav"
+            if f.exists():
+                sesler[a["tohum"]] = wav_oku(f)[0]
+                a["qwen"] = qwen.puan(sesler[a["tohum"]], sr, metin)
+        gecerli = [a for a in r["adaylar"] if a["tohum"] in sesler]
+        r.pop("qwen_bekliyor", None)
+        if not gecerli:
+            continue
+        en = min(gecerli, key=lambda a: anahtar(a, ayar))
+        if en["tohum"] == r["secilen"]:
+            r["qwen"] = en["qwen"]
+        else:
+            x = sesler[en["tohum"]]
+            p = hakem.olc(x, sr, metin)
+            tonlama_ekle(p, x, sr, parca["okunus"], prof)
+            p["qwen"] = en["qwen"]
+            p, x48 = son_isle(parca, p, x)
+            wav_yaz(cikti / "secilen" / f"{parca['id']}.wav", x48, SR_OUT)
+            iz[n] = (parca, x48)
+            eski_tohum = r["secilen"]
+            rapor[n] = rapor_satiri(parca, en["tohum"], p, [(a, a["tohum"]) for a in r["adaylar"]])
+            rapor[n]["qwen_once"] = eski_tohum
+            degisen += 1
+        log(f"Qwen {r['id']}: " + " ".join(f"{a['tohum']}:{a.get('qwen', 0):.2f}" for a in gecerli)
+            + f" -> tohum {en['tohum']}")
+        (cikti / "ara-sonuc.json").write_text(json.dumps(rapor, ensure_ascii=False, default=jsonla), encoding="utf-8")
+    log(f"Qwen sıralaması bitti: {degisen}/{len(bekleyen)} cümlede seçim değişti")
+    del qwen
+    gc.collect()
+    torch.cuda.empty_cache()
+
+
 def main() -> None:
     is_ = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     ayar = {**VARSAYILAN, **is_.get("ayar", {})}
@@ -681,8 +732,14 @@ def main() -> None:
         if prof_yol.exists() else None
     ses = VoxSes(ayar, cikti) if ayar["motor"] == "voxcpm" else Ses(ayar, cikti)
     hakem = Hakem(ayar)
-    qwen = None
-    if ayar.get("qwen_hakem") and torch.cuda.is_available():
+    qwen, ertele = None, False
+    if ayar.get("qwen_hakem") and torch.cuda.is_available() \
+            and torch.cuda.get_device_properties(0).total_memory / 2**30 < ayar.get("qwen_birlikte_gb", 30):
+        # T4 (15 GB): VoxCPM2 üretirken 7B'ye yer kalmıyor (2026-11-29 OOM). İki aşama: üretimde çok adaylı cümlelerin
+        # adayları diske yazılır; döngüden sonra VoxCPM bırakılır, Qwen 7B yüklenip bu cümleler yeniden sıralanır.
+        ertele = True
+        log("Qwen 7B sıralaması ertelendi: üretim bitince adaylar yeniden sıralanacak")
+    elif ayar.get("qwen_hakem") and torch.cuda.is_available():
         # Yalnız 7B 4-bit (kullanıcı kararı: 3B olmaz; kulak testinde 7B 0,62). Tamamen GPU'da; CPU offload T4'te takılıyordu
         torch.cuda.empty_cache()
         bos = torch.cuda.mem_get_info()[0] / 2**30
@@ -700,6 +757,45 @@ def main() -> None:
             log(f"Qwen yok (boş GPU {bos:.1f} GB), sıralama Audiobox PQ ile")
     ref = ses.referans_kur(hakem)
     log(f"cihaz {DEV}, referans {ref}, sıcaklık {ayar['sicaklik']}, yükleme {time.time() - t0:.0f} sn")
+
+    sr = ses.sr
+
+    def son_isle(parca, p, x):
+        """Seçilen adaya tepe ayarı, uzun ünlü, perde, duraklama, tonlama ölçümü; (p, 48 kHz ses) döner."""
+        x = x * min(1.0, 0.9 / max(1e-6, float(np.abs(x).max())))  # tepe -1 dBFS altı (son ses ayrıca loudnorm'dan geçer)
+        # Uzun ünlü süresi her zaman ölçülür; uzatma > 1 ise seste uzatılır.
+        if (parca.get("uzun") or parca.get("ayn")) and hakem.ctc is not None:
+            x, p = uzun_unlu(x, p, parca, ayar, ses, hakem)
+        kat = float(parca.get("perde_kat", ayar.get("perde_kat", 1.0)) or 1.0)
+        if abs(kat - 1.0) > 1e-3:
+            try:
+                x = perde_genislet(x, sr, kat)
+                p["perde_kat"] = kat
+            except Exception as e:  # noqa: BLE001
+                log(f"perde genişletilemedi: {e}")
+        vd, nd = float(parca.get("virgul_ara", ayar.get("virgul_ara", 0)) or 0), float(ayar.get("nokta_ara", 0.35))
+        if vd > 0 and p.get("_kelimeler"):
+            x16_once = len(x)
+            x, p["_kelimeler"], p["duraklama_yerleri"] = duraklama_ekle(x, sr, p["_kelimeler"], vd, nd)
+            p["duraklama_eklenen"] = round((len(x) - x16_once) / sr, 2)
+        p = {**p, "tepe_ham": p["tepe"], "tepe": round(float(np.abs(x).max()), 3)}
+        try:
+            p["tonlama"] = tonlama.ozellikler(resample(x, sr, 16000), p["_kelimeler"], parca["okunus"])
+            if prof:
+                p["tonlama"].update(tonlama.puan(p["tonlama"], prof))
+        except Exception as e:  # noqa: BLE001
+            log(f"tonlama ölçülemedi: {e}")
+        # Kelime zamanları (ifade ölçümü: vurgu, duraklama) rapora yazılır
+        p["kelime_zaman"] = [[w.word.strip(), round(float(w.start), 2), round(float(w.end), 2)]
+                             for w in p.get("_kelimeler") or []]
+        p.pop("_kelimeler", None)
+        return p, resample(x, sr, SR_OUT)
+
+    def rapor_satiri(parca, tohum, p, aday_p):
+        return {**{k: parca[k] for k in ("id", "metin", "okunus") if k in parca}, "secilen": tohum,
+                **{k: v for k, v in p.items()}, "aday_sayisi": len(aday_p),
+                "adaylar": [{"tohum": t, **{k: v for k, v in a.items() if k not in ("duyulan", "ctc_duyulan", "_kelimeler")}}
+                            for a, t in aday_p]}
 
     rapor, iz = [], []
     # Kaldığı yerden devam: cikti/ Drive'daysa (calistir.sh) çalışma zamanı ölse de biten parçalar kalır.
@@ -728,6 +824,8 @@ def main() -> None:
                 log("GPU belleği yetmedi: Qwen bırakılıyor, cümle yeniden üretiliyor")
                 del qwen
                 qwen = None
+                import gc
+                gc.collect()
                 torch.cuda.empty_cache()
                 x = ses.soyle(parca["okunus"], tohum, parca.get("vox_referans"), parca.get("vox_mod"), parca.get("vox_stil"),
                                parca.get("vox_model"), parca.get("vox_cfg"), parca.get("vox_adim"),
@@ -774,42 +872,18 @@ def main() -> None:
                 qwen = None
                 torch.cuda.empty_cache()
         p, tohum, x = min(adaylar, key=lambda a: anahtar(a[0], ayar))
-        x = x * min(1.0, 0.9 / max(1e-6, float(np.abs(x).max())))  # tepe -1 dBFS altı (son ses ayrıca loudnorm'dan geçer)
-        # Uzun ünlü süresi her zaman ölçülür; uzatma > 1 ise seste uzatılır.
-        if (parca.get("uzun") or parca.get("ayn")) and hakem.ctc is not None:
-            x, p = uzun_unlu(x, p, parca, ayar, ses, hakem)
-        kat = float(parca.get("perde_kat", ayar.get("perde_kat", 1.0)) or 1.0)
-        if abs(kat - 1.0) > 1e-3:
-            try:
-                x = perde_genislet(x, ses.sr, kat)
-                p["perde_kat"] = kat
-            except Exception as e:  # noqa: BLE001
-                log(f"perde genişletilemedi: {e}")
-        vd, nd = float(parca.get("virgul_ara", ayar.get("virgul_ara", 0)) or 0), float(ayar.get("nokta_ara", 0.35))
-        if vd > 0 and p.get("_kelimeler"):
-            x16_once = len(x)
-            x, p["_kelimeler"], p["duraklama_yerleri"] = duraklama_ekle(x, ses.sr, p["_kelimeler"], vd, nd)
-            p["duraklama_eklenen"] = round((len(x) - x16_once) / ses.sr, 2)
-        p = {**p, "tepe_ham": p["tepe"], "tepe": round(float(np.abs(x).max()), 3)}
-        try:
-            p["tonlama"] = tonlama.ozellikler(resample(x, ses.sr, 16000), p["_kelimeler"], parca["okunus"])
-            if prof:
-                p["tonlama"].update(tonlama.puan(p["tonlama"], prof))
-        except Exception as e:  # noqa: BLE001
-            log(f"tonlama ölçülemedi: {e}")
-        # Kelime zamanları (ifade ölçümü: vurgu, duraklama) rapora yazılır
-        p["kelime_zaman"] = [[w.word.strip(), round(float(w.start), 2), round(float(w.end), 2)]
-                             for w in p.get("_kelimeler") or []]
-        p.pop("_kelimeler", None)
+        if ertele and len(adaylar) > 1:
+            (cikti / "aday").mkdir(exist_ok=True)
+            for a in adaylar:
+                wav_yaz(cikti / "aday" / f"{parca['id']}_{a[1]}.wav", a[2], ses.sr)
+        p, x48 = son_isle(parca, p, x)
         for a in adaylar:
             a[0].pop("_kelimeler", None)
-        x48 = resample(x, ses.sr, SR_OUT)
         wav_yaz(cikti / "secilen" / f"{parca['id']}.wav", x48, SR_OUT)
         iz.append((parca, x48))
-        rapor.append({**{k: parca[k] for k in ("id", "metin", "okunus") if k in parca}, "secilen": tohum,
-                      **{k: v for k, v in p.items()}, "aday_sayisi": len(adaylar),
-                      "adaylar": [{"tohum": t, **{k: v for k, v in a.items() if k not in ("duyulan", "ctc_duyulan")}}
-                                  for a, t, _ in adaylar]})
+        rapor.append(rapor_satiri(parca, tohum, p, [(a, t) for a, t, _ in adaylar]))
+        if ertele and len(adaylar) > 1:
+            rapor[-1]["qwen_bekliyor"] = True
         (cikti / "ara-sonuc.json").write_text(json.dumps(rapor, ensure_ascii=False, default=jsonla), encoding="utf-8")
         uyari = " ".join(w for w, c in (("KUYRUK", p["kuyruk"] > ayar["kuyruk_sinir"]),
                                          ("TAKILMA", p["bosluk"] > ayar["sessizlik_sinir"]),
@@ -817,6 +891,13 @@ def main() -> None:
         log(f"[{i + 1}/{len(is_['parcalar'])}] {parca['id']} aday {len(adaylar)} tohum {tohum} "
             f"CER {p['whisper']['cer']:.3f} CTC {p.get('ctc', {}).get('cer', -1):.3f} MOS {p['mos']:.2f} "
             f"({p['sure']:.1f} sn ses; üretim {t_ses:.0f} sn, hakem {t_hakem:.0f} sn) {uyari}")
+
+    bekleyen = [n for n, r in enumerate(rapor) if r.get("qwen_bekliyor")]
+    if ertele and bekleyen:
+        try:
+            qwen_sirala(bekleyen, rapor, iz, ses, hakem, ayar, prof, cikti, son_isle, rapor_satiri)
+        except Exception as e:  # noqa: BLE001  (sıralama olmazsa ilk seçim kalır)
+            log(f"Qwen sıralaması yapılamadı, ilk seçimler kalıyor: {str(e)[:300]}")
 
     ozet = {
         "parca": len(rapor),
