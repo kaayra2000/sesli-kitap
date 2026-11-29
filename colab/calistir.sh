@@ -94,7 +94,7 @@ fi
 # Çıktıyı küçült: seçilen cümleler Opus (tarayıcıdan alınan çıktı küçük kalsın), örnekte yalnız mp3.
 shopt -s nullglob
 for f in cikti/secilen/*.wav cikti/tarama/*/*.wav cikti/referans/sinav/*/*.wav cikti/gercek/sinav/*/*.wav cikti/adaylar/*.wav cikti/tasarim/*.wav; do ffmpeg -v error -y -i "$f" -c:a libopus -b:a 48k "${f%.wav}.opus" && rm "$f"; done
-rm -f cikti/ornek.wav cikti/ara-sonuc.json
+rm -rf cikti/ornek.wav cikti/ara-sonuc.json cikti/aday  # aday/: Qwen sıralaması için geçici adaylar
 # cikti Drive kısayolu olabilir ("cd cikti/.." Drive'a çıkar): zip mutlak yola yazılır
 (cd cikti && zip -q -r "$OLDPWD/cikti-${konu}.zip" .)
 [[ -L cikti ]] && cp "cikti-${konu}.zip" "$KALICI/" && echo "Zip Drive'da: $KALICI/cikti-${konu}.zip"
