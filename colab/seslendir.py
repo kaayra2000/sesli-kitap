@@ -359,7 +359,9 @@ class Hakem:
             try:
                 self.tok = Wav2Vec2CTCTokenizer.from_pretrained(ad)
                 self.fe = Wav2Vec2FeatureExtractor.from_pretrained(ad)
-                self.ctc = Wav2Vec2ForCTC.from_pretrained(ad).to(DEV).eval()
+                # Qwen açıkken CTC işlemcide: T4'te ~1,2 GB yer açılır (kısa klipte CPU yeterince hızlı)
+                self.ctc_dev = "cpu" if ayar.get("qwen_hakem") else DEV
+                self.ctc = Wav2Vec2ForCTC.from_pretrained(ad).to(self.ctc_dev).eval()
                 self.ctc_ad = ad
                 log("CTC hakem:", ad)
                 break
@@ -390,7 +392,7 @@ class Hakem:
                  "tepe": round(float(np.abs(x).max()), 3),
                  "hiz": round(len(normalize(hedef).replace(" ", "")) / max(0.1, sure), 2)}
         if self.ctc is not None:
-            girdi = self.fe(x16, sampling_rate=16000, return_tensors="pt").input_values.to(DEV)
+            girdi = self.fe(x16, sampling_rate=16000, return_tensors="pt").input_values.to(self.ctc_dev)
             ids = self.ctc(girdi).logits.argmax(-1)[0].cpu().tolist()
             ctc_metin = self.tok.decode(ids)
             sonuc["ctc_duyulan"] = ctc_metin
@@ -413,7 +415,7 @@ class Hakem:
 
     @torch.inference_mode()
     def emisyon(self, x16: np.ndarray) -> np.ndarray:
-        girdi = self.fe(x16, sampling_rate=16000, return_tensors="pt").input_values.to(DEV)
+        girdi = self.fe(x16, sampling_rate=16000, return_tensors="pt").input_values.to(self.ctc_dev)
         return torch.log_softmax(self.ctc(girdi).logits[0].float(), -1).cpu().numpy()
 
     def kelimeler(self, x16: np.ndarray) -> list:
