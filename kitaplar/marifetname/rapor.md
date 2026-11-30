@@ -1290,3 +1290,88 @@ Dosya: `sadelestirilmis/10-fenn-i-salis-bab-2-fasl-6.md`. Denetim betiğiyle blo
 - s. 351 “ve hâlet-i vasatda nezâfet ve râhata irmekle” "orta bir hâlde temizlik ve rahat içinde tutarak" diye verildi; okuma tahminidir.
 - s. 347 Arapça beytin ikinci mısraının meali tahminidir.
 - s. 353 “anlarıñ yaglıkları müdâm koltukları idi” "peşkirleri daima koltuk altlarıydı" diye verildi.
+
+## 11 · Fenn-i Sâlis, Bâb 3, Fasıl 1 (s. 354–363)
+
+Dosya: `aktarim/11-fenn-i-salis-bab-3-fasl-1.md`. Kaynak: PDF s. 369–378 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Aktarım s. 354’teki «﴿باب ثالث﴾» başlığıyla başlar (üstteki âfet/fazîlet listeleri ve “Göñül ferah dileme” nazmı 10’da kaldı), s. 363’te Farsça mesnevînin sonunda, «﴿فصل ثانى﴾» başlığından hemen önce biter. s. 363’ün Fasl-ı Sânî başlığından sonraki kısmı (tefvîz âyetleri ve hadîs-i kudsî) 12’ye aittir. Plan notundaki “s. 363 alt kısmı” bu sınırla doğrulandı: başlık sayfanın ortasındadır.
+- Bâb takdimi (“fusûl-i erba‘a ile”), fasıl takdimi (“yedi nev‘ ile”) ve yedi nev‘ başlığının hepsi var: s. 354, 355, 357, 358, 359, 361, 362. Başlıklar baskıda satır içinde «❁ … ❁» ile verilmiş; önceki bölümlerdeki gibi başlık ve alt cümle ayrıldı.
+- PDF s. 369–378 görüntüleri 200 dpi üretildi; sayfalar 1,25 kat büyütülmüş örtüşen şeritlerle (`scratchpad/s11/sNNN-K.png`), şüpheli yerler 1,5–3 kat ayrı kırpıntılarla okundu. Gömülü OCR katmanı kullanılmadı.
+- Sayfa imleri sayfanın başladığı yere kondu; s. 355 imi bir âyetin ortasına düşer (Hûd 11:123, «وَلِلّٰهِ غَيْبُ السَّمٰوَاتِ / وَالْاَرْضِ …»), ibare oradan bölündü, meal s. 355’te verildi. s. 357 ve s. 361 imleri manzûme içine düşer (iki blok alıntı arasına kondu). s. 356 yeni cümleyle başlar (paragraf açıldı); s. 358, 359, 360, 362, 363 imleri cümle ortasındadır.
+- s. 354–355’te yirmi sekiz âyet baskıda tek bir (…) içinde, ✱ ile ayrılarak dizilmiş; aktarımda ayraç korundu, her âyete ayrı dipnot verildi.
+- Manzûmeler: s. 355 (9 beyit), 356–357 (9 beyit, son üçü s. 357’de), 358 (7), 359 (9) Türkçe nazımlar ve s. 356 Farsça nazım (3 beyit) iki sütundur; her satırda sağ sütun birinci, sol sütun ikinci mısra‘. **s. 360–361 Türkçe mesnevî (13 beyit), s. 362 Türkçe mesnevî (12 beyit) ve s. 363 Farsça mesnevî (12 beyit) üç sütunludur**; 09 ve 10’daki gibi satır satır sağ, orta, sol sütun sırasıyla okundu, kâfiye bu sırayı her üçünde doğruluyor. s. 360’taki Farsça kıt‘a baskıda nesir içinde «(قطعه)» ile, mısra‘lar ✱ ile dizilmiş; 10’daki gibi blok alıntıya alındı. s. 356 ve 357’deki Arapça «(شعر)» beyitleri ile s. 361’deki Hz. ‘Alî kıt‘ası baskıdaki gibi nesir içinde bırakıldı.
+- Baskıdaki biçimle bırakılıp dipnotta anılan yerler: s. 358 «هرم بن سنان» (kaynaklarda Herim bin Hayyân; dn. 54); s. 360 «ييدكجه» (anlam “yimedikçe”; dn. 62); s. 362 «ابو سعيد خدرى» nisbeti (dn. 67); s. 363 «ما من شر جزئى …» sözünün “hadîs-i şerîf” denmesi (dn. 70); s. 356 Şeyh İsmâ‘îl’in sözünün başındaki «ملا ابراهيم» “Mollâ İbrâhîm” hitabı (dn. 44).
+- Kaynak ve atıflar ezberden verildi; hepsi kontrol edilmeli. Özellikle: kuş hadîsi (dn. 30), dağlama hadîsi (dn. 31), tıyere hadîsi (dn. 34), “bağla, sonra tevekkül et” (dn. 36), İbn Ebi’d-Dünyâ ve Hâkim atıfları (dn. 32, 46), Müsned V, 197 (dn. 59), Mesnevî beyitleri (dn. 42, 71), Üveys–Herim kıssasının Hilye’deki yeri (dn. 54), İhyâ’daki kıssalar (dn. 62). Kaynağı bulunamayanlar: s. 355 uzun hadîs-i kudsî, “kazâsına râzî olur” ve “nâsdan me’yûs olmak” hadîsleri, Hz. Mûsâ sözü, s. 356 iki hadîs-i kudsî ve Arapça şiir, s. 357 Arapça şiir, s. 359 «الرزق مقسوم» rivâyeti, s. 360 Farsça kıt‘a, s. 361 Hz. ‘Alî beyitleri ve “hubûb” sözü, s. 362 Ebû Sa‘îd kıssası; dipnotlarına “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: müteakip kelime işaretleri (s. 356 «خواجه», s. 360 «صاحب», s. 362 «ايتمشدر»), süslü sayfa numaraları, forma işareti «( ـ ٤٦ ـ معرفتنامه ـ )» (s. 361), görüntülerin altındaki “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime: yaklaşık 8.100 (dipnotlar dahil). Dipnot: 71. Metinde `[?]` yoktur; tahmini okuma: 31 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 355 | nazım «چوزاده عقل كللر» | "Çü zâde-i ‘akl gelür" | "geller"; ma‘nâ kapalı. |
+| 356 | «مروت دكل غير لايقدر» | "mürüvvet degil, gayr-ı lâyıkdır" | — |
+| 356 | Farsça nazım «سيرى دهم» | "sîrî dehem" (tokluk veririm) | "seyrî". |
+| 356 | «ملا ابراهيم توكل …» | "Mollâ İbrâhîm, «تَوَكَّلْ …»" (hitap) | "millete İbrâhîm"; yazarın adı olduğu için hitap okundu. |
+| 356 | nazım «رأيكه» «يدكده» «تربيتكده» | "re’yiñe", "yediñde", "terbiyetiñde" | Hitap (Allah’a) bağlamı. |
+| 356 | nazım «يدنه ويرر» | "Yed ne virür" | "yedine virür". |
+| 356 | nazım «جور صانور» | "cevr sanur" | — |
+| 356 | nazım «عصاسندن» | "‘asâ senden" | "‘asâsından". |
+| 357 | nazım «ديشلين ايت خويليدر» | "dişleyen it huylıdır" | — |
+| 357 | nazım «اكاه مدى» / «غمه‌دى» | "Âgeh midi" / "gama di" | "gamıdır". |
+| 358 | «هرم بن سنان» | "Herim bin Sinân" | Kaynaklarda Herim bin Hayyân. |
+| 358 | nazım «خوابناكز» | "hâbnâkiz" (uykuluyuz) | "hâbnâk kenz". |
+| 358 | nazım «كان دكانى» | "kân-ı dükkânı" | — |
+| 358 | nazım «بردندر» | "bendendir" | Ma‘nâ ve «پنداره» ile uyum. |
+| 358 | «ومؤكلده بى تكليف» | "ve müvekkilde bî-tekellüf" | "müvekkil de"; ma‘nâ: vekil kılan zahmetsiz kalır. |
+| 358 | «آب وكلدر» | "âb u ekldir" (su ve yiyecek) | "âb u gildir" (su ve balçık); "gıdâ-yı cism" bağlamı “ekl”i destekler. |
+| 358 | «متوطين» | "mütevattın" | — |
+| 359 | nazım «مجرد يرده دارم يوق» | baskıdaki harfler | Ma‘nâ kapalı; en zayıf okumalardandır. |
+| 359 | nazım «كوكلكم باب مولادر» | "Göñlüm bâb-ı Mevlâdır" | "Göñülgâh". |
+| 359 | «حضور مقبلدن» | "huzûr-ı mukbilden" | "Mukbil" (yönelen) Allah kastı olabilir. |
+| 359 | «انلرى ارادات وارتكابدر» | "irâdât ve irtikâb" | — |
+| 360 | Farsça kıt‘a «پر كدرست» | "pür-kederest" | Baskıda «بر» gibi. |
+| 360 | «بر ارقه اوزرينه» | "bir arka üzerine" (tümsek) | — |
+| 360 | mesnevî «خمكشته» | "ham-geşte" (bükülmüş) | — |
+| 361 | mesnevî «هر كسه‌يى منتدر» | "her kese bî-minnetdir" | — |
+| 361 | mesnevî «صانئه ارزاقكى» | "Sâni‘e erzâkıñı" | Ma‘nâ kapalı. |
+| 361 | «حسونى ظهرنده» | "hubûbı zahrında" (tanelerin sırtında) | Bilinen söze göre; baskı harfleri «حبوب»a uymuyor. |
+| 362 | «بلكه نفس ريسن قيلمشدر» | "belki nefs re’îsin kılmışdır" | Ma‘nâ kapalı; en zayıf okumalardandır. |
+| 362 | «متألم اولمدم ديمش قسم ايتمشدر» | "olmadım dimiş, kasem itmişdir" | "diyü kasem". |
+| 362 | mesnevî «قولن آچ قورمى» | "Kulun aç kor mı" | — |
+| 363 | Farsça mesnevî «ازلطام» | "Ez fitâm" | Mesnevî’deki bilinen lafız. |
+
+### Notlar
+
+- s. 354’ün üst kısmı 10’a aittir; Bâb-ı Sâlis başlığı “Göñül ferah dileme” nazmının altındadır.
+- s. 363’te Fasl-ı Sânî başlığından sonrası (tefvîz âyetleri) 12’ye aittir.
+- s. 355’teki kuş, dağlama, “bağla” gibi hadîsler baskıda Türkçe ma‘nâlarıyla verilmiştir; Arapça lafız eklenmedi.
+
+## 11 · Sadeleştirme
+
+Dosya: `sadelestirilmis/11-fenn-i-salis-bab-3-fasl-1.md`. Denetim betiğiyle blok eşleşmesi: aktarım 64 blok, sadeleştirme 64 eşlenen blok + 11 italik anlam paragrafı; bloklardaki ✱ (72) ve dipnot imleri birebir aynı. Dipnot 71/71, `[?]` 0, «…» ibareleri (51) aktarımla aynı. `hazirla.py` 700 parça, yaklaşık 6.590 kelime (~51 dk) üretti; okunuşta Arap harfi, `s. N`, dipnot imi sızıntısı yok.
+
+### Uygulanan kararlar
+
+- Âyet, hadîs ve şiir mealleri metin içine alındı; dipnotlarda yalnız kaynak ve baskı notu kaldı. Baskıda ayraç içindeki âyet dizisi (s. 354–355) ve tek âyetler (s. 356, 357, 363) Karar 03 gereği ayraçsız yazıldı. s. 355 sayfa imi âyetin içine düştüğü için ibare bölündü, meal s. 355’te verildi.
+- Nazım, mesnevî ve kıt‘a bloklarının (11 blok) altına italik anlam paragrafı yazıldı; sayfa imiyle bölünen iki manzûmede (s. 356–357, s. 360–361) her parçanın anlamı kendi sayfasında verildi. Nesir içindeki Arapça şiirlerin (s. 356, 357) ve Hz. Ali kıtasının (s. 361) meali Karar 10 gereği ibarenin ardından “…” içinde verildi.
+- Türkçe hadîs dizileri “Yine buyurmuştur: “…”” kalıbıyla verildi. s. 357–358’de sayfa imini aşan Üveys el-Karanî sözü Karar 02/07 gereği tırnaksız verildi. İki tevekkül kıssası (s. 360) ve Ebû Saîd kıssası (s. 362) sayfa imini aşmadığı için doğrudan söz olarak tırnağa alındı.
+- İlk geçişte tarih: Üveys el-Karanî (ö. 37/657), Hz. Ali (ö. 40/661), Ebû Saîd-i Hudrî (ö. 74/693); İsmail Fakîrullah (ö. 1147/1734) dipnotta.
+- Dört rızık türü (mazmûn, maksûm, memlûk, mev‘ûd) “üstlenilmiş, paylaştırılmış, mülk edinilmiş, vaat edilmiş rızık” diye verildi; “kıvâm-ı binye” "beden dayanağı" oldu.
+- s. 360 “bir garîb yidikçe ben yimem” anlam gereği “yemedikçe” diye verildi; Karar 07 gereği yeni numara açılmadı, not dn. 62’nin sonuna `[Sadeleştiren notu]` olarak eklendi.
+- s. 356 “Mollâ İbrâhîm” hitabı korunup “Molla İbrahim” yazıldı; yazarın adıdır.
+- Sözlüğe 13 satır eklendi. Sözlükte açıklanmış terimler (tevekkül, tefviz, rıza, teslim, masiva, tecerrüt, Rezzâk, Hayy, Levh-i Mahfûz, üns ve huzur) yeniden açıklanmadı; yalnız ilk geçişte bâb takdiminde tevekkül ve tefviz karşılıkları verildi.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 355 “Çü zâde-i ‘akl gelür misl-i ‘Îsâ” beyti "Akıl çocuğu İsa gibi gelir" diye kelimesi kelimesine verildi; anlam kapalı.
+- s. 359 nazmın 5. beyti (“Heyûlâdan bu sûretdir mücerred yerde dârım yok”) yorumla verildi.
+- s. 361 mesnevîde “Sâni‘e erzâkıñı muhtâc-ı taleb” mısraı yorumla verildi.
+- s. 362 “belki nefs re’îsin kılmışdır” "hatta nefsin başına geçmiştir" diye verildi; okuma tahminidir.
+- s. 358 “müvekkilde bî-tekellüf” "vekil kılan ise zahmetsiz ve kaygısız kalırken" diye verildi.
