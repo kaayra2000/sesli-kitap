@@ -1375,3 +1375,67 @@ Dosya: `sadelestirilmis/11-fenn-i-salis-bab-3-fasl-1.md`. Denetim betiğiyle blo
 - s. 361 mesnevîde “Sâni‘e erzâkıñı muhtâc-ı taleb” mısraı yorumla verildi.
 - s. 362 “belki nefs re’îsin kılmışdır” "hatta nefsin başına geçmiştir" diye verildi; okuma tahminidir.
 - s. 358 “müvekkilde bî-tekellüf” "vekil kılan ise zahmetsiz ve kaygısız kalırken" diye verildi.
+
+## 12 · Fenn-i Sâlis, Bâb 3, Fasıl 2 (s. 363–371)
+
+Dosya: `aktarim/12-fenn-i-salis-bab-3-fasl-2.md`. Kaynak: PDF s. 378–386 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Aktarım s. 363’ün ortasındaki «﴿فصل ثانى﴾» başlığıyla başlar (üstteki Farsça mesnevî 11’de kaldı), s. 371’de yedi Farsça rubâ‘înin sonunda, «﴿فصل ثالث﴾» (Sabr) başlığından hemen önce biter. Plan notundaki “s. 371’deki Farsça rubâ‘iyyât önceki fasla aittir” kaydı baskıyla doğrulandı.
+- Fasıl takdimi (“sekiz nev‘ ile”) ve sekiz nev‘ başlığının hepsi var: s. 363, 364, 365, 366, 367, 368, 369, 371 (plandaki sayfalarla aynı). Başlıklar baskıda satır içinde «❁ … ❁» ile verilmiş; önceki bölümlerdeki gibi başlık ve alt cümle ayrıldı. s. 370’te nev‘ başlığı yoktur; Nev‘-i Sâmin s. 371’in başındadır.
+- PDF s. 378–386 görüntüleri 200 dpi üretildi; sayfalar örtüşen şeritlerle (`scratchpad/s12/`), şüpheli yerler 1,6–4 kat ayrı kırpıntılarla okundu. Gömülü OCR katmanı kullanılmadı.
+- Sayfa imleri sayfanın başladığı yere kondu. s. 364 imi hadîs-i kudsînin ortasına düşer («… عَلٰى كَيْفِيَّةٍ / وَاحِدَةٍ …»); ibare oradan bölündü. s. 365, 367, 368, 369, 370 imleri cümle ortasındadır; s. 366 imi “terk-i tedbîr ve ihtiyâr / esâs-ı râh-ı ‘irfân” arasına düşer. s. 371 imi Nev‘-i Sâmin başlığından öncedir.
+- s. 363–364’te yirmi üç âyet baskıda ✱ ile ayrılarak art arda dizilmiş; her âyete ayrı dipnot verildi. s. 363’teki «وعسى ان تكرهوا شيئا ويجعل الله فيه خيرا كثيرا» (Nisâ 4:19) mushafta «فَعَسٰى»dır; baskıdaki «و» korundu, dipnotta belirtildi (dn. 11).
+- Manzûmeler: s. 364 Farsça nazım (7 beyit), s. 365 Türkçe nazım (7 beyit, mahlas Hakkı), s. 367 Farsça nazım (13 beyit; son beyit sütunların altında tek satır), s. 368 Farsça mesnevî (Behlül hikâyesi, 30 beyit), s. 369 Farsça nazım (18 beyit), s. 370 Farsça nazım (dâye, 18 beyit) **üç sütunludur**; 09–11’deki gibi satır satır sağ, orta, sol sütun sırasıyla okundu, kâfiye her birinde bu sırayı doğruluyor. s. 366 Türkçe nazım (9 beyit, radif “hayreti”, mahlas Hakkı) iki sütundur. s. 371’deki iki Arapça «(شعر)» (ikişer beyit) ve yedi Farsça rubâ‘î blok alıntıya alındı. Nesir içindeki Arapça beyitler (s. 365 iki, s. 366 bir, s. 367 bir) ve Türkçe «(بيت)» beyitleri (s. 364, s. 366) baskıdaki gibi satır içinde bırakıldı.
+- Kaynak ve atıflar ezberden verildi. Âyetler dışında kesin bilinenler yalnız kitap adıyla anıldı (bab/numara verilmedi): dn. 25 (uyku duâsı ve namaz sonrası zikir; birleşik lafız tespit edilemedi), dn. 26 (Buhârî’deki «جف القلم بما انت لاق»), dn. 31 (“sabır ilk sarsıntıdadır”), dn. 51 (leyletü’t-ta‘rîs). Mesnevî nispetleri (dn. 34, 46, 47) ve Senâ’î *Hadîka* nispetleri (dn. 52, 56) doğrulanmadı; özellikle Senâ’î nispeti tahminîdir. Kaynağı bulunamayanlar: hadîs-i kudsî (dn. 24), s. 364’teki Türkçe hadîs dizisi (dn. 27–30, 32–33), Arapça beyit ve şiirler (dn. 36, 37, 42, 45, 57, 58), sabah duâları (dn. 39–41), şeyhin sözü (dn. 48), peygamber kıssası (dn. 54), rubâ‘iyyât (dn. 59); dipnotlarına “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: müteakip kelime işaretleri (s. 363 alt, s. 364 «اولان», s. 366 «لاحق», s. 368 «زهر» vb.), süslü sayfa numaraları, görüntülerin altındaki “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime: aktarım ~7.400, sadeleştirme ~8.300 (dipnotlar dahil). Dipnot: 59. Nev‘: 8. Metinde `[?]` yoktur; tahmini okuma: 15 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 369 | «عجزينه تفكردر» | "‘aczine tefekkürdür" | "temekkündür"; harfler silik, ma‘nâ (aczini düşünmek) “tefekkür”ü destekliyor. En zayıf okuma. |
+| 369 | «اصلحى ايشلر وافضلى ايشلمز» | "aslahı işler ve efdali işlemez" | Ma‘nâ: en uygununu yapar, (her zaman) en üstününü değil; ardındaki misaller bunu doğruluyor. |
+| 366 | «كلشى كوزل ديوب اولدم اوله‌سيه اوله» | "gelişi güzel diyüb oldum olasıya ola" | Deyim okunuşu tahminî. |
+| 364 | «پس هر نيجه اولورسن اول اولدم اوله‌سيه سويله» | "her niçe olursañ ol, oldum olasıya söyle" | Ma‘nâ kapalı; "ne olduysam oyum de" diye sadeleştirildi. |
+| 364 | Farsça nazım «زانكه بى شد بار خرمن مى برند» | "Zân ki bî-şüd bâr-ı hırmen mî-berend" | Bilinen Mesnevî lafzı farklı olabilir (“bî-kişt”); baskı harfleri yazıldı. |
+| 364 | Farsça nazım «دين عجايز را كزيد» | "dîn-i ‘acâyiz-râ güzîd" | "‘acûz"; baskı «عجايز». |
+| 365 | «بو ملك قديرك قبضه‌سنده براسير» | "bu Melik-i Kadîriñ kabzasında bir esîrim" | "mülk-i Kadîr". |
+| 365 | nazım «سود ايله طول» | "sûd ile tol" | "sevd". |
+| 365 | nazım son beyit «كل اى حق» | "Gel ey Hakkı" | Baskıda «حق» gibi; mahlas olduğu için Hakkı okundu. |
+| 366 | «هر سوزى حقدن اكليوب» | "her sözi Hakdan añlayub" | "her sûzi … eşidüb". |
+| 366 | «اغياردن فراغكه مترقب اولمه» | "Agyârdan ferâgıña mütereggıb olma" | — |
+| 367 | «انسانك كلامى سقطدر» | "kelâmı sakatdır" | — |
+| 368 | Farsça mesnevî «شرح كو اين را بيان كن ليك نيك» | "Şerh gû … lîk nîk" | "nîk nîk". |
+| 370 | Farsça nazım «بخروش پيش قاضى شو» | "bi-hurûş pîş-i Kâzî şev" | — |
+| 371 | 4. rubâ‘î son mısra‘ | "Çün bî-tû karâr-ı în dem ü ân dem dâdend" | Vezin aksıyor; harfler baskıdaki gibi. |
+
+### Notlar
+
+- s. 363’ün üst kısmı (Farsça mesnevî) 11’e, s. 371’in alt kısmı (Fasl-ı Sâlis başlığı ve sonrası) 13’e aittir.
+- s. 364’teki hadîsler baskıda Türkçe ma‘nâlarıyla verilmiştir; Arapça lafız eklenmedi.
+
+## 12 · Sadeleştirme
+
+Dosya: `sadelestirilmis/12-fenn-i-salis-bab-3-fasl-2.md`. Blok eşleşmesi: aktarım 57 blok, sadeleştirme 57 eşlenen blok + 11 italik anlam paragrafı; ✱ (62) ve «…» ibareleri (41) birebir aynı. Dipnot 59/59, `[?]` 0. `hazirla.py` 711 parça, yaklaşık 6.900 kelime (~53 dk) üretti; okunuşta Arap harfi, `s. N`, dipnot imi, ✱ sızıntısı yok.
+
+### Uygulanan kararlar
+
+- Âyet, hadîs, duâ ve nesir içindeki Arapça beyitlerin mealleri ibarenin ardından “…” içinde verildi; dipnotlarda yalnız kaynak ve baskı notu kaldı. s. 364 sayfa imi hadîs-i kudsînin içine düştüğü için ibare bölündü, meal s. 364’te verildi.
+- Blok manzûmelerin (11 blok) altına italik anlam paragrafı yazıldı. Nesir içindeki iki Türkçe beyit (s. 364, s. 366) aslıyla bırakılıp anlamı “…” içinde verildi.
+- “(Rubâ‘iyyât)” → “(Rubailer)”, “(Şi‘r)” → “(Şiir)”, “(Beyt)” → “(Beyit)”. “Müfevviz” "işini Allah’a bırakan", “teslîm-i ızdırârî / ihtiyârî” "zorunlu / iradî teslim", “hısn” "kale", “mâ’-ı şa‘îr” "arpa suyu" diye verildi.
+- s. 364 “zirve-i îmân” ve diğer Türkçe hadîsler “Yine buyurmuştur: “…”” kalıbıyla verildi. s. 364 “Yine buyurmuştur ki size lâzımdır …” sözünün yalnız ilk cümlesi tırnağa alındı; “ya‘nî” ile başlayan açıklama yazarındır.
+- Sözlüğe 11 satır eklendi. Sözlükte açıklanmış terimler (tefviz, teslim, rıza, kabz/bast, hâtır, tecerrüt, murâkabe, Mukallib) yeniden açıklanmadı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 364 Farsça nazmın 3.–4. beyitleri (“Merd şüd dîn-i ‘acâyiz-râ güzîd”, “bî-şüd bâr-ı hırmen”) yorumla verildi.
+- s. 365 Türkçe nazımda “Yürü hıfz eyle tertîb-i cünûnı” ve “Var ol ma‘mûre kim sen anda idiñ” beyitleri kelimesi kelimesine verildi; anlam kapalı.
+- s. 366 Türkçe nazımda “Kim ser-i serverlik ister hâk-pâ-yı hayreti” "başlığın başı hayretin ayağının toprağını ister" diye verildi.
+- s. 369 “hısnıñ hısnı … ‘aczine tefekkürdür” cümlesi tahmini okumaya dayanır.
+- s. 371 rubâ‘îlerin anlamı serbest verildi; özellikle 4. ve 5. rubâ‘î.
