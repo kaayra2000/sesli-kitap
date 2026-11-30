@@ -34,4 +34,10 @@ Telif kuralı değişmez: yazarın ve varsa çevirmenin ölüm yılı yetkili bi
 ## Bekleyen aramalar
 
 - Mârifetnâme s. 28–29: TBMM taramasında yok. Başka bir 1330 nüshası ya da başka bir baskı lazım (bkz. `kitaplar/marifetname/plan.md`).
+  - 2026-11-30 araması: İnternette serbest erişimli tam tarama bulunamadı.
+    - İstanbul 1310 baskısı (Matbaa-i Âmire, 16 + 564 s.) da 564 sayfa. Sayfa düzeni muhtemelen 1330 ile aynı; s. 28–29 için en iyi aday. Yalnız sahaf ilanında görüldü.
+    - NYPL Spencer Turk. MS 12 (1245/1829 yazması): yalnız 3 minyatür görüntüsü var.
+    - Princeton Islamic MSS NS 961q (1792–1809 yazması): görüntü yok.
+    - İTÜ Nadir Eserler kaydı (nadireserko/220113): site zaman aşımına uğradı, kullanıcı kendi tarayıcısından bakmalı.
+    - Kalan yollar: Milli Kütüphane ve Yazma Eserler Kurumu (yazmalar.gov.tr; ikisi de üyelik istiyor), HathiTrust ve Google Books (kullanıcının tarayıcısından).
 - el-Munkız mine'd-Dalâl tercümesi (Said ve Zihnî, Matbaa-i Âmire 1287/1870, 2. baskı 1289/1872): tarama bulunamadı.
