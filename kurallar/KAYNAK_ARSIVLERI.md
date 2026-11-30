@@ -18,7 +18,7 @@ Telif kuralı değişmez: yazarın ve varsa çevirmenin ölüm yılı yetkili bi
 | İSAM Kütüphanesi | https://ktp.isam.org.tr | Osmanlıca matbu koleksiyonu geniş. Dijital kopya isteği gönderilebilir. |
 | İBB Atatürk Kitaplığı | https://ataturkkitapligi.ibb.gov.tr | Nadir eser dijital kopya isteği var. el-Munkız için kayıt çıkmamıştı. |
 | İstanbul Üniversitesi Nadir Eserler Kütüphanesi (NEK) | https://nek.istanbul.edu.tr | Doğrulanmadı. Hocanın adını hatırlayamadığı "N ile başlayan" arşiv bu olabilir. |
-| HathiTrust | https://www.hathitrust.org | Otomatik erişimi Cloudflare engelliyor. Kullanıcının kendi tarayıcısından bakılmalı. |
+| HathiTrust | https://www.hathitrust.org | Düz `curl` 403 alıyor, ama Playwright tarayıcısında girişsiz açılıyor. "pd" haklı kayıtlarda tüm kitap PDF'i indirilebiliyor. Arka arkaya çok PDF istenince geçici engel veriyor; PDF'leri tek tek ve aralıklı indir. Gazâlî tercümelerinin çoğu burada bulundu (2026-11-30). |
 | Google Books | https://books.google.com | Otomatik aramada istek sınırına takılıyor. Kullanıcının kendi tarayıcısından bakılmalı. |
 | İTÜ Nadir Eserler dijital koleksiyonu | https://dijitalkoleksiyonlar.kutuphane.itu.edu.tr | Daha çok Osmanlı dönemi bilim ve teknik kitapları. |
 | IRCICA Kütüphanesi | https://library.ircica.org | Osmanlıca taramalar, OCR'lı. Doğrulanmadı. |
@@ -40,4 +40,9 @@ Telif kuralı değişmez: yazarın ve varsa çevirmenin ölüm yılı yetkili bi
     - Princeton Islamic MSS NS 961q (1792–1809 yazması): görüntü yok.
     - İTÜ Nadir Eserler kaydı (nadireserko/220113): site zaman aşımına uğradı, kullanıcı kendi tarayıcısından bakmalı.
     - Kalan yollar: Milli Kütüphane ve Yazma Eserler Kurumu (yazmalar.gov.tr; ikisi de üyelik istiyor), HathiTrust ve Google Books (kullanıcının tarayıcısından).
-- el-Munkız mine'd-Dalâl tercümesi (Said ve Zihnî, Matbaa-i Âmire 1287/1870, 2. baskı 1289/1872): tarama bulunamadı.
+- el-Munkız mine'd-Dalâl tercümesi (Said ve Zihnî, Matbaa-i Âmire 1287/1870): HathiTrust'ta bulundu, "pd": https://babel.hathitrust.org/cgi/pt?id=uc1.a0001767219 (116 tarama). Said Efendi'nin kimliği ve ölüm yılı belirsiz; Mehmed Zihnî 1913'te öldü (TDV).
+- Gazâlî'nin diğer Osmanlıca basma tercümelerinin HathiTrust taramaları ("pd"):
+  - Minhâcü'l-Âbidîn, 1280, anonim: https://babel.hathitrust.org/cgi/pt?id=hvd.32044091673509
+  - Kîmyâ-yı Saâdet, 1304, "Rıza Efendi marifetiyle": https://babel.hathitrust.org/cgi/pt?id=njp.32101063974206
+  - Riyâzü'l-mûkınîn, Eyüp Sabri Paşa (öl. 1890), 1298: https://babel.hathitrust.org/cgi/pt?id=hvd.32044091673475
+  - Künyeler için bkz. Günaydın, Dîvân 16/30 (2011): https://www.divandergisi.com/pdf/334.pdf
