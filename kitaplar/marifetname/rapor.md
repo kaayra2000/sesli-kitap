@@ -1523,3 +1523,97 @@ Dosya: `sadelestirilmis/13-fenn-i-salis-bab-3-fasl-3.md`. Blok eşleşmesi: akta
 - s. 375 Farsça mesnevînin ilk üç beyti ve “û bes ân bûd” mısra‘ı serbest verildi.
 - s. 375 hikâyede “katırcı oğlu … katırlarını elden çıkarmış” okuması tahminîdir.
 - s. 377–378 Senâ’î nazmında 6., 10., 22. ve 41. beyitlerin anlamı yorumla verildi.
+
+## 14 · Fenn-i Sâlis, Bâb 3, Fasıl 4 (s. 378–385)
+
+Dosya: `aktarim/14-fenn-i-salis-bab-3-fasl-4.md`. Kaynak: PDF s. 393–400 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Aktarım s. 378’in ortasında, Senâ’î’nin 41 beyitlik Farsça nazmının son mısra‘ından (“Çeşm ber-dûz pes tû nâzır şev”) hemen sonra gelen «﴿فصل رابع﴾ اصول اربعهٔ راه عرفانك دردنجى اصلى اولان رضانك …» başlığıyla başlar (nazım 13’te kaldı).
+- Bitiş: s. 385’te *Tefvîznâme* (30 bent) ve altındaki iki kapanış satırının (“Vallâhi güzel itmiş … N’itmişse güzel itmiş”) hemen ardından «﴿باب رابع﴾ مطلب اعلا اولان معرفت مولا …» başlığı gelir; aktarım bu başlıktan önce biter. Bâb-ı Râbi‘ ve onun Fasl-ı Evvel’i aynı sayfanın alt kısmındadır (15. bölüm). Plan (`plan.md`, 14. ve 15. satır kaydı: 378–385; Bâb-ı Râbi‘ 385) ile uyuşur.
+- Fasıl takdimi (“altı nev‘ ile”) ve altı nev‘ başlığının hepsi var: s. 378, 379, 380, 381, 382, 383 (fihristteki sayfalarla aynı).
+- PDF s. 393–400 görüntüleri 200 dpi üretildi (`scratchpad/s14/`); satır konumları yatay izdüşümle bulunup örtüşen 6 satırlık şeritlere bölündü, manzûmeler sütun sütun 1,4–1,8 kat, şüpheli kelimeler 2–4 kat büyütülmüş kırpıntılarla okundu. Gömülü OCR katmanı kullanılmadı.
+- Sayfa imleri: s. 379 imi “Ve buyurmışdır ki / kemâl-i îmân” arasına; s. 380 imi Nev‘-i Sânî nazmının 6. ve 7. beyti arasına (son beyit s. 380’in başında tek satırdır); s. 381 imi Nev‘-i Sâlis nazmının 5. ve 6. beyti arasına; s. 382 imi “(Nazm)” etiketi (s. 381’in sonunda) ile Câmî nazmı arasına; s. 383 imi “bir meşakkat irişürse / Rabb-i Vedûdıñ” arasına; s. 384 imi “anlarıñ sikl / ve zararlarından” arasına; s. 385 imi “(Tefvîznâme)” etiketi ile manzûme arasına düşer. Bölünen nazımlar iki blok alıntıya ayrıldı.
+- s. 378’de dokuz âyet ve yedi hadîs-i kudsî ✱ ile art arda dizilmiş; her birine ayrı dipnot verildi. Üç kudsî ibare (“Senin için … şifa yoktur … yarının namazını … yaklaşamazlar”) baskıda ✱ olmadan bitişiktir, tek «…» içinde bırakıldı (dn. 13). «مغفرة من الله ورضوان» ile «يبشرهم برحمة منه» arasında ✱ yok ve ikincisinde «ربهم» düşmüş (dn. 4); Tevbe 9:72’de mushaftaki «هو» yok (dn. 5). Baskıdaki biçim korundu.
+- Manzûmeler: s. 379 Türkçe nazım (7 beyit, -â hoş, mahlas Hakkı) ve s. 382 Câmî’nin Farsça nazmı (23 beyit, mahlas Câmî) ve s. 383 Mevlânâ’nın *Mesnevî*’sinden 40 beyit **üç sütunludur**; satır satır sağ, orta, sol sütun sırasıyla okundu, kâfiye her birinde bu sırayı doğruluyor (beyitler birer satırı aşarak bir sonraki satıra geçer). s. 379–380 (7 beyit, redif “olmışdır”) ve s. 380–381 (9 beyit, -în) Türkçe nazımlar iki sütunludur. s. 385 *Tefvîznâme* beş sütunludur: ilk üç sütun bendin mısra‘ları, son iki sütun nakarat (“Mevlâ görelim neyler / Neylerse güzel eyler”); 30 bendin her biri nakaratıyla birlikte beş satırlık bir bent olarak yazıldı, kapanış satırları son bent yapıldı.
+- Nesir içinde ✱ ile dizilmiş manzûmeler satır içinde bırakıldı: Türkçe kıt‘a (s. 379), Arapça şiirler (s. 380, 381 iki, 384 iki).
+- Kaynak ve atıflar ezberden verildi; âyetler dışında kesin bilinenler yalnız kitap adıyla anıldı: dn. 17 (Nesâî, Ahmed b. Hanbel; benzer lafız), 20 (Taberânî; benzer lafız), 21 (Beyhakî, *Şu‘abü’l-îmân*), 24 (Tirmizî), 53 (Müslim’e işaret). *Mesnevî* (dn. 48) yalnız ilk kısmı için I. cilde bağlandı; Câmî nazmının eseri (dn. 41) doğrulanmadı. Kaynağı bulunamayanlar (hadîs-i kudsîler, Türkçe hadîslerin çoğu, peygambere ‘itâb rivâyeti, Arapça şiirler, İbn Mes‘ûd’a hitap edilen hadîs) için “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: müteakip kelime işaretleri (s. 378 «كمال», s. 380 «جسم», s. 382 «رب», s. 384 «حق»), süslü sayfa numaraları, s. 385 altındaki forma imi «(– ٤٩ – معرفتنامه –)», “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime: aktarım ~6.700, sadeleştirme ~7.600 (dipnotlar dahil). Dipnot: 54. Nev‘: 6. Metinde `[?]` yoktur; tahmini okuma: 37 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 378 | «وربيسى قضاسنه راضى اولمشلردر» | "ve Rabbisi kazâsına râzî olmışlardır" | Özne tekil, yüklem çoğul; baskıdaki gibi. |
+| 378 | «بيلسكونكه» | "bilsegün ki" (bilsin ki) | Eski emir kipi; "bilesin ki". |
+| 378 | «مغفرة من الله ورضوان يبشرهم برحمة منه» | iki ayrı âyet («…» «…») | Arada ✱ yok; Hadîd 57:20 ve Tevbe 9:21. |
+| 379 | nazım «حبيب حقدن اوكرن كيميا خوش» | "Habîb Hakdan ögren kîmyâ hoş" | "Tabîb"; hitap olarak okundu. Zayıf. |
+| 379 | nazım «نه كيم الله ايدرسه ور رضا خوش» | "iderse vir rızâ hoş" | "vur". |
+| 379 | nazım «كلور چون قلبكه» | "Gelür çün kalbiñe" | — |
+| 379 | nazım «هركز دوكنمز» | "hergiz dükenmez" (tükenmez) | "dögünmez". |
+| 379 | «قبول مجارى حكم جبادر» | "kabûl-i mecârî-i hükm-i Cebbârdır" | Baskıda «ر» eksik görünür; seci‘ ("ihtiyârdır") okumayı destekler. |
+| 379 | kıt‘a «اكله‌مزكه» | "añlamaz ki" | — |
+| 379 | kıt‘a «هميشه خوف ورجادر بونى ثواب وعقاب» | "bunı sevâb u ‘ıkâb" | Anlam kapalı. Zayıf. |
+| 379 | «قضايه راضى اولان ارواحدر» | "ervâhdır" | Seci‘ «ابراردر» "ahrârdır"ı düşündürür; sadeleştirmede öyle verildi (dn. 28). |
+| 379 | nazım «كوكلمز مملكتدركه كرمكله خوش طوت» | "Göñlümüz memleketdir ki keremiñle hoş tut" | — |
+| 379 | nazım «دم عشقكله پر ايتكيم اوهوا اولمشدر» | "Dem-i ‘aşkıñla pür itdigim o hevâ olmışdır" | "bir itdigim"; ب/پ seçilmiyor. Zayıf. |
+| 380 | nazım «قوى اولسون ظرف طين» | "kavî olsun zarf-ı tîn" | Anlam kapalı. Zayıf. |
+| 380 | nazım «كه صو نقشندن كلوركه اتمك واتدن» | "Geh su nakşından gelür geh etmek ü etden" | "etmek" = ekmek; "andan". |
+| 380 | nazım «انكبين» | "engübîn" (bal) | — |
+| 380 | «ترحيب اوفى» | "terhîb-i evfâ" | — |
+| 381 | nazım «امين سر حق اول تامدام» | "emîn-i sırr-ı Hak ol tâ-müdâm" | — |
+| 381 | «وجودكله» | "vücûda gele" | — |
+| 381 | «نيه منجر اوله‌جقدر» | "niye müncerr olacakdır" | — |
+| 381 | «(بيت) انشد» | "(Beyt) Enşede:" | — |
+| 382 | Câmî «منه ازبو الهوسى برخود بند» | "Me-neh ez bu’l-hevesî ber hod bend" | — |
+| 382 | Câmî «نامرادى ننهد بروى داغ» | "Nâ-murâdî nenehed ber rûy dâg" | — |
+| 382 | Câmî «بى رضاى توكل باغ نعيم» | "Bî rızâ-yı tû gül-i bâg-ı na‘îm" | "tevekkül" okunuşu vezne ve anlama uymuyor. |
+| 382 | «پس اهتمام وحذر ارتقدر» | "hazer artukdur" | — |
+| 382 | «مكر كيم حق تعالى … امداد ايليه» | "Meger kim" | — |
+| 383 | «بلادن نه قاچارمشدر» | "ne kaçarmışdır" | "nice kaçarmışdır". |
+| 383 | Mesnevî «كفت ايزدهم رقود زين مرم» | "Güft Îzed hüm rukûd zîn merem" | — |
+| 383 | Mesnevî «جان ايشان مست نبوددر ودل» | "Cân-ı îşân mest nebved der vecel" | Kâfiye (ecel) "vecel"i gerektirir. |
+| 383 | Mesnevî «هيچ ازو رنجد دل زندانى» | "Hîç ez û rencîde dil zindânî’î" | — |
+| 383 | Mesnevî «بصحراى فراخ» | "ferâh" (geniş) | "ferâg"; kâfiye (menâh) "ferâh"ı gerektirir. |
+| 383 | «تيقن قيلدكسه» | "tayakkun kıldıñsa" | — |
+| 384 | «واقع اولمش براوقدر» | "vâki‘ olmış bir okdur" | "bir emrdir". |
+| 384 | «كلبى خستيله» | "kelbi hıssetiyle" | "hısmetiyle"; nokta seçilmiyor. Zayıf. |
+| 385 | Tefvîznâme «آرى آزاوى آزايج» | "Arı azavı azayıç" | Harf harf okundu; anlam kapalı, bağlam (ten çöplüğünden geç, gönül bahçesine göç) "arın" anlamını düşündürür. En zayıf okuma. |
+| 385 | Tefvîznâme «كل حيرته طال بريول» | "Gel hayrete tal bir yol" | "bir yol" = bir kere. |
+| 385 | Tefvîznâme «كه ايمن وكه خائف» / «هر قوله‌در امدادى» | "Geh eymen ü geh hâ’if" / "Her kuladır imdâdı" | "emîn" / "Her kulıñadır". |
+
+### Notlar
+
+- s. 378’deki hadîsler (kudsîler dışında) ve s. 382’deki iki hadîs baskıda Türkçe ma‘nâlarıyla verilmiştir; Arapça lafız eklenmedi.
+- s. 384 “mâ-sivâya i‘timâd itmek” baskıdaki gibi bırakıldı; bağlam “itmemek” ister (dn. 49).
+- s. 381’deki peygambere ‘itâb rivâyeti yazarın naklidir; kaynağı ve hangi peygamber olduğu belirtilmemiştir.
+- *Tefvîznâme* yazarın kendi manzûmesidir; YouTube adı (“Mevlâm Görelim Neyler”) buradan gelir. Baskıda nakarat “Mevlâ görelim neyler”dir.
+
+## 14 · Sadeleştirme
+
+Dosya: `sadelestirilmis/14-fenn-i-salis-bab-3-fasl-4.md`. Blok eşleşmesi: aktarım 46 blok, sadeleştirme 46 eşlenen blok + 8 italik anlam paragrafı; ✱ (63) ve «…» ibareleri (36) birebir aynı. Dipnot 54/54, `[?]` 0. `hazirla.py` 684 parça, yaklaşık 6.343 kelime (~49 dk) üretti; okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ` sızıntısı yok.
+
+### Uygulanan kararlar
+
+- Âyet, hadîs-i kudsî, dua ve nesir içindeki Arapça şiirlerin mealleri ibarenin ardından “…” içinde verildi; dipnotlarda yalnız kaynak ve baskı notu kaldı.
+- Blok manzûmelerin (8 blok; Nev‘-i Sânî ve Nev‘-i Sâlis nazımları sayfa imiyle ikiye bölündüğü için her parçanın anlamı kendi sayfasında) altına italik anlam paragrafı yazıldı. Nev‘-i Sâlis nazmının Arapça mısra‘ı anlam paragrafında Türkçe verildi.
+- s. 379 Türkçe kıt‘a satır içinde aslıyla bırakıldı, anlamı ardından “…” içinde verildi (Mârifetnâme 13 kararı).
+- Türkçe hadîsler “Yine buyurmuştur: “…”” kalıbıyla verildi; s. 379 imini aşan hadîs dolaylı anlatıldı.
+- “Suht” her yerde “öfke / öfkelenmek”, “suht-ı kazâ” “kazaya öfkelenmek”, “cez‘ ve feza‘” sözlükteki gibi “sızlanıp feryat etmek” diye verildi. “Makzî” ayraçta korundu (kaza / hükmedilen şey ayrımı).
+- Dizgi hataları (Mârifetnâme 04 kararı): s. 379 “ervâhdır” → “hürlerdir” (dn. 28’e `[Sadeleştiren notu]`), s. 384 “i‘timâd itmek” → “güvenmemek” (dn. 49 `[Sadeleştiren notu]` olarak yeniden yazıldı).
+- İbn Mes‘ûd’a (ö. 32/652-53) ve Câmî’ye (ö. 898/1492, anlam paragrafında) ilk geçtiği yerde ölüm tarihi verildi.
+- Yeni karar (Karar günlüğü, 2026-12-02): nakaratlı çok sütunlu manzûme (*Tefvîznâme*) bent bent blok alıntıda verilir, nakarat her bentte yazılır; altına bütün bentlerin tek bir italik anlam paragrafı yazılır, nakaratın anlamı yalnız başta ve sonda söylenir.
+- Sözlüğe 10 satır eklendi. Sözlükte açıklanmış terimler (tevekkül, tefviz, teslim, rıza, fena, fakr, marifet, üns ve huzur, Vedûd, Raûf, Rezzâk, Cebbâr, Mukallibü’l-kulûb, mak‘ad-ı sıdk, ‘avârız-ı erba‘a, cez‘ ve feza‘) yeniden açıklanmadı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 385 *Tefvîznâme*’nin 22. bendinin ilk mısra‘ı (“Arı azavı azayıç”) okunamadı; anlam bağlamdan “Arın” diye verildi.
+- s. 379 Türkçe nazmın ilk beyti (“Habîb Hakdan ögren”) ile kıt‘anın ikinci mısra‘ı (“bunı sevâb u ‘ıkâb”) yorumla verildi.
+- s. 380 Türkçe nazmın 2. beyti (“kavî olsun zarf-ı tîn”) kapalıdır.
+- s. 383 *Mesnevî*’nin 6. ve 20. beyitleri ile s. 382 Câmî nazmının 7. ve 9. beyitleri serbest verildi.
+- s. 384 “kelbi hıssetiyle” okuması tahminîdir.
