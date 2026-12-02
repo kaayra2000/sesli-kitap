@@ -1439,3 +1439,87 @@ Dosya: `sadelestirilmis/12-fenn-i-salis-bab-3-fasl-2.md`. Blok eşleşmesi: akta
 - s. 366 Türkçe nazımda “Kim ser-i serverlik ister hâk-pâ-yı hayreti” "başlığın başı hayretin ayağının toprağını ister" diye verildi.
 - s. 369 “hısnıñ hısnı … ‘aczine tefekkürdür” cümlesi tahmini okumaya dayanır.
 - s. 371 rubâ‘îlerin anlamı serbest verildi; özellikle 4. ve 5. rubâ‘î.
+
+## 13 · Fenn-i Sâlis, Bâb 3, Fasıl 3 (s. 371–378)
+
+Dosya: `aktarim/13-fenn-i-salis-bab-3-fasl-3.md`. Kaynak: PDF s. 386–393 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Aktarım s. 371’in son üç satırındaki «﴿فصل ثالث﴾» başlığıyla başlar (üstündeki yedi Farsça rubâ‘î 12’de kaldı). s. 378’de 41 beyitlik Farsça nazmın son mısra‘ından hemen sonra, sayfanın ortasında (ilk 14 satırın ardından) «﴿فصل رابع﴾ اصول اربعهٔ راه عرفانك دردنجى اصلى اولان رضانك …» başlığı gelir; aktarım bu başlıktan hemen önce biter.
+- Fasıl takdimi (“altı nev‘ ile”) ve altı nev‘ başlığının hepsi var: s. 371, 372 (son satırlar), 373, 374, 375, 376 (fihristteki sayfalarla aynı). Başlıklar baskıda satır içinde «﴿ … ﴾» ile verilmiş; önceki bölümlerdeki gibi başlık ve alt cümle ayrıldı.
+- PDF s. 386–393 görüntüleri 200 dpi üretildi; sayfalar örtüşen yatay şeritlere bölünüp (`scratchpad/s13/`) 1,6–2 kat, şüpheli kelimeler 3–5 kat büyütülmüş kırpıntılarla okundu. Gömülü OCR katmanı kullanılmadı.
+- Sayfa imleri sayfanın başladığı yere kondu. s. 372 imi “buyurmışdır ki:” ile âyet dizisinin arasına, s. 373 imi “ehlullâh / dimişlerdir ki” arasına, s. 374 imi “Pes / dünyâ ve âhiret hayrı” arasına, s. 375 imi “kazâ ve kaderi ‘âlemde / câridir” arasına, s. 376 imi “gurbete giden / pederiñ gelmişdir” arasına, s. 377 imi “Zîrâ ki ol tabîb / öyle bilmişdir” arasına düşer. s. 378 imi Senâ’î nazmının iki beyti arasına (21. ve 22. beyit) düşer; nazım iki blok alıntıya bölündü.
+- s. 372’de yirmi bir âyet baskıda ✱ ile ayrılarak art arda dizilmiş; her âyete ayrı dipnot verildi. «واصبر ان وعد الله حق» mushafta «فَاصْبِرْ»dır (Rûm 30:60; Mü’min 40:55, 77); baskıdaki «و» korundu (dn. 15).
+- Manzûmeler: s. 373 Türkçe nazım (9 beyit, mahlas Hakkı), s. 375 Farsça mesnevî (20 beyit, köpük ve deniz), s. 377–378 Senâ’î’ye nispet edilen Farsça nazım (41 beyit; s. 377’de 21, s. 378’de 20) **üç sütunludur**; 09–12’deki gibi satır satır sağ, orta, sol sütun sırasıyla okundu, kâfiye her birinde bu sırayı doğruluyor. Yazarın “bu kırk bir beyit” demesi Senâ’î nazmının sayımıyla tutuyor. s. 372 Türkçe gazel (7 beyit, redif yok, kâfiye -ûd) ve s. 374 Türkçe gazel (7 beyit, redif “neñe gerek”, mahlas Hakkı) iki sütundur. Bunlar blok alıntıya alındı.
+- Nesir içinde ✱ ile dizilmiş manzûmeler baskıdaki gibi satır içinde bırakıldı: Arapça beyit ve şiirler (s. 373 iki, s. 374 üç, s. 376 iki, s. 377 bir), Türkçe beyitler (s. 373 mülemma‘ beyit, s. 374, s. 376 iki, s. 376 beş beyitlik “Sabr kıl …” nazmı), Farsça kıt‘a ve rubâ‘î (s. 376), Farsça beyit (s. 376).
+- Kaynak ve atıflar ezberden verildi. Âyetler dışında kesin bilinenler yalnız kitap adıyla anıldı: dn. 23 (Beyhakî; Buhârî ve Müslim), 32 ve 37 (Buhârî ve Müslim), 38 ve 42 ve 66 (Tirmizî), 39 (Ahmed b. Hanbel), 53 (*Nehcü’l-belâga*), 56 (Hüdbe b. Haşrem), 63 (Buhârî ve Müslim, benzer lafız). Mesnevî nispeti (dn. 54) ve Senâ’î *Hadîka* nispeti (dn. 67) doğrulanmadı. Kaynağı bulunamayanlar: hadîs-i kudsîler (dn. 22, 62), s. 372’deki Türkçe hadîslerin çoğu, Eyyûb kıssası, Arapça ve Farsça şiirler, Hz. ‘Ömer sözü, dört ölüm sözü, Kudûrî hikâyesi; dipnotlarına “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: müteakip kelime işaretleri (s. 372 «ديمشلردركه», s. 376 «اويله» vb.), süslü sayfa numaraları, s. 377 altındaki forma imi «(– ٤٨ – معرفتنامه –)», görüntülerin altındaki “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime: aktarım ~6.000, sadeleştirme ~6.450 (dipnotlar dahil). Dipnot: 67. Nev‘: 6. Metinde `[?]` yoktur; tahmini okuma: 29 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 372 | nazım «بنسز قرار يوقدر اولور خوش بمله عود» | "olur hoş yanmala ‘ûd" | "bunla", "bimle"; harfler silik, öd ağacının yanınca koku vermesi bağlamı. En zayıf okumalardan. |
+| 372 | nazım «اى فانى شهيد مزاى مفخر شهود» | "Ey fânî şehîd-i mezâ-yı mefhar-ı şühûd" | "mezâyâ-yı"; ma‘nâ kapalı. Zayıf. |
+| 372 | nazım «عشاقه عشق بزنى دير حق اولسه‌لر» | "‘Uşşâka ‘aşk bizni dir Hakk olsalar" | "yerini", "birni"; vezin de aksıyor. Zayıf. |
+| 372 | nazım «اى يار شعله خواريمز» | "Ey yâr şu‘le-hârımız" | "hârımız" (hor); bağlam alevi yiyen. |
+| 372 | «صبر حسن يقينه تمكدر» | "hüsn-i yakîne yetmekdir" | "temekkündür", "itmekdir"; s. 373’teki «ثباته يتمكدر»da ي noktaları seçiliyor, «مواهبه تمكدر» ve s. 376 «مرادينه يتمشدر» aynı yapıda. |
+| 372 | «هر مصيبتدن اجتنابك اصليدر» | "her ma‘siyetden ictinâbıñ" | Baskıda «مصيبتدن» gibi; ‘ayn seçilmiyor. "musîbetden" ma‘nâya uymuyor. |
+| 372 | «صبر مردر آنى تجرع ايدن حردر» | "sabr mürrdür, anı tecerru‘ iden hurrdur" | "merddir … hurdur". |
+| 372 | «كتم ايدوب كمسه‌يه شكوا ايلسه» | "şekvâ eylemese" | Baskıda "eylese" gibi; ketm ile çelişir, hadîsin ma‘nâsı olumsuzu ister. |
+| 372 | «حبيم ايوب نيجه‌سن» | "Habîbim Eyyûb, niçesin" | «حبيبم»in kısaltılmış dizgisi. |
+| 372 | «كنديمز طوغرايوب المنه صبر ايده‌لم» | "kendimiz togrâyub elemine sabr idelim" | — |
+| 373 | nazım «هم بن وسن او ديمه اولدر فنا» | "Hem ben ü sen ü o dime oldur fenâ" | "ben ü sen o dime". |
+| 373 | nazım «كبرى قوى اول دل ايله بر آندن آل / كبره بدل انجلين كبريا» | "Kibri koy ol dil ile bir andan al / Kibre bedel ancılayın Kibriyâ" | «انجلين» = ancılayın (öyle). Beyit kapalı. |
+| 373 | nazım «تابته خاككده كوزل توتيا» | "Tâ bite hâkiñde güzel tûtiyâ" | "tâ ite". |
+| 373 | nazım «صابر اول اندن كانى بيل عطا» | "Sâbir ol andan geleni bil ‘atâ" | Baskı «كانى»; "kânı", "gâhî". |
+| 373 | «صبرقلوب ستر عيوبدر» | "Sabr-ı kulûb sitr-i ‘uyûbdur" | — |
+| 373 | «زلازلده وقور وشدائدده صبور» | "zelâzilde vakûr ve şedâ’idde sabûr" | — |
+| 374 | «ايكى عالمده آزاد اولمقدر يمده طلب دنيانك» | "ve hem de taleb-i dünyânıñ" | «يمده/بمده» belirsiz. Zayıf. |
+| 374 | Arapça beyit «طرقوا طرقوا الى المولى» | «طَرِّقُوا» | Hareke tahminî; "taraqû". |
+| 374 | nazım «دلده سياحت ايله بو زندان» | "Dilde siyâhat eyle" | "ile". |
+| 374 | nazım redif «نكا كرك» | "neñe gerek" | Eski Türkçe "neñe" (neye). |
+| 374 | nazım «دل خرم اولسه عشق ايله تيزترك ايدرسنى» | "tîz terk ider seni" | "tîz-terk idersin". |
+| 375 | Farsça mesnevî «چرخ كرد از اقضا كره كند» | "Çarh gerd ez iktizâ kürre küned" | "ez kazâ gerre". Zayıf. |
+| 375 | Farsça mesnevî «وانكه در ياديد اوبس آن بود» | "V’ân ki deryâ dîd û bes ân bûd" | Ma‘nâ kapalı. Zayıf. |
+| 375 | «بر قدرجى پورينه … قدرلرين يغما قيلمشدر» | "bir katırcı-pûrına … katırların yagmâ kılmışdır" | "kadırcı", "yüregine" («يورينه»), "bey‘ kılmışdır". Zayıf. |
+| 376 | «رضايى اوغلنه طيورمسيدر» | "duyurmasıdır" | «طويورمسى» kısaltılmış dizgisi. |
+| 376 | «موم مقصى اول» | "mûm-ı mukassî ol" | Arkadaki açıklamaya (fitil ateşinden acı duymayan mum) göre. |
+| 377 | «بو فرق بر بيتنى» | "bu kırk bir beytini" | Baskıda «فرق» gibi; nazmın 41 beyit olması «قرق بر»i doğruluyor. |
+| 377 | «واودركه حديث قدسيده» | "Ve odur ki" | "ve vârdır ki". |
+| 377 | Senâ’î nazmı «مال وميرانها ازوست ترا» / «كرنكى كر هزار» | "Mâl u mîrâshâ" / "Ger yekî ger hezâr" | "mîrânhâ" / "gürgekî"; harfler silik. |
+
+### Notlar
+
+- s. 371’in üst kısmı (yedi Farsça rubâ‘î) 12’ye, s. 378’in alt kısmı (Fasl-ı Râbi‘, kazaya rıza) 14’e aittir.
+- s. 372’deki hadîsler baskıda Türkçe ma‘nâlarıyla verilmiştir; Arapça lafız eklenmedi.
+- s. 374 Hz. ‘Alî ta‘ziyesindeki «مأمور» (dn. 53) ve s. 377 hadîs-i kudsîdeki «العزة» (dn. 62) baskıdaki gibi bırakıldı; bilinen lafızlar «مأزور» ve «العرّة»dır.
+- Kudûrî hikâyesi (s. 375–376) yazarın naklidir; tarihî doğruluğu tartışılmadı.
+
+## 13 · Sadeleştirme
+
+Dosya: `sadelestirilmis/13-fenn-i-salis-bab-3-fasl-3.md`. Blok eşleşmesi: aktarım 43 blok, sadeleştirme 43 eşlenen blok + 6 italik anlam paragrafı; ✱ (83) ve «…» ibareleri (35) birebir aynı. Dipnot 67/67, `[?]` 0. `hazirla.py` 563 parça, yaklaşık 5.365 kelime (~41 dk) üretti; okunuşta Arap harfi, `s. N`, dipnot imi, ✱ sızıntısı yok.
+
+### Uygulanan kararlar
+
+- Âyet, hadîs ve nesir içindeki Arapça beyitlerin mealleri ibarenin ardından “…” içinde verildi; dipnotlarda yalnız kaynak ve baskı notu kaldı.
+- Blok manzûmelerin (6 blok; Senâ’î nazmı s. 378 imiyle ikiye bölündüğü için her parçanın anlamı kendi sayfasında) altına italik anlam paragrafı yazıldı.
+- Yeni karar (Karar günlüğü, 2026-12-02): nesir içinde ✱ ile dizilmiş Türkçe ve Farsça manzûmeler (s. 373 mülemma‘ beyit, s. 374 ve 376 Türkçe beyitler, s. 376 Farsça kıt‘a, rubâ‘î ve beyit, “Sabr kıl …” nazmı) aslıyla satır içinde bırakıldı, anlamı ardından “…” içinde verildi.
+- s. 372 Türkçe hadîsler “Yine buyurmuştur: “…”” kalıbıyla verildi. Eyyûb kıssası sayfa içinde kaldığı hâlde dolaylı anlatıldı; yalnız Allah’ın hitabı tırnağa alındı.
+- “Cez‘ ve feza‘” her yerde “sızlanıp feryat etmek”, “tahammül” “dayanmak”, “te’ennî” “acele etmemek (teenni)”, “Sabûr” “sabrı veren, çok sabırlı olan Allah” diye verildi. Dört ölüm (beyaz, siyah, kırmızı, yeşil) adlarıyla korundu.
+- s. 374 Hz. ‘Alî sözündeki “me’mûr olursın” bağlamın tek okumaya zorlaması nedeniyle “günahkâr olursun” diye verildi; dn. 53’e `[Sadeleştiren notu]` eklendi (Mârifetnâme 04 kararı).
+- Senâ’î’ye ilk geçtiği yerde ölüm tarihi (ö. 525/1131), Kudûrî’ye dipnotta (ö. 428/1037) verildi. Hz. ‘Ömer ve Hz. ‘Alî’nin tarihleri önceki bölümlerde verildiği için tekrarlanmadı.
+- Sözlüğe 10 satır eklendi. Sözlükte açıklanmış terimler (tevekkül, tefviz, teslim, rıza, fena, beka, fakr, marifet, halvet, Vedûd, tûtiyâ, tevfik) yeniden açıklanmadı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 372 Türkçe gazelin 1., 3. ve 7. beyitleri tahmini okumaya dayanır; anlamı yorumla verildi.
+- s. 373 Türkçe nazmın 3. beyti (“Kibri koy ol dil ile bir andan al”) kapalıdır.
+- s. 375 Farsça mesnevînin ilk üç beyti ve “û bes ân bûd” mısra‘ı serbest verildi.
+- s. 375 hikâyede “katırcı oğlu … katırlarını elden çıkarmış” okuması tahminîdir.
+- s. 377–378 Senâ’î nazmında 6., 10., 22. ve 41. beyitlerin anlamı yorumla verildi.
