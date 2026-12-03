@@ -1711,3 +1711,151 @@ Dosya: `sadelestirilmis/15-fenn-i-salis-bab-4-fasl-1.md`. Blok eşleşmesi: akta
 - s. 389 5. nazmın 3. beyti (“Kılıca bu kadar kudretiñ”) serbest verildi.
 - s. 392 8. nazmın 1. ve 5. beyitleri (“mürîd”, “içre bir civânı”) yorumla verildi.
 - s. 388 3. nazmın 6. beyti (“yokuş u yaz u kış”) ve s. 387 “n’ile” tahminîdir.
+
+## 16a · Fenn-i Sâlis, Bâb 4, Fasıl 2, Nev‘ 1–10 (s. 395–406)
+
+Dosya: `aktarim/16a-fenn-i-salis-bab-4-fasl-2a.md`. Kaynak: PDF s. 410–421 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sânî yirmi dört nev‘dir ve uzundur. İki bölüme ayrıldı: 16a Nev‘ 1–10’u, 16b Nev‘ 11–24’ü kapsar.
+- Başlangıç: s. 395’te, 15. bölümün son mesnevîsinden hemen sonra gelen «﴿فصل ثانى﴾ محبة الله مقصد اقصى …» başlığı. Fasıl başlığı ve takdimi (“… yigirmi dört nev‘ ile beyân ve ‘ıyân ider.”) aktarıma dahildir.
+- Bitiş: s. 405’in sonundaki 9 beyitlik “Merhabâ ey ‘aşk-ı bâkî” nazmı. Sonraki «﴿نوع حادى عشر﴾» başlığı s. 406’nın üstündedir; aktarım bu başlıktan önce biter. s. 406’dan hiçbir satır aktarılmadı.
+- On nev‘ başlığı da baskıda vardır. Her nev‘ şu düzende gelir: tanıtım satırı, “(Ey ‘azîz) Ma‘lûm olsun ki …” nesri ve “(Nazm)” manzûmesi.
+- PDF s. 410–421 görüntüleri 200 dpi üretildi (`scratchpad/s16a/`). Satırlar örtüşen şeritlerle okundu. Manzûmeler sütun sütun büyütülmüş kırpıntılarla okundu. Şüpheli kelimeler 2–4 kat büyütüldü. Gömülü OCR katmanı kullanılmadı.
+- Sayfa imleri şu yerlere düşer:
+  - s. 396: 1. nazmın 6. ve 7. beyti arasına. Nazım iki blok alıntıya ayrıldı.
+  - s. 397: “her mahabbet / sâkıt” arasına.
+  - s. 398: “kulûb-ı / ‘ibâda” arasına.
+  - s. 399: “ki anı / evliyâsı” arasına.
+  - s. 400: “âsân gelür / ve şevk” arasına.
+  - s. 401: “eltâf / ve keremlerin” arasına.
+  - s. 402: “şâyib / olur” arasına.
+  - s. 403: “kılmışdır, / lâkin” arasına.
+  - s. 404: “Nitekim / dinilmişdir” arasına.
+  - s. 405: “firâk oldukda / mahbûbuñ firâkını” arasına.
+- Nev‘-i Evvel’de on altı âyet ve on bir kudsî ibare ✱ ile art arda dizilmiştir. Her birine ayrı dipnot verildi.
+- Nev‘-i Sânî’deki hadîsler baskıda yalnız Türkçe tercümeleriyle verilmiştir. Arapça lafız eklenmedi. Üç dua Arapçadır.
+- On manzûme vardır. Sütunlar satır satır sağdan sola okundu; kâfiye her birinde bu sırayı doğruluyor:
+  - 1. nazım: 7 beyit, iki sütun, mahlas Hakkı.
+  - 2. nazım: 7 beyit, iki sütun, mahlas Hakkı.
+  - 3. nazım: murabba‘, 7 dörtlük, dört sütun. Her satırda bir dörtlük vardır. Mahlas Hakkı.
+  - 4. nazım: 7 beyit, üç sütun. Beyitler satırdan satıra akar. Redif “istemem”; açık mahlas yok.
+  - 5. nazım: 9 beyit, iki sütun, redif “ey dost”, mahlas Hakkı.
+  - 6. nazım: 9 beyit, üç sütun, beyitler satırdan satıra akar. Mahlas Hakkı.
+  - 7. nazım: 7 beyit, dört sütun. Her satırda bir beyit vardır. Mahlas Hakkı.
+  - 8. nazım: 7 beyit, dört sütun. Her satırda bir beyit vardır. Mahlas Hakkı.
+  - 9. nazım: 7 beyit, iki sütun, kâfiye “-ânı”; beyitlerin çoğu “‘Aşk” kelimesiyle başlar. Mahlas Hakkı.
+  - 10. nazım: 9 beyit, iki sütun, tekrarlı redif. Mahlas Hakkı.
+- Nesir içindeki beyitler satır içinde bırakıldı. Arapça (Şi‘r) ve (Beyt) yerleri: s. 397 (iki kez), 398, 400, 401, 402, 403, 404, 405 (üç kez). Türkçe beyitler: s. 396, 397, 405. Farsça beyitler: s. 403, 405 (iki kez).
+- Kaynaklar ezberden verildi. Kesin bilinenler yalnız kitap adıyla anıldı:
+  - Hadîsler: dn. 20 (Buhârî, kısmen), 29, 31, 32, 35 (Buhârî ve Müslim), 30, 102 (Müslim), 37 (Nesâî), 44 (ilk kısmı Buhârî ve Müslim), 46 (ses kısmı Ebû Dâvûd ve Nesâî), 49, 50 (Tirmizî, benzer lafız), 51 (Nesâî, benzer lafız), 86 (Buhârî, benzer lafız).
+  - Farsça beyitler: dn. 96 (Mevlânâ, *Mesnevî*, yeri doğrulanmadı), 97 (Hâfız, *Dîvân*), 100 (*Mesnevî*, II).
+  - Âyetler: Bakara 2:143, 2:195, 2:207, 2:222, 2:36; Hac 22:65; Âl-i İmrân 3:30, 3:31, 3:76; Mâide 5:13, 5:42, 5:54; Tâhâ 20:39, 20:41; Nisâ 4:79; Hûd 11:90; Yâsîn 36:58; Rûm 30:21; Lokmân 31:20; İbrâhîm 14:34; Nahl 16:18; Kâf 50:30; Enfâl 8:63.
+  - Öbürlerinde “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: müteakip kelime işaretleri, süslü sayfa numaraları, s. 401 «(– ٥١ – معرفتنامه –)» forma imi, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar hariç): aktarım ~7.600, sadeleştirme ~9.100.
+- Dipnot: 104. Nev‘: 10. Manzûme: 10 (11 blok).
+- Metinde `[?]` yoktur. Tahmini okuma: 57 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 395 | «واسماء خواصن» | "esmâ ve havâssın" | "esmâ-i havâss". |
+| 395 | «طيورمشدر» | "tuyurmışdır" (duyurmuştur) | — |
+| 395 | «على اكفك» | «عَلَيَّ اَكْفِكَ» | Baskıda «على»; "bana yönel, sana yeteyim" anlamı «عليّ»yi gerektirir. |
+| 395 | «من رضوان» | «مِنْ رِضْوَانٍ» | Zamir yok; baskıdaki gibi bırakıldı. |
+| 395 | nazım «بزدن» | "bizden" | — |
+| 395 | nazım «اراغه» | "Irâga" | — |
+| 396 | nazım «جامى» | "câmı" | — |
+| 396 | «محبت جمالدر» | "Muhibb-i Cemâldir" (2. nazım) | Hadîs bağlamı ("güzeli sever"). |
+| 396 | «حب فى الله ترحب اللهدر» | "hubb fi’llâh hubbullâhdır" | "terahhub-ı Allâh", "kurb-ı Allâh". Zayıf. |
+| 396 | «ازيز مرجل» | "ezîz-i mircel" | Hadîsteki «أزيز المرجل». |
+| 396 | nazım «قويى» | "kuvâyı" | Mısra‘ kapalı. Zayıf. |
+| 396 | «قلب هايمله» | "kalb-i hâ’imle" | — |
+| 397 | «محبة اللهيه تمك» | "Mahabbetullâha yetmek" | "Mahabbetullâh dimek". Zayıf. |
+| 397 | «محبت ذات» | "Mahabbet-i zât" | — |
+| 397 | «فقد نومدر وعزلت فقد قومدر» | "fakd-ı nevmdir ve ‘uzlet fakd-ı kavmdir" | Seci‘. |
+| 397 | «هذا وربى» | «هٰذَا وَرَبّ۪ي» | Baskıdaki gibi; harekeler bağlama göre verildi. |
+| 397 | «نعماسيچون» (iki kez) | "ni‘mâsıyçün" | İçerik çelişkisi: bk. Notlar. |
+| 397 | «ابا يزيد» | "Ebâ Yezîd" | Baskıdaki gibi. |
+| 397 | nazım «اولمز» | "Evvelimiz" | Dizi (âhirimiz, zâhirimiz, zamîrimiz). |
+| 397 | nazım «ايلدك» | "eylediñ" | — |
+| 398 | «مخالف كيدر» | "muhâlif gider" | "muhâlif kiler". Zayıf. |
+| 398 | «بر وصف باريدر» | "bir vasf-ı Bârîdir" | — |
+| 398 | «يدى مغلول» | "yedi maglûl" (eli bağlı) | — |
+| 398 | «كوكچكدر» | "gökçekdir" | — |
+| 399 | nazım «اوركه» | "özge" | Nokta seçilmiyor. |
+| 399 | «نى خوش كيمكه استرسه بولور» | "Ni hoş kimke isterse bulur" | Cümle kapalı; sadeleştirmede serbest verildi. |
+| 400 | «اوچ تمامدر» | "üç tamâmdır" | — |
+| 400 | nazım «ناپروا» | "nâ-pervâ" | — |
+| 400 | nazım «عشقكده» | "‘aşk-kedede" | "‘aşk-gedede". |
+| 400 | «فاسين» | "fenâsın" | — |
+| 401 | «تحبيله» | "tahbîbiyle" (sevdirmesiyle) | Harfler tam seçilmiyor; «احببت ان اعرف» bağlamı "sevdirme"yi destekler. Zayıf. |
+| 401 | nazım «اوله» | "ola" | — |
+| 401 | nazım «عمركده» | "‘ömrüñde" | — |
+| 401 | nazım «جسمى ترك ايله» | "Cismi terk eyle" | — |
+| 402 | nazım «دوكنمز» | "tükenmez" | "dökenmez". Zayıf. |
+| 402 | «بوله / بيلور» | "bulabilür" | Satır sonunda bölünmüş. |
+| 402 | «مذاق ونمام» | "mezâk ve şemâm" | Tat ve koku; su benzetmesi. |
+| 402 | «اناسى لونيله» | "inâsı lûnuyla" | — |
+| 402 | «منقسمدرلر» | "münğamisdirler" | "münkasımdırlar"; bağlam (boğulmuş) "münğamis"i destekler. |
+| 402 | «ذات باكليه» | "zâtıyla bi’l-külliyye" | Seci‘ (sıfâtıyla bi’l-külliyye). Zayıf. |
+| 402 | «عين نسيم» | "‘ayn-ı tesnîm" | Mutaffifîn 83:27 telmihi. |
+| 402 | «وافق مبين» | "ufk-ı mübîn" | Tekvîr 81:23 telmihi. |
+| 403 | «مزج صافى صفت عدل» | "mezc-i sâfî-i sıfat-ı ‘adl" | — |
+| 403 | «دنيه‌ده» | "deniyyede" | — |
+| 403 | nazım «دهى طربسن» | "Gehî tarabsın" | — |
+| 403 | nazım «سرى» | "seri" (başı) | — |
+| 403 | nazım «مهركله» | "mihr ile" | — |
+| 403 | nazım «شر بيله‌سن» | "şerr bilesin" | Mısra‘ kapalı. Zayıf. |
+| 403 | «حسيله … حسندن» | "hüsn-i hissî … hissinden" | — |
+| 404 | «برمكدر» | "virmekdir" | — |
+| 404 | «مقه» | "mika" (مِقَة) | — |
+| 404 | «قالوب پس» | "kalur" | — |
+| 404 | «يومافيوما» | "yevmen fe-yevmen" | — |
+| 404 | Farsça «مى نازد» | "mî-tâzend" | Kâfiye ve anlam (koşarlar). |
+| 405 | «والا» (iki kez) | "ve ol" | — |
+| 405 | «ليست» | «نَس۪يتُ» | Bilinen beyit; baskıda nokta düşmüş. |
+| 405 | nazım «صالين» | "salın" | — |
+
+### Notlar
+
+- s. 397’de “Kimke Mevlâsına ni‘mâsıyçün mahabbet kılmışdır, aña belvâsı nâzil oldukça mahabbeti zâ’id olmışdır” cümlesi baskıda böyledir. Bir sonraki cümle aynı ifadeyle zıt sonucu söyler. İlk cümlede “nimeti için değil” kastedilmiş olmalıdır. Aktarımda baskıdaki gibi bırakıldı (dn. 54).
+- Nev‘-i Evvel’in kudsî ibareleri baskıda tek akışta dizilmiştir; her ibare ayrı «…» içine alındı.
+- 4. nazmın mahlas beytinde “Hak bes” geçer; yazar mahlasını kullanmamıştır.
+- 1. nazmın ilk mısra‘ı Mâide 5:54’ten («يُحِبُّهُمْ وَيُحِبُّونَهُ»), 2. nazmınki aynı âyetin başından alıntıdır; Arap harfiyle yazıldı.
+
+## 16a · Sadeleştirme
+
+Dosya: `sadelestirilmis/16a-fenn-i-salis-bab-4-fasl-2a.md`.
+
+- Blok eşleşmesi: aktarım 74 blok, sadeleştirme 74 eşlenen blok ve 11 italik anlam paragrafı.
+- ✱ (136) ve «…» ibareleri (59) birebir aynıdır. Sayfa imleri 395–405 aynı yerlerdedir.
+- Dipnot 104/104, `[?]` 0.
+- `hazirla.py` 861 parça, yaklaşık 8.008 kelime (~62 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, kudsî ibare, dua ve Arapça şiirlerin mealleri ibarenin ardından “…” içinde verildi. Dipnotlarda yalnız kaynak ve baskı notu kaldı.
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı (11 blok). 1. nazım s. 396 imiyle bölündüğü için her parçanın anlamı kendi sayfasındadır.
+- 3. nazım (murabba‘) dörtlük dörtlük blok alıntıda verildi; altına tek anlam paragrafı yazıldı.
+- Satır içi Türkçe ve Farsça beyitler aslıyla kaldı, anlamı ardından “…” içinde verildi (Mârifetnâme 13 kararı). (Beyt) → (Beyit), (Nazm) → (Nazım), (Şi‘r) → (Şiir).
+- s. 397’deki ni‘mâsıyçün çelişkisi sadeleştirmede “nimeti için değil, kendisi için” diye giderildi; dn. 54 `[Sadeleştiren notu]`.
+- “Mahabbet” sabit olarak “sevgi”, “mahabbetullâh” “Allah sevgisi”, “mahabbet-i Mevlâ” “Mevla sevgisi” diye verildi.
+- Dokuzuncu türdeki sevgi mertebelerinin adları (irade, şevk, tevakan, niza, sabâbet, heva, meveddet, hullet, mika, aşk) korunarak ilk geçtiği yerde ayraçta açıklandı.
+- Zünnûn-ı Mısrî (ö. 245/859) ilk geçtiği yerde tarihlendi. Şiblî, Bâyezîd, Hz. Ebû Bekir, Mevlânâ ve Hâfız önceki bölümlerde tarihlendi.
+- Yeni genel karar yok; Karar günlüğüne satır eklenmedi.
+- Sözlüğe 20 satır eklendi. Sözlükte açıklanmış terimler (ebrâr, mukarrebîn, hümâ, ehadiyet, hevâ, zühd, Vedûd, Settâr, tefvîz, kudsî hadis) yeniden açıklanmadı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 396 “hubb fi’llâh hubbullâhdır” okuması ve 2. nazmın 6. beyti (“kuvâyı”) tahminîdir.
+- s. 397 “Mahabbetullâha yetmek” ve s. 398 “muhâlif gider” tahminîdir.
+- s. 401 “tahbîbiyle” ve s. 402 “zâtıyla bi’l-külliyye”, “tükenmez” tahminîdir.
+- s. 403 8. nazmın son beyti (“Ekli az it şerr bilesin”) serbest verildi.
+- s. 399 “Ni hoş kimke isterse bulur” cümlesi serbest verildi.
