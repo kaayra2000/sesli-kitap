@@ -1979,3 +1979,137 @@ Dosya: `sadelestirilmis/16b-fenn-i-salis-bab-4-fasl-2b.md`.
 - 7. nazmın (s. 413) 16., 19. ve 20. beyitleri kapalıdır; anlam paragrafında yaklaşık verildi.
 - s. 411’deki altı beyitlik Arapça şiirin 5. ve 6. beyitlerinin meali tahminîdir.
 - s. 415’teki “tabâyi‘ vuslatı eşkâlullâh” ibaresi kapalıdır.
+
+## 16c · Fenn-i Sâlis, Bâb 4, Fasıl 2, Nev‘ 20–24 (s. 416–427)
+
+Dosya: `aktarim/16c-fenn-i-salis-bab-4-fasl-2c.md`. Kaynak: PDF s. 431–442 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sânî’nin son parçasıdır (16a Nev‘ 1–10, 16b Nev‘ 11–19, 16c Nev‘ 20–24). Fasıl başlığı konmadı; dosya doğrudan Nev‘-i ‘Işrûn başlığıyla başlar.
+- Başlangıç: s. 416’nın ortasındaki «﴿نوع عشرون﴾ عشق حضرت مولا عقل بشردن اشرف واولى اولديغن بيلدرر» satırı. Hemen üstünde 16b’nin son nazmı (“Vücûd-ı ‘aşk ider eşkâl dem-be-dem peydâ”, 9 beyit) biter. Sınır baskıda doğrulandı.
+- Bitiş: s. 427’deki müstezâdın son bendi: «هر دلده سكا حمد وثنا ايلدى حق / يوق اكلدى خلقى / عشقكله ايدر نظم خوش افكار ايله اشعار / ابكار معانى». Hemen altında «﴿فصل ثالث﴾ حكمت اوليا علم صدورى اولديغن …» ve «﴿نوع اول﴾» gelir; bunlar 17. bölüme aittir, aktarılmadı. Sınır baskıda doğrulandı.
+- Beş nev‘ başlığı da baskıda vardır. Her nev‘ şu düzende gelir: tanıtım satırı, “(Ey ‘azîz) Ma‘lûm olsun ki …” nesri, araya serpiştirilmiş beyit ve kıt‘alar, “(Nazm)” manzûmesi.
+  - Nev‘ 20: ‘aşkın ‘akıldan üstünlüğü. Nev‘ 21: ‘aşkın hâli, ‘âşıkın harâreti, ma‘şûkun setri. Nev‘ 22: ‘aşkın havâssı ve esrârı. Nev‘ 23: mecâz ve hakîkat, vecd. Nev‘ 24: vuslat yolunun on aslı ve müstezâd münâcât.
+- **Şekil ve tablo:** Bu aralıkta şekil, tablo ya da cetvel yoktur. Düzen özelliği olarak yalnız iki ve üç sütunlu nazımlar ile iki sütunlu müstezâd vardır. Hepsi satır satır (sağ, orta, sol) okundu; kâfiye bu sırayı doğruluyor ve dipnotta belirtildi. Nev‘ 24’teki on asıl (tevbe, zühd, tevekkül, kanâ‘at, ‘uzlet, zikr, teveccüh, sabr, murâkabe, rızâ) baskıda nesir içinde sayılmıştır; liste yapılmadı, nesirde bırakıldı. Karar gerektiren bir şekil durumu yoktur.
+- PDF s. 431–443 görüntüleri 200 dpi üretildi (`scratchpad/s16c/`). Satırlar örtüşen yatay şeritlerle okundu. Manzûmeler sütun sütun büyütülmüş kırpıntılarla, şüpheli kelimeler 2,5–4 kat büyütülerek yeniden okundu. Gömülü OCR katmanı ve modern baskılar kullanılmadı.
+- Sayfa imleri şu yerlere düşer:
+  - s. 417: Nev‘ 20 nesrinde “pür-derd olmışdır / ve şevk ve iştiyâk ile” arasına.
+  - s. 418: Nev‘ 20 nesrinde “râz-ı nihândır / ‘Âşık evsâf-ı beşerden” arasına; s. 418 yeni paragrafla başlar.
+  - s. 419: Nev‘ 21 nesrinde “ırâgı yakîn / ider” arasına.
+  - s. 420: Nev‘ 21’in 35 beyitlik mesnevîsinde 12. ve 13. beyit arasına. Nazım iki blok alıntıya ayrıldı.
+  - s. 421: Nev‘ 22 nesrinde “zîrekligi zann / ve haberdir” arasına.
+  - s. 422: Nev‘ 22’nin 26 beyitlik mesnevîsinde 9. ve 10. beyit arasına. Nazım iki blok alıntıya ayrıldı.
+  - s. 423: Nev‘ 23’ün “bilmem” redifli satır içi nazmında. İm 1. beytin ilk mısra‘ı içine (“güli / hârda”) düşer; beytin sonuna alındı (dn. 36).
+  - s. 424: Nev‘ 23’ün 61 beyitlik mesnevîsinde. İm 8. beytin iki mısra‘ı arasına düşer; beytin sonuna alındı (dn. 41). Nazım iki blok alıntıya ayrıldı.
+  - s. 425: Nev‘ 24 nesrinde “ehl-i ‘aşkıñ / şuttârı” arasına.
+  - s. 426: Nev‘ 24 nesrinde, onuncu asılda “nefsi / rızâsından” arasına.
+  - s. 427: Müstezâdın 15. ve 16. bendi arasına. Müstezâd iki blok alıntıya ayrıldı.
+- Blok manzûmeler (6): Nev‘ 20’de 7 beyit (iki sütun, redif “var”) ve 9 beyit (üç sütun, “-ed olur”); Nev‘ 21’de 35 beyitlik mesnevî (7. beyit Arapça); Nev‘ 22’de 26 beyitlik mesnevî; Nev‘ 23’te 61 beyitlik mesnevî (“‘Aşk …” diye başlayan beyitler). Nev‘ 24’ün sonunda 32 bentlik müstezâd (münâcât). Mahlaslı olanlarda mahlas Hakkı’dır.
+- Satır içi şiirler (Mârifetnâme 13 kararı gereği satır içinde bırakıldı): Türkçe beyit 11, Türkçe kıt‘a 10, Türkçe nazım 9 (“bilâ-hilâf”, “ider”, “bilmem”, “vardır” redifliler dahil), mülemma‘ 1, Farsça mesnevî parçası 1 (5 beyit, Mevlânâ), Farsça beyit 1, Arapça beyit 1.
+- Mahlas birkaç yerde baskıda «حق» yazılmıştır (s. 417 iki kez, s. 419, s. 420 iki kez, s. 421); vezin “Hakkı” istediği için “Hakkı” okundu ve dipnotta belirtildi.
+- s. 424’ün altındaki müteakip kelime «شعارى», s. 425’in ilk kelimesi «شطارى» dizilmiştir; sayfadaki biçim (“şuttârı”) esas alındı (dn. 42).
+- Nev‘ 24’teki on asıl Necmeddîn-i Kübrâ’nın *el-Usûlü’l-‘aşere*’sindeki sıraya uyar; bu, dipnotta belirtildi. Kübrâ kitapta ilk kez anıldığı için (ö. 618/1221) diye tarihlendi.
+- Kaynaklar ezberden verildi. Kesin bilinenler yalnız kitap adıyla anıldı:
+  - Hadîs: dn. 54 (Tirmizî). Dn. 36’da kalplerin Rahmân’ın iki parmağı arasında olduğuna dair hadîse (Müslim) telmih belirtildi.
+  - Âyetler: Tekvîr 81:26 (telmih), Ahzâb 33:72 (işaret), Fussılet 41:11 (iki parça), Haşr 59:2 (telmih), Fecr 89:28, Talâk 65:3, A‘râf 7:31 (En‘âm 6:141), Kehf 18:24, Secde 32:24, Cum‘a 62:4 (Hadîd 57:21), En‘âm 6:122.
+  - Farsça mesnevî parçası Mevlânâ’nın *Mesnevî*’sine (IV. defter) verildi; beyit yeri doğrulanmadı.
+  - Öbürlerinde (“el-mecâzu kantaratü’l-hakîka”, “vücûduke zenbün”, “ed-dünyâ harâmün …”, “lev akbele sıddîkun …”, Arapça mülemma‘ beyti, Farsça beyit, Arapça beyit) “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: “(53/54 Ma‘rifetnâme)” forma imzaları, müteakip kelimeler, süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası, müstezâdın bazı kısa satırlarının sonundaki ✱ süsleri.
+
+### Sayılar
+
+- Kelime (dipnotlar hariç): aktarım ~8.000, sadeleştirme ~11.300.
+- Dipnot: 56. Nev‘: 5. Blok manzûme: 6 (10 blok alıntı).
+- Metinde `[?]` yoktur. Tahmini okuma: 52 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 416 | «عقل معاد كل معاش جزؤيدن» | "‘akl-ı me‘âd-ı küll ‘akl-ı me‘âş-ı cüz’îden" | İzafet zinciri kapalı. Zayıf. |
+| 416 | «اوساح … پاك» | "evsâhdan pâk" | "çâk". |
+| 416 | kıt‘a «معشوق جان كران» | "Ma‘şûk cân-girân" | "cân-gerân". |
+| 416 | kıt‘a «جانا ياريدر» | "Câna yâridir" | "câna yâr idir". |
+| 416 | kıt‘a «روحدر خاك» | "Rûhdur hâk" | "Rûh-ı der-hâk". Zayıf. |
+| 416 | «كيدككه» | "Kimke" | "Kendü ki", "Gidük ki". Zayıf. |
+| 416 | «بر درد» | "pür-derd" | "bir derd". |
+| 417 | «قوربى تشويش» | "kor, bî-teşvîş" | "korbî". |
+| 417 | beyit «برون» | "bürûn" | "birûn". |
+| 417 | beyit «ذات كدار» | "zât-ı Kirdgâr" | "pâk-dâr". |
+| 417 | beyit «اى اجل عشق» | "Ey ehl-i ‘aşk" | "ey ecel-i ‘aşk". Zayıf. |
+| 417 | beyit «اين تذهبون» | «اَيْنَ تَذْهَبُونَ» | Baskıda «فَ» yok; Tekvîr 81:26’dan kısaltma. |
+| 417 | «جلالدر» | "helâldir" | "celâldir"; şarap bağlamı "helâl" ister. |
+| 417 | kıt‘a «قو شغلى» | "kamu şugli" | "ko şugli". |
+| 418 | «قولى قنادى» | "kolı kanadı" | — |
+| 418 | «تحيله تألف» | "tahayyül ile te’ellüf" | "tahyîl". |
+| 418 | «استناد» | "istinâd" | — |
+| 418 | «عشق ودود» | "‘Aşk-ı Vedûd" | — |
+| 418 | nazım «وحد» | "vecd" | "hadd"; kâfiye -ed. |
+| 418 | nazım «خردر» | "hârdır" | "hurddur", "hôrdur". |
+| 418 | nazım «معود» | "mu‘avved" | "mev‘ûd". Zayıf. |
+| 418 | «ايتكيم» | "it kim" | "itdigim". |
+| 419 | «برده» | "Bir de" | "perde". |
+| 419 | «شوبان» | "bî-çûbân" | "şubân". |
+| 419 | «آنلر عاشق هر بى مراد» | baskıdaki gibi | Dizim kusurlu görünür; anlamı bağlamdan. |
+| 419 | «عذرانك» | "‘Azrânıñ" | — |
+| 420 | mesnevî «قابى» | "Kalbi" | "Kâbı". |
+| 420 | mesnevî «فلك ايله نظر» | "nazar" | Kâfiye (döner) zayıf. |
+| 420 | mesnevî «كان آينهٔ» | "Kân-ı âyîne" | "kân-ı âyîne-i kevneyn"; anlam kapalı. Zayıf. |
+| 420 | mesnevî «قو عاشقه» | "kamu ‘âşıka" | — |
+| 420 | «نان وبى نان» | "nân-ı bî-nân" | "nân ve bî-nân". |
+| 420 | kıt‘a «نسيمندر» | "nesîmimdir" | "nesîmindir". Zayıf. |
+| 421 | kıt‘a «بيلن ديمزدين» | "Bilen dimezden" | Mısra‘ kapalı. Zayıf. |
+| 421 | nazım «اودمدرم» | "odur mâderim" | "o dem derim". Zayıf. |
+| 421 | «اوتانوب» | "utanub" | — |
+| 421 | kıt‘a «لقمه بر» | "lokma yir" | "lokma bir". |
+| 422 | mesnevî «عين عشقده مرد مكدر اول» | "‘Ayn-ı ‘aşkda merd-i mükedder ol" | Mısra‘ kapalı. Zayıf. |
+| 422 | «سود عشق» | "sevdâ-yı ‘aşk" | "sûd-ı ‘aşk". |
+| 423 | nazım «ادراكندر» | "İdrâkindir" | "idrâk ider". Zayıf. |
+| 423 | nazım «ظهور ايتديم» | "zuhûr itdim" | "zuhûr itdi". |
+| 423 | nazım «مراتبندر» | "merâtibde ne" | "merâtibdir". |
+| 423 | «تمسيدر» | "temessîdir" | Kelime kapalı. Zayıf. |
+| 423 | nazım «ديره‌در» | "dîredir" | "dîde-der". Zayıf. |
+| 423 | nazım «تشنهٔ ديدار» | "teşne-i dîdâr" | — |
+| 424 | mesnevî «اشنالق» | "âşinâlık" | — |
+| 424 | mesnevî «كوردن» | "gözden" | "gürden". |
+| 426 | müstezâd «سوب» | "sevb" | Kelime kapalı. Zayıf. |
+| 427 | müstezâd «ويرامن» | "Vir emn" | "vîrân-ı". |
+| 427 | müstezâd «اوزيانى» | "o ziyânı" | — |
+| 427 | müstezâd «اولدريم» | "o dürr-i yem" | "o dürr-i yemm". Zayıf. |
+| 427 | müstezâd «اكلدى» | "añladı" | "egledi". |
+| 427 | müstezâd «زركانى» | "zer-i kânı" | — |
+
+### Notlar
+
+- En zayıf beş okuma: s. 416 “Rûhdur hâk”, s. 418 “mu‘avved”, s. 423 “temessîdir”, s. 423 “İdrâkindir”, s. 421 “odur mâderim”. Anlamları bağlamdan verildi.
+- Nev‘ 21’deki Ahzâb 33:72 göndermesinde baskıda âyetin Arapça lafzı yoktur; dipnotta işaret olarak belirtildi.
+- Nev‘ 22’deki Fussılet 41:11 âyeti baskıda iki ayrı ayraç içinde, iki parça hâlinde verilmiştir; iki dipnot konuldu.
+- Satır içi nazımlarda baskıdaki ✱ ayraçları korundu.
+
+## 16c · Sadeleştirme
+
+Dosya: `sadelestirilmis/16c-fenn-i-salis-bab-4-fasl-2c.md`.
+
+- Blok eşleşmesi: aktarım 51 blok, sadeleştirme 51 eşlenen blok ve 10 italik anlam paragrafı.
+- Metindeki ✱ (225) ve «…» ibareleri (20) birebir aynıdır. Sayfa imleri 416–427 aynı yerlerdedir.
+- Dipnot 56/56, aynı sırada; `[?]` 0.
+- `hazirla.py` 1.102 parça, yaklaşık 10.375 kelime (~80 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi. Dipnotlarda yalnız kaynak kaldı.
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı (10 blok). Sayfa imiyle bölünen dört manzûmenin (Nev‘ 21, 22, 23 mesnevîleri ve müstezâd) her parçasının anlamı kendi sayfasındadır.
+- Satır içi Türkçe beyit, kıt‘a ve nazımlar ile Farsça parçalar aslıyla kaldı, anlamı ardından “…” içinde verildi (Mârifetnâme 13 kararı). (Beyt) → (Beyit), (Kıt‘a) → (Kıta), (Nazm) → (Nazım). “✱ Müstezâd ✱” ara başlığı olduğu gibi kaldı.
+- Başlıklar: Yirminci Tür … Yirmi Dördüncü Tür. On asıl “Birinci esas … Onuncu esas” diye verildi.
+- “‘Akl-ı me‘âş” ilk geçtiği yerde “geçim aklı (akl-ı meâş)”; “usûl-i ‘aşere” “on esas (usûl-i aşere)”; “teveccüh-i tâmm” “tam yöneliş (teveccüh-i tâmm)” diye verildi.
+- Necmeddîn-i Kübrâ (ö. 618/1221) dn. 42’de, Gazneli Mahmud (ö. 421/1030) 61 beyitlik mesnevînin anlam paragrafında ilk geçtikleri yerde tarihlendi. Şiblî, Hallâc, Mevlânâ, Eflatun daha önce tarihlendiği için yeniden tarihlenmedi; Leyla, Mecnun, Vâmık ile Azra, Rüstem, Hızır, Lokman tarihlenmedi.
+- Yeni genel karar yok; Karar günlüğüne satır eklenmedi.
+- Sözlüğe 15 satır eklendi. Sözlükte açıklanmış terimler (akl-ı meâd, mevt-i irâdî, cezbe, vecd, masiva, şevk, fena, mükâşefe, firaset, tefviz, murakabe, zühd, halvet, vâridât, mevâlîd, Simurg, yâr-ı gâr) yeniden açıklanmadı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 416’daki “‘akl-ı me‘âd-ı küll … me‘âş-ı cüz’î” cümlesi serbest verildi (“küllî olan âhiret aklı, cüz’î olan geçim aklından daha azizdir”).
+- Nev‘ 20’nin 9 beyitlik nazmında 5. beyit (“mu‘avved”) ve Nev‘ 22’nin mesnevîsinde 13. beyit (“merd-i mükedder”) yaklaşık verildi.
+- Nev‘ 22’deki “Biz ‘aşk-zâdeyiz ki odur mâderim Hudâ” nazmının ilk beyti ve Nev‘ 23’teki “bilmem” redifli nazmın 2. ve 5. beyitleri kapalıdır.
+- Müstezâdın 12. bendi (“sevb itmezdi o inkâr”) ve 31. bendi (“o dürr-i yem-i ‘irfân”) serbest verildi.
