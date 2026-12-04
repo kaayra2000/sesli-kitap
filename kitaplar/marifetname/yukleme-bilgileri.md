@@ -29,6 +29,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -65,6 +67,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -101,6 +105,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -137,6 +143,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -173,6 +181,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -209,6 +219,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -245,6 +257,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -281,6 +295,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -317,6 +333,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -353,6 +371,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -389,6 +409,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -425,6 +447,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -461,6 +485,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -497,6 +523,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -533,6 +561,8 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -569,5 +599,83 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
 • 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
 • 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
+
+#SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
+
+---
+
+## Marifetname-16b-Sevginin-Dereceleri
+
+**Başlık:** Mârifetnâme 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri | Sesli Kitap
+
+**Açıklama:**
+
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri.
+
+Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
+
+📖 Kaynak ve hazırlık: Metin, eserin 1330 (1912) yılında İstanbul'da Ahmed Kâmil Efendi Matbaası'nda Osmanlı harfleriyle basılan nüshasından hazırlanmıştır. Taranmış nüsha TBMM Kütüphanesi Açık Erişim'dedir: https://acikerisim.tbmm.gov.tr/items/37ceaca9-2499-4d5b-a0df-be6a757513c9 . Sayfalar yapay zekâ yardımıyla doğrudan bu baskıdan Latin harflerine aktarılmış, ardından anlam korunarak bugünkü Türkçeye sadeleştirilmiştir. Hiçbir modern yayının aktarımı veya sadeleştirmesi kullanılmamıştır. Okunması belirsiz kelimeler bağlama göre okunmuş ve listelenmiştir. Aktarım, sadeleştirilmiş metin, sözlük ve belirsiz okumalar listesi: https://github.com/kaayra2000/sesli-kitap/tree/main/kitaplar/marifetname
+
+⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
+
+Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
+• 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
+• 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
+• 3. Fen 1. Bâb 4. Fasıl: Kalbin Hakikati
+• 3. Fen 2. Bâb 1. Fasıl: Az Yemenin Hikmeti
+• 3. Fen 2. Bâb 2. Fasıl: Az Uyumak ve Gece Kalkmak
+• 3. Fen 2. Bâb 3. Fasıl: Susmanın Hikmeti
+• 3. Fen 2. Bâb 4. Fasıl: Yalnızlığın Faydası: Uzlet
+• 3. Fen 2. Bâb 5. Fasıl: Daimî Zikir
+• 3. Fen 2. Bâb 6. Fasıl: Tefekkür ve Kalbin Korunması
+• 3. Fen 3. Bâb 1. Fasıl: Tevekkül ve Rızık
+• 3. Fen 3. Bâb 2. Fasıl: İşini Allah’a Bırakmak
+• 3. Fen 3. Bâb 3. Fasıl: Sabrın Meyvesi
+• 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
+• 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
+• 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
+
+#SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
+
+---
+
+## Marifetname-16c-Ilahi-Ask
+
+**Başlık:** Mârifetnâme 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk | Sesli Kitap
+
+**Açıklama:**
+
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk.
+
+Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
+
+📖 Kaynak ve hazırlık: Metin, eserin 1330 (1912) yılında İstanbul'da Ahmed Kâmil Efendi Matbaası'nda Osmanlı harfleriyle basılan nüshasından hazırlanmıştır. Taranmış nüsha TBMM Kütüphanesi Açık Erişim'dedir: https://acikerisim.tbmm.gov.tr/items/37ceaca9-2499-4d5b-a0df-be6a757513c9 . Sayfalar yapay zekâ yardımıyla doğrudan bu baskıdan Latin harflerine aktarılmış, ardından anlam korunarak bugünkü Türkçeye sadeleştirilmiştir. Hiçbir modern yayının aktarımı veya sadeleştirmesi kullanılmamıştır. Okunması belirsiz kelimeler bağlama göre okunmuş ve listelenmiştir. Aktarım, sadeleştirilmiş metin, sözlük ve belirsiz okumalar listesi: https://github.com/kaayra2000/sesli-kitap/tree/main/kitaplar/marifetname
+
+⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
+
+Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
+• 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
+• 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
+• 3. Fen 1. Bâb 4. Fasıl: Kalbin Hakikati
+• 3. Fen 2. Bâb 1. Fasıl: Az Yemenin Hikmeti
+• 3. Fen 2. Bâb 2. Fasıl: Az Uyumak ve Gece Kalkmak
+• 3. Fen 2. Bâb 3. Fasıl: Susmanın Hikmeti
+• 3. Fen 2. Bâb 4. Fasıl: Yalnızlığın Faydası: Uzlet
+• 3. Fen 2. Bâb 5. Fasıl: Daimî Zikir
+• 3. Fen 2. Bâb 6. Fasıl: Tefekkür ve Kalbin Korunması
+• 3. Fen 3. Bâb 1. Fasıl: Tevekkül ve Rızık
+• 3. Fen 3. Bâb 2. Fasıl: İşini Allah’a Bırakmak
+• 3. Fen 3. Bâb 3. Fasıl: Sabrın Meyvesi
+• 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
+• 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
+• 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
