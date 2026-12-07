@@ -2238,3 +2238,136 @@ Dosya: `sadelestirilmis/17-fenn-i-salis-bab-4-fasl-3.md`.
 - s. 429’daki satır içi nazmın 3. ve 5. beyitleri (“tındı iş”, “nâ-süfte yekdir”) yaklaşık verildi.
 - s. 431 nazmının 1. ve 5. beyitleri kapalıdır; anlam paragrafında yaklaşık verildi.
 - s. 432’deki “Câmi‘de cülûs itmez illâ ki câmi‘ ider” cevabı “toplayan / toplanmış” cinasıyla yorumlandı.
+
+## 18 · Fenn-i Sâlis, Bâb 4, Fasıl 4 (s. 433–443)
+
+Dosya: `aktarim/18-fenn-i-salis-bab-4-fasl-4.md`. Kaynak: PDF s. 448–458 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Râbi‘in tamamıdır. Dosya “### Fasl-ı Râbi‘” başlığıyla başlar.
+- Başlangıç: s. 433’ün dördüncü satırındaki «﴿فصل رابع﴾ اولياء كرامك فضائل وبركاتن …» başlığı. Üstteki ilk üç satır 17’nin “-ânî” kâfiyeli nazmının son beyitleridir, aktarılmadı. Sınır baskıda doğrulandı.
+- Bitiş: s. 443’teki «﴿فصل خامس﴾» başlığından hemen önce. s. 442’nin sonunda başlayan 35 beyitlik Farsça mesnevî (s. 442’de 4, s. 443’te 31 beyit) bu fasla aittir. Sınır baskıda doğrulandı.
+- Fasıl dokuz nev‘dir: 1 evliyânın fazileti (âyetler, hadîs-i kudsî, Dâvûd’a vahy, Türkçe nakledilen hadîsler); 2 ehl-i dünyâ, ehl-i ‘ukbâ, ehl-i ma‘nâ; 3 velînin tarifleri (Şiblî–Cüneyd menkıbesi); 4 alâmetler (îsâr kıssası); 5 hârik-ı ‘âdet hâller ve havf u hüznün kalkması (nar kıssası); 6 vuslat yolu ve tasarruf; 7 mertebeler, Gazâlî’ye nispet edilen kırk kerâmet; 8 müşâhede (Zünnûn ve tımarhane kıssaları); 9 fenâ ve bekâ, Farsça mesnevî.
+- Başlıktaki «ووحد» Nev‘-i Sâlis başlığındaki «حد وتعريفاتن» ibaresine göre “hadd” okundu (dn. 1).
+- PDF s. 448–458 görüntüleri üretildi; sayfalar örtüşen yatay şeritlerle okundu. Nazımlar ve şüpheli satırlar büyütülmüş kırpıntılarla yeniden okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 434: “(Nazm)” ile murabba bloğu arasına.
+  - s. 435: “eşbâh ile ‘urûc itmezlerse / ervâh ile” arasına.
+  - s. 436: “huzûr ve sürûr ile / ve kulûb-ı a‘dâ” arasına.
+  - s. 437: “her sözümi tutmalısın / ve illâ” arasına.
+  - s. 438: “iştihâ eyledikde / kalbime vâki‘ oldı” arasına.
+  - s. 439: “-dadır” nazmının 6. ve 7. beyti arasına; nazım iki blok alıntıya ayrıldı.
+  - s. 440: “illâ ki Hakk / Te‘âlânıñ” arasına.
+  - s. 441: “(Nazm)” ile “-eliz” bloğu arasına.
+  - s. 442: “Hakk Te‘âlâ ile / meşgûl olmakdır” arasına.
+  - s. 443: Farsça mesnevînin 4. ve 5. beyti arasına; mesnevî iki blok alıntıya ayrıldı.
+- **Şekil ve tablo:** Yoktur. Düzen özelliği olarak dört sütunlu murabbalar (s. 434, 435, 437) ve iki sütunlu nazımlar vardır. Hepsi satır satır sağdan sola okundu. Murabbalarda bir satırın dört sütunu bir bent sayıldı; bentlerin dördüncü mısra‘ının kâfiyesi (s. 434 “-er”, s. 435 redif “görünmez”, s. 437 “-û olur”) sırayı doğruluyor. Dipnotlarda belirtildi.
+- Blok manzûmeler (9 nazım, 11 blok alıntı): s. 434 murabba (7 bent, mahlas ve “Gavs-ı ‘Alevî”), s. 435 murabba (7 bent), s. 436 9 beyit (“-â”), s. 437 murabba (7 bent), s. 438–439 9 beyit (“-dadır”), s. 440 7 beyit (“-âdetimiz”), s. 441 7 beyit (“-eliz”), s. 442 7 beyit (redif “yok”), s. 442–443 Farsça mesnevî 35 beyit.
+- Satır içi şiirler (Mârifetnâme 13 kararı): Türkçe nazım 14, mülemma nazım 1 (Arapça matla‘lı, dn. 59), Türkçe kıt‘a 4, Türkçe beyit 1, Mesnevî beyti 1 (Farsça), Farsça rubâ‘î 1.
+- Mahlas birkaç yerde «حق» yazılmıştır; vezne göre “Hakkı” okundu.
+- Baskıda «مراد ايلديكى نسنه وجوده كلمز اولور» cümlesi anlam gereği olumsuz olmalıdır (“murâd eylemedigi”); aktarımda baskı biçimi korundu, dn. 43’te belirtildi.
+- Şûrâ 42:9 baskıda «والله» diye dizilmiştir; mushaf «فَاللّٰهُ» ile başlar (dn. 6).
+- Kaynaklar ezberden verildi. Âyetler: Bakara 2:257; Yûnus 10:62 (iki kez); Enfâl 8:34; Câsiye 45:19; Şûrâ 42:9; Yûsuf 12:101; Furkân 25:63–64; Nûr 24:37; A‘râf 7:196; İnsân 76:20; Rahmân 55:26–27. Hadîs: “Hayırlılarınız görüldüklerinde Allah anılanlardır” (İbn Mâce, Zühd; yakın lafız), “dünyâ ehl-i ‘ukbâya harâmdır” (Deylemî), “eş-şâhidü yerâ” (Ahmed bin Hanbel). Mesnevî beyti (dn. 28) Mevlânâ’dan. Öbürlerinde “Kaynağı tespit edilemedi.” yazıldı. Gazâlî’ye nispet edilen kırk kerâmetin Gazâlî’deki yeri doğrulanmadı (dn. 48).
+- Aktarılmayanlar: forma imzaları, müteakip kelimeler (s. 443’te «چكويم» dahil), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar ve Arap harfli ibareler hariç): aktarım ~7.500, sadeleştirme ~10.200.
+- Dipnot: 64. Nev‘: 9. Blok manzûme: 9 (11 blok alıntı). Metindeki ✱: 276; «…»: 22.
+- Metinde `[?]` yoktur. Tahmini okuma: 52 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 433 | «ووحد» | hadd | Başlıkta fazla “ve”; Nev‘ 3 başlığına göre (dn. 1). |
+| 433 | «يدرلر» | yederler | “iderler”; Dâvûd’a vahy bölümünde “yere koyarlar” bağlamı. |
+| 433 | «بوينلرين بوروب» | boyunların burub | “boyunlarını bükerek” anlamı. |
+| 433 | «تملك» | temellük | “temelluk” (yaltaklanma, yakarış) da olabilir; anlam “yakarır” verildi. |
+| 434 | «آينه دن در صافتر» | Âyîneden dür sâfter | “dür” (inci) / “dir”; kâfiye “-er” ile uyumlu. |
+| 434 | «اشتردن اول منقادرق» | Eşterden ol münkâdırak | “üşterden”; Farsça üşter (deve). |
+| 434 | «اولدن» | evvelden | “ol denden” zayıf. |
+| 434 | «مقرب در ودرگاه» | Mukarreb-i der ü dergâh | Satır içi nazımda. |
+| 435 | «بويى» | bûyı | “boyı”; “kokusu” bağlamı. |
+| 435 | «بحريانندر» | bahriyândır | “bahriyyândır”. |
+| 435 | «قم» | Kadd-i | Baskı “kum/kim” gibi; “yay” benzetmesine göre “kadd” (boy). |
+| 435 | «غم وناودان» | Gam u nâvdân | “Dam u nâvdân” (dam ve oluk) da olabilir. |
+| 435 | «دلبانى» | Dil-bânı | “dilbânı/dilbâni”; iki geçişte aynı. |
+| 435 | «بولهبى» | Bû Lehebi | **Zayıf.** “bulehebi”; Ebû Leheb telmihi varsayıldı. |
+| 435 | «لبه كاسهٔ جان كم قند لبى» | lebe kâse-i cân kim kand-lebi | Mısra‘ kapalı; yaklaşık. |
+| 435 | «حقهٔ ديوز رهين» | hukka-i dîve rehîn | **Zayıf.** “dîvez”; harf eksik dizilmiş sayıldı. |
+| 435 | «بى فرز» | bî-ferriz | “bî-ferz”; kâfiye “-eriz”. |
+| 435 | «كريدى» | Ger yedi | “Gerçi”. |
+| 435 | «نه فلك» | Nüh felek | “ne felek”; “yedi deniz”le koşut. |
+| 435 | «چور وغمك برسرز» | çûr u gamın ber-seriz | **Zayıf.** Mısra‘ın anlamı kapalı. |
+| 436 | «قويته» | koyma gider | “koyma” + redif; harf eksik dizilmiş sayıldı. |
+| 436 | «حوق» | çok | Noktası düşmüş “çok”. |
+| 436 | «عوامزده» | ‘Avâm-zede | **Zayıf.** “‘avâm-zede” (halk elinden yaralanmış). |
+| 436 | «نفس» | Nefes | **Zayıf.** “nefs” de olabilir; vezne göre “nefes”. |
+| 436 | «او دريای هوا» | o deryâ-yı hevâ | “hevâ” (aşk); “havâ” da olabilir. |
+| 437 | «خود نمالق» | hod-nümâlık | İki geçişte aynı (s. 437, 441). |
+| 437 | «قودن» | kovdan | **Zayıf.** “kovdan / kevden”; anlamı kapalı. |
+| 437 | «يكادر» | yañadır | “andan yañadır”. |
+| 437 | «مهرو» | mehrû | “mihrû”. |
+| 438 | «اصمرلمدوغندن» | ısmarlamadugından | Bağlam “bırakmadığından”. |
+| 438 | «اول مده» | ol demde | Harf düşmüş sayıldı. |
+| 438 | «ترك ايتكم» | terk itgil | Emir; “terk itgim” anlamsız. |
+| 440 | «جيادتمز» | ciyâdetimiz | “cevdetimiz”; kâfiye “-âdetimiz”. |
+| 440 | «نامزجه» | nâmızca | “nâmızca” (adımıza). |
+| 440 | «عكس حيدر» | ‘aksi hîçdir | **Zayıf.** “‘aks-i Haydar” anlamsız; nokta düşmüş “hîç” sayıldı. |
+| 440 | «وحشيدر» | ferşîdir | Nesirde “gönülleri ‘arşî, bedenleri ferşî” koşutu. |
+| 440 | «سراج وقفدر» | sirâc-ı vakfdır | “vakf” (vakfedilmiş kandil). |
+| 440 | «مرتدى» | mürtedî | “mürtedî” (örtünmüş); “mürted” değil. |
+| 440 | «كندك اكه» | kendiñ âgeh | “âgâh”; emir anlamı. |
+| 440 | «كلمز اولور» | gelmez olur | Dizgi hatası; dn. 43. |
+| 441 | «صاندى» | Sandı | “Sanma” da olabilir. |
+| 441 | «غايت» | gâ’ibiñ | Hadîs lafzına göre (dn. 51). |
+| 441 | «كدر» | gider | **Zayıf.** Kıt‘a redifi; “keder” de olabilir (dn. 52). |
+| 441 | «مشاهد» | Müşâhede | Baskıda “hâ” düşmüş. |
+| 441 | «مه قرارده» | meh karârda | “ey meh” hitabı. |
+| 441 | «مقرده» | makarrda | “makarr” (durak). |
+| 441 | «سنكله باقسم اول بوش نظرده» | Seniñle baksam ol boş nazarda | Mısra‘ın anlamı kapalı; “sensiz” anlamı verildi. |
+| 442 | «واراوقى» | Var okı | “var oku” (git, oku). |
+| 442 | «بزمزه» | bezmimizde | Harf eksik dizilmiş sayıldı. |
+| 442 | «در عشق» | Dem-i ‘aşk | “Der-‘aşk” de olabilir. |
+| 442 | «بو كارخانه دن» | bu kârhâneden | Mülemma nazımda. |
+| 442 | «حق نفسى» | Hakk-ı nefsi | Fenâ türlerinde. |
+| 443 | «نيايد نمى» | neyâyed nemî | “nemî” (nem, damla). |
+| 443 | «كسى كو بايشان شود» | Kesî k’û be-îşân şeved | Elif-yâ okunuşu. |
+
+### Notlar
+
+- s. 434 murabbaının son bendinde “Gavs-ı ‘Alevî” geçer; sözlükteki tanımla açıklandı.
+- Davud’a vahy bölümü ve kırk kerâmet sayımı uzun düz nesirdir; sayfa içinde tek paragrafta bırakıldı.
+- Farsça mesnevînin 35 beyti tek nazım olarak verildi; ilk dört beyit s. 442’de, kalanı s. 443’tedir.
+
+## 18 · Sadeleştirme
+
+Dosya: `sadelestirilmis/18-fenn-i-salis-bab-4-fasl-4.md`.
+
+- Blok eşleşmesi: 11 blok alıntı her iki dosyada aynı yerde; sadeleştirmede her nazım için bir italik anlam paragrafı (11; sayfa imiyle bölünen nazımlarda her parçanın anlamı kendi sayfasında).
+- Metindeki ✱ (276) ve «…» ibareleri (22) birebir aynıdır. Sayfa imleri 433–443 aynı yerlerdedir. Başlık sayısı 10/10.
+- Dipnot 64/64, aynı sırada; `[?]` 0.
+- `hazirla.py` 944 parça, yaklaşık 9.561 kelime (~74 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi. Dipnotlarda yalnız kaynak kaldı.
+- Yazarın Türkçe naklettiği hadisler “Yine buyurmuştur: “…”” kalıbıyla verildi (Mârifetnâme 01 ve 07 kararları).
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı. Dört sütunlu murabbalarda tek anlam paragrafı yazıldı (Mârifetnâme 14 kararının uzantısı).
+- Satır içi nazım, kıt‘a, beyit ve rubâ‘îler aslıyla kaldı, anlamı ardından “…” içinde verildi (Mârifetnâme 13 kararı).
+- Başlıklar: Dördüncü Fasıl; Birinci … Dokuzuncu Tür.
+- Başlıktaki fazladan “ve” (dn. 1) ve olumlu dizilmiş “murâd eyledigi … gelmez olur” cümlesi (dn. 43) `[Sadeleştiren notu]` ile belirtildi (Mârifetnâme 04 kararı).
+- Şiblî, Cüneyd, Zünnûn, Gazzâlî, Hz. Ömer, Hz. Ali, Mevlânâ daha önce tarihlendiği için yeniden tarihlenmedi; Dâvûd tarihlenmedi.
+- Yeni genel karar yok; Karar günlüğüne satır eklenmedi.
+- Sözlüğe 13 satır eklendi (Mükevvin zaten vardı).
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 435 “Bû Lehebi” beyti ve “hukka-i dîve rehîn … çûr u gamın ber-seriz” beyitleri yaklaşık verildi.
+- s. 436 kıt‘asının (“‘Avâm-zede … Nefes”) anlamı yaklaşıktır.
+- s. 437 “kovdan” beyti “kendimizi seyretmekte yok olmuşuz” diye serbest verildi.
+- s. 440 “‘aksi hîçdir” beyti yaklaşık verildi.
+- s. 441 kıt‘asında redif “gider” okundu; “keder” okunursa anlam değişir.
+- s. 441 “Seniñle baksam ol boş nazarda” mısraı “(sensiz) o boş bakışta” diye yorumlandı.
