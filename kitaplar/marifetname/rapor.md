@@ -2511,3 +2511,124 @@ Dosya: `sadelestirilmis/19-fenn-i-salis-bab-4-fasl-5.md`.
 - s. 448 Niyâzî nazmının son beyti “Pîrini Hak’tan bil” diye verildi; “pîrini Hak bil” daha keskin bir okumadır.
 - s. 452 gazelin son beytinde “ba‘d-ı vusûl el-kadr” “vuslattan sonra (yakışmaz)” diye tamamlandı.
 - s. 454 kasidenin 17. beyti (“tevellâsıdır”) genel anlamla verildi; 24. beyit (“Hakîkat ten bekâsıdır”) yorumdur.
+
+## 20 · Fenn-i Sâlis, Bâb 5, Fasıl 1 (s. 454–465)
+
+Dosya: `aktarim/20-fenn-i-salis-bab-5-fasl-1.md`. Kaynak: PDF s. 469–480 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Bâb-ı Hâmis’in başlığı ve girişi ile Fasl-ı Evvel’in tamamıdır. Dosya “## Bâb-ı Hâmis” başlığıyla başlar (15. bölümdeki Bâb-ı Râbi‘ biçimi). Bâb girişi bâbın sekiz fasıl olduğunu söyler.
+- Başlangıç: s. 454’teki «﴿باب خامس﴾» başlığı. Sayfanın üst yarısındaki 14 beyit, 19. bölümün sonundaki “şerî‘at” redifli 26 beyitlik kasidenin (Niyâzî mahlaslı) s. 454’teki kısmıdır, aktarılmadı. Baskıda «﴿باب خامس﴾», «﴿فصل اول﴾» ve «﴿نوع اول﴾» başlıkları ayrı satırlarda değil, aynı nesir bloğunun içinde art arda dizilmiştir; aktarımda ayrı başlıklara bölündü (dn. 1). Sınır baskıda doğrulandı.
+- Bitiş: s. 465’teki «﴿فصل ثانى﴾» başlığından hemen önce. Başlığın hemen üstündeki 7 beyitlik gazel (“Çün oldı tefrika-i Mevlevî bu cem‘-i kütüb …”, Hakkı mahlaslı) bu fasla, Nev‘-i Sâmin’e aittir; fasıl onunla biter (dn. 39). Sınır baskıda doğrulandı.
+- Fasıl sekiz nev‘dir: 1 ruhun mebde’ ve me‘âdı; 2 nefs-i şehvâniyye ile nefs-i nâtıka, nefsin yedi adı, latîfelerin iç içeliği (kalb → rûh → sırr → sırru’s-sırr → hafî → ahfâ), rûhun büyük ve küçük âlemdeki adları; 3 kalbin iki yönü (ayna temsîli), yetmiş hicâb, nefs-i emmâre, kalbin pası; 4 tevbe, zulmânî ve nûrânî perdeler, üç tevbe derecesi; 5 yedi makâmın icmâli, her makâmda on perde, kelime-i tevhîd zikri, Geylânî menkıbesi; 6 tahliye ve tahliye, kötü ve güzel huy listeleri, kibrin yedi sebebi ve on iki ‘alâmeti; 7 nefs-i emmârenin adı, seyri, ‘âlemi, mahalli, hâli, vâridi ve sıfatları; zikrin söylenişi; 8 emmâreden kurtuluşun ‘ilâcı (Birgivî *Vasıyyetnâme*’si, zikr-i kesîr, havf ve recâ’dan celâl ve cemâle giden hâller).
+- PDF s. 469–480 görüntüleri 200 dpi üretildi (`scratchpad/s20/`); sayfalar örtüşen yatay şeritlerle (1,4 kat) okundu. Nazımlar ve şüpheli kelimeler 1,6–3 kat büyütülmüş kırpıntılarla yeniden okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 455: “müstagrak / olmışdır” arasına.
+  - s. 456: “sırru’s-sırrıñ bâtını / vardır ki hafîdir” arasına.
+  - s. 457: “kendüye ‘araz / ve ‘ârız olan” arasına.
+  - s. 458: Bakara 2:222 âyetinden sonra, “Ve hazret-i Habîb-i Ekrem” cümlesinden önce.
+  - s. 459: “tecelliyâtı / mâni‘ olmasun” arasına.
+  - s. 460: “ve üçünci / makâmda” arasına.
+  - s. 461: üç sütunlu gazelin 6. ve 7. beyti arasına; gazel iki blok alıntıya ayrıldı.
+  - s. 462: “mûcib-i / tevâzu‘” arasına.
+  - s. 463: “Zîrâ ki anlar / cemî‘-i âfetlerden” arasına.
+  - s. 464: “teyakkun itmişdir ki / anıñla bir işi bitmez” arasına.
+  - s. 465: Nev‘-i Sâmin’in ilk paragrafı “tutmışdır.” ile biter; s. 465 “Pes aña” ile başlar.
+- **Şekil, tablo ve cetvel:** Yoktur. Yedi makâmın adları (s. 459: emmâre, levvâme, mülhime, mutma’inne, râziye, marziyye, kâmile ve makâmları: zulumât-ı agyâr, envâr, esrâr, kemâl, visâl, tecelliyât-ı ef‘âl, tecelliyât-ı sıfât ve esmâ) ve birinci makâmın ism, seyr, ‘âlem, mahal, hâl, vârid ve sıfat bilgileri (s. 463: emmâre; ilallâh; ‘âlem-i şehâdet; sadr; meyl; şerî‘at) baskıda cetvel değil, nesir içinde art arda dizilmiştir; okunacak metne de düz cümleler olarak girdi (dn. 31). Diğer makâmların bilgileri sonraki fasıllarda verilir.
+- Düzen özelliği: iki sütunlu nazımlar (s. 455, 456, 457, 459, 463, 464, 465) satır satır sağdan sola okundu: sağ sütun birinci, sol sütun ikinci mısra‘; kâfiye sırayı doğruluyor. s. 460–461’deki gazel **üç sütunludur**: her satır üç mısra‘ taşır, satırlar sağdan sola ve yukarıdan aşağıya okunur; matla‘dan sonra her ikinci mısra‘ın “-âb imişim” ile bitmesi bu sırayı doğruluyor (dn. 25). Bu düzen için Karar günlüğüne satır eklendi.
+- Blok manzûmeler (8 nazım, 9 blok alıntı), hepsi yazarın (Hakkı mahlaslı): s. 455 9 beyit (“-ân”), s. 456 7 beyit (“-erem”), s. 457 9 beyit (“-âk”, iki mısra‘ı Arapça), s. 459 9 beyit (“-ûr”), s. 460–461 gazel 9 beyit (redif “imişim”, üç sütunlu, iki blok), s. 463 gazel 7 beyit (redif “iderim”), s. 464 gazel 7 beyit (redif “-de degil”), s. 465 gazel 7 beyit (kâfiye “-b”).
+- Satır içi şiirler (Mârifetnâme 13 kararı): Arapça beyit 1 (s. 461, «(بيت)»), Farsça mesnevî 1 (s. 463, 7 beyit, «(نظم)»), Arapça şi‘r 1 (s. 465, 3 beyit, Hz. ‘Alî’ye nisbet edilen).
+- Mahlas birkaç yerde «حق» yazılmıştır; vezne göre “Hakkı” okundu.
+- Kaynaklar ezberden verildi. Âyetler: Fecr 89:27–28 (ve 29–30’a işaret); İsrâ 17:85; Nisâ 4:1; Kâf 50:37; Tahrîm 66:8; Nûr 24:31; Bakara 2:222; Yûsuf 12:53. Hadîsler: “bir karış … bir arşın” kudsî hadîsi (Buhârî, Tevhîd; Müslim, Zikr), «اَلْمَرْءُ مَعَ مَنْ اَحَبَّ» (Buhârî, Edeb; Müslim, Birr), kalplerin paslanması (Beyhakî, *Şu‘ab*, yakın lafız), tevbe hadîsleri (İbn Mâce, Zühd; Tirmizî, Da‘avât), “yetmiş perde” (son kısmı Müslim, Îmân), «جَدِّدُوا ا۪يمَانَكُمْ» (ilk kısmı Ahmed, *Müsned*). Diğerlerinde (“Lem yesa‘nî arzî …”, “A‘dâ ‘aduvvike …”, “Raca‘nâ mine’l-cihâdi’l-asgar …”, Hz. ‘Ömer’in sözü, Arapça ve Farsça şiirler) “Kaynağı tespit edilemedi.” yazıldı.
+- Kişiler: Şeyh ‘Abdü’l-kâdir Geylânî (s. 460), Birgivî (*Vasıyyetnâme*, s. 464), Hz. ‘Ömer (s. 458), Hz. ‘Alî (s. 465).
+- Aktarılmayanlar: forma imzası (s. 457, «– ٥٨ – معرفتنامه»), müteakip kelimeler («اولمشدر», «وعارض», «مانع», «ظن», «جميع», «پس» vb.), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar ve Arap harfli ibareler hariç): aktarım ~7.560, sadeleştirme ~8.200.
+- Dipnot: 39. Nev‘: 8. Başlık: 10 (bâb 1, fasıl 1, nev‘ 8). Blok manzûme: 8 (9 blok alıntı). Metindeki ✱: 60; «…»: 26.
+- Metinde `[?]` yoktur. Tahmini okuma: 40 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 454 | «واكانده ايكن» | ve anda iken | Fazladan bir kef var gibi; “ve aña anda iken” anlamsız. |
+| 454 | «كليوب» | gelmeyüb | “gelüb”; “aslâ” olumsuz ister, harf düşmüş sayıldı (dn. 2). |
+| 454 | «يتمشلردر» | yetmişlerdir | “itmişlerdir”; “makâm-ı behâ’ime” ile “ulaşmak” anlamı. |
+| 454 | «انلر نه شكل خيانتلرده» | anlar ne şekl hıyânetlerde | “hayâlâtlarda”; “muttali‘ olsunlar” ile anlam “hıyânet” ister. |
+| 454 | «انلر ينه» | anlar yine | Bitişik dizilmiş, “anlarına” gibi görünür. |
+| 454 | «تحقيقن» | tahkîkın | “tahkîkan”. |
+| 454 | «طيورمشدر» (iki kez) | tuyurmışdır / toyurmışdır | Aynı yazılış; birincisi “bildirmek”, ikincisi “doyurmak” anlamında. |
+| 454 | «حى ودود» | Hayy ü Vedûd | Esmâ çifti. |
+| 455 | «ايسك» / «ديله سك» | iseñ / dileseñ | Eski ك = ñ yazımı; “isek” de okunabilir. |
+| 455 | «بيله سن» | bilesin | Birincisi “bile (beraber) olasın” anlamında. |
+| 455 | «بيلمدن» | bilmeden | “bilmekden” beklenirdi; baskı biçimi korundu. |
+| 455 | «وحرد سن» | u hıred-sen | **Zayıf.** Hı noktası düşmüş sayıldı. |
+| 455 | «چو براريه» | çü berriyye | **Zayıf.** Vezin “. - -” ister; “kara üzerine” anlamı verildi. |
+| 455 | «مشرق» | müşrik | “Işık saçan” (مُشْرِق); sadeleştirmede “ışık saçan”. |
+| 455 | «ايدرلركه واكر» | iderler ki ve eger | Fazla “ki” baskıdaki gibi korundu. |
+| 456 | «زبانى» | Rabbânî | Nokta yeri belirsiz; “zebânî” anlamsız. |
+| 456 | «نى صانمه» | beni sanma | Bâ noktası düşmüş. |
+| 456 | «طوطئ جانمه» | Tûtî-i cânıma | **Zayıf.** “Tûtî-i câna me” de olabilir. |
+| 456 | «باقسم» | baksam | “bakısam”. |
+| 456 | «نور بصرم» | nûr-ı basarım | Kâfiye “-erem” ile “basarem” de olabilir. |
+| 456 | «كثيف حسى» | kesîf cismi | **Zayıf.** Baskıda “hissî” gibi; “süleymânî” ile birlikte “koyu cisim” anlamı (dn. 12). |
+| 456 | «سليمانى» | süleymânî | Ayna sırının cıva bileşiği. |
+| 456 | «اويله» | öyle | Büyütülerek doğrulandı. |
+| 457 | «كلب اوكنده» | kelb öñünde | “kelb ögünde”. |
+| 457 | «ژنك» | jeng | Pas. |
+| 457 | «سيرايت كيم» | seyr it kim | Vezin. |
+| 457 | «بنمله در» | Benimledir | “Nemâledir” anlamsız. |
+| 458 | «قتى چوقدر» | katı çokdur | Büyütülerek doğrulandı. |
+| 459 | «سير انكهمز» | seyrângehimiz | Bitişik dizilmiş. |
+| 459 | «اندر» | ider | **Zayıf.** “ender”; “evi yıkan varlığındır” anlamı “ider” ister. |
+| 460 | «درونه بعداوقات» | derûna bu‘d-ı evkât | **Zayıf.** Cümle kapalı; “duyulur perdeler, zaman ve mesafe uzaklığı değildir” anlamı verildi. |
+| 460 | «بردم عشق» | Ber-dem-i ‘aşk | **Zayıf.** “Bir dem ‘aşk” da olabilir. |
+| 461 | «الا القوم» | اِلَّا لِقَوْمٍ | Harf-i cer düşmüş (dn. 26). |
+| 461 | «سدك» | sidik | Bağlam. |
+| 461 | «اوروب غسلنده در» | urub gaslındadır | Bağlam. |
+| 462 | «الفتى» | ülfeti | **Zayıf.** “evvel elfi”; “arkadaşlığı sonuna götürmemek” anlamı (dn. 28). |
+| 462 | «بتهجك» | bitecek | Bağlam (“görülecek iş”). |
+| 463 | «ليك نك جندى» | Lîk yek-çendî | Yâ noktaları düşmüş (dn. 32). |
+| 464 | «عزبخانهٔ» | ‘azeb-hâne-i | Kâfiye (‘azebde) ile. |
+| 465 | «محندر» | mihendir | “mihnetdir”; “sıkıntılar yeri” anlamı. |
+| 465 | «جنتدن يكا» | cennetden yaña | İlk harf kenar çizgisine düşmüş; “zincirlerle cennete sürülenler” hadîsine işaret. |
+| 465 | «مولوى» | Mevlevî | **Zayıf.** “Mevlâ’ya ait” anlamında; tarikat adı değil. |
+| 465 | «رهمدا» | rehmedâ | **Zayıf.** Mısra‘ kapalı; anlam paragrafında “gözünde okuduğun kitaplar kat kat perdedir” diye genel verildi. |
+
+### Notlar
+
+- Nev‘-i Sâdis’teki huy listeleri ve kibrin on iki ‘alâmeti baskıda tek paragraftır; bölünmedi.
+- Kelime-i tevhîd aktarımda her geçişte «…» içinde Arap harfiyle yazıldı (✱ ile ayrılmış iki yerde dipnotlu). Nev‘-i Sâbi‘de yazarın tarif ettiği yanlış söyleyiş (“lâ yilâhe illallâh”) iki metinde de Latin harfle yazıldı (dn. 35).
+- Nev‘-i Sânî’deki “mülhime ıtlâk iderler ki ve eger” baskıdaki gibidir.
+
+## 20 · Sadeleştirme
+
+Dosya: `sadelestirilmis/20-fenn-i-salis-bab-5-fasl-1.md`.
+
+- Blok eşleşmesi: 9 blok alıntı her iki dosyada aynı yerde; sadeleştirmede her blok için bir italik anlam paragrafı (9; s. 460–461’de sayfa imiyle bölünen gazelde her parçanın anlamı kendi sayfasında).
+- Metindeki ✱ (60) birebir aynıdır. «…» ibareleri 26/20: kelime-i tevhîd ve “illallâh” geçişleri (6 yer) Mârifetnâme 09 kararıyla Latin harfle yazıldı. Sayfa imleri 454–465 aynı yerlerdedir. Başlık sayısı 10/10, paragraf sayısı 59/59.
+- Dipnot 39/39, aynı sırada; `[?]` 0.
+- `hazirla.py` 806 parça, yaklaşık 8.217 kelime (~63 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi; dipnotlarda yalnız kaynak kaldı. Yazarın Türkçe çevirdiği üç tevbe hadisi “…” içinde doğrudan söz oldu (Mârifetnâme 01).
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı. Satır içi Arapça beyit, Farsça mesnevî ve Arapça şiir aslıyla kaldı, anlamı ardından “…” içinde verildi (Mârifetnâme 10 ve 13).
+- Başlıklar: Beşinci Bâb; Birinci Fasıl; Birinci … Sekizinci Tür. Bâb ve fasıl girişleri “Bu bâb/fasıl … anlatır.” kalıbıyla verildi.
+- Nefsin yedi adı ilk geçtiği yerde Türkçe karşılığı ve ayraçta aslıyla verildi: kötülüğü emreden nefis (emmare), kendini kınayan nefis (levvame), ilham alan nefis (mülhime), huzura ermiş nefis (mutmainne), razı olan nefis (râziye), razı olunmuş nefis (marziyye), kâmil nefis (kâmile). Sonra kısa adlarla anıldı.
+- Seyrüsülûk ilk geçtiği yerde açıklandı. Abdülkadir Geylânî (ö. 561/1166) ve Birgivî (ö. 981/1573) ilk geçtikleri yerde tarihlendi; Hz. Ömer ve Hz. Ali 01’de tarihlendiği için yeniden tarihlenmedi.
+- Kötü ve güzel huy listeleri Türkçe karşılıklarıyla verildi; tek kelimeyle karşılanamayanlar korundu (tevekkül, tefviz, îsâr …).
+- Arap harfi bulunan dipnot bırakılmadı; harfi düşmüş kelime notu (dn. 2) italik okunuşla verildi (Mârifetnâme 03).
+- Yeni genel karar: üç sütunlu manzumenin okunuşu ve bloklanması Karar günlüğüne eklendi.
+- Sözlüğe 17 satır eklendi.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 455 nazmının 8. beyti (“çü berriyye zâhir olur”) “güneş kara üzerine doğunca” diye yorumlandı.
+- s. 456 “kesîf cismi a‘nî süleymânî” ayna sırı olarak yorumlandı.
+- s. 460 “ne hucub-ı umûr-ı hissiyye derûna bu‘d-ı evkât ve mesâfedir” genel anlamla verildi.
+- s. 462 “ol ülfeti başa bitürmemekdir” yorumdur.
+- s. 465 gazelin 1. ve 2. beyitleri (“tefrika-i Mevlevî”, “rehmedâ”) genel anlamla verildi.
