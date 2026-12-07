@@ -2548,7 +2548,7 @@ Dosya: `aktarim/20-fenn-i-salis-bab-5-fasl-1.md`. Kaynak: PDF s. 469–480 (matb
 
 - Kelime (dipnotlar ve Arap harfli ibareler hariç): aktarım ~7.560, sadeleştirme ~8.200.
 - Dipnot: 39. Nev‘: 8. Başlık: 10 (bâb 1, fasıl 1, nev‘ 8). Blok manzûme: 8 (9 blok alıntı). Metindeki ✱: 60; «…»: 26.
-- Metinde `[?]` yoktur. Tahmini okuma: 40 (aşağıda).
+- Metinde `[?]` yoktur. Tahmini okuma: 43 (aşağıda).
 
 ### Tahmini okumalar
 
@@ -2754,3 +2754,122 @@ Dosya: `sadelestirilmis/21-fenn-i-salis-bab-5-fasl-2.md`.
 - s. 473 gazelin 2. beyti (“a‘azz u a‘lem”) ve 8. beyti (“pür-dem olmazdı”) yorumdur.
 - s. 474 “görünme aynasına yapışmış kesif şey” (ayna sırrı benzetmesi) serbestçe verildi.
 - s. 477 nazmında “dühul-zen geh dühul” (davulcu / davul) ve “Kalb olmış öyle bir şecer” okuması.
+
+## 22 · Fenn-i Sâlis, Bâb 5, Fasıl 3 (s. 477–488)
+
+Dosya: `aktarim/22-fenn-i-salis-bab-5-fasl-3.md`. Kaynak: PDF s. 492–503 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sâlis’in tamamıdır. Dosya “### Fasl-ı Sâlis” başlığıyla başlar; fasıl girişi faslın on nev‘ olduğunu söyler (dn. 1).
+- Başlangıç: s. 477’deki «﴿فصل ثالث﴾» başlığı. Başlığın hemen üstündeki iki sütunlu musammat nazım 21. bölüme, Fasl-ı Sânî’nin Nev‘-i Tâsi‘’ine aittir; aktarılmadı. Sınır baskıda doğrulandı.
+- Bitiş: s. 488’deki «﴿فصل رابع﴾» başlığından hemen önce. Başlığın üstündeki 9 beyitlik “-în” kâfiyeli münâcât (Fâtiha telmîhli) bu fasla, Nev‘-i ‘Âşir’e aittir; fasıl onunla biter (dn. 29). Sınır baskıda doğrulandı.
+- Fasıl on nev‘dir: 1 nefs-i mülhimenin adı, seyri, ‘âlemi, mahalli, hâli, vâridi, sıfatları ve bu makâmın tehlikesi; 2 mürşid-i kâmile teslîm (mürşidi it sûretinde gören mürîd menkıbesi); 3 kâmil bulunmazsa şer‘e ittibâ‘, hal‘-ı ‘izârın icmâli, hayr ve şerrin galebe alâmetleri, Nemrûd misâli; 4 sultân, sarây ve ebvâb temsîli (üç sınıf kul; namâz örneği); 5 ism-i sâlis (Hû) zikri, nefsin geri dönüşü, Mecnûn ile devesi hikâyesi; 6 hal‘-ı ‘izârın tafsîli, melâhidenin yanlışı, ‘âşıkların şer‘î hal‘-ı ‘izârı; 7 rûhânîlerin hitâbı, üç fenâ, salsaletü’l-ceres; 8 ‘aşk hâlâtı, kabz ve bast; havf-recâ / kabz-bast / heybet-üns / celâl-cemâl eşleşmesi; 9 inkıbâz, hucub-ı seb‘în, mevt-i irâdî; 10 ism-i sâlisin te’sîri, üç meşhed (kâmil, nâkıs, enkas).
+- PDF s. 492–503 görüntüleri 200 dpi üretildi (`scratchpad/s22/`); sayfalar örtüşen yatay şeritlerle okundu. Nazımlar ve şüpheli kelimeler büyütülmüş kırpıntılarla yeniden okundu. PDF s. 499’un (matbu s. 484) MediaBox’ı kaydırılmış olduğundan `pdftoppm` görüntüsü sağdan ve alttan kesik çıktı; bu sayfa `pdfimages` ile gömülü taramadan (300 ppi) çıkarılıp okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 478: “ta‘âta sevk iderdi. / Pes anıñ havfı” arasına (paragraf sınırı).
+  - s. 479: “civân togrı / söylemişdir” arasına.
+  - s. 480: “esrâr-ı şerî‘atden / envâr-ı hakîkatde” arasına.
+  - s. 481: “mahabbeti içün nice ebvâb / ve rızâsıyçün” arasına.
+  - s. 482: “illâ ki ebvâb / tâ‘atden gelür” arasına (izâfet sayfa geçişinde bölünmüş; baskıda s. 481 «ابواب» ile biter, s. 482 «طاعتدن» ile başlar).
+  - s. 483: “(Nazm)” etiketinden sonra, Mesnevî beyitlerinin önüne.
+  - s. 484: “kalan ve ‘âmm / hakîkatden bî-haber” arasına.
+  - s. 485: “Her bir / hâsse” arasına.
+  - s. 486: “Pes bunda sâlikiñ / müddet-i ikâmeti” arasına.
+  - s. 487: “maksûd ve me’mûl olan / mâlik-i mülûke” arasına.
+  - s. 488: “ne halk ile / Hakdan” arasına.
+- **Şekil, tablo ve cetvel:** Yoktur. Üçüncü makâmın ism, seyr, ‘âlem, mahal, hâl, vârid ve sıfat bilgileri (mülhime; ‘alallâh; ‘âlem-i ervâh; rûh; ‘aşk; ma‘rifet) baskıda nesir içindedir (dn. 3). Nev‘-i Sâmin’deki havf-recâ (emmâre, levvâme) / kabz-bast (mülhime) / heybet-üns (mutma’inne, râziye, marziyye) / celâl-cemâl (kâmile, halîfe) eşleşmesi de cetvel değil, düz cümlelerdir; okunacak metne öyle girdi.
+- Düzen özelliği: iki sütunlu nazımlar satır satır sağdan sola okundu; kâfiye sırayı doğruluyor. s. 486’daki “-ânımız” redifli nazım **dört sütunludur**: her satır bir beyit; sağdaki iki sütun birinci, soldaki iki sütun ikinci mısra‘ (Karar günlüğü, Mârifetnâme 21; dn. 24). Üç uzun Arapça şiir (s. 479, 482, 483) ve iki Arapça söz baskıda nesir içinde ✱ ile dizilmiştir; satır içinde kaldı. s. 484, 487 ve 488’deki Türkçe/Farsça beyitler de nesir içindedir, satır içinde bırakıldı (karar 13). s. 488’deki Türkçe beyitte baskıda yalnız sonda ✱ vardır, mısra arası işaretsizdir; öyle bırakıldı.
+- Blok manzûmeler (10 nazım, 10 blok alıntı): s. 478 7 beyit (“-û‘”, Hakkı), s. 479 Farsça 5 beyit (“-în”, mahlas Kâsımî; şâiri tespit edilemedi), s. 480 gazel 7 beyit (redif “arama”, Hakkı), s. 482 7 beyit (redif “-inden”, Hakkı), s. 483 Farsça 22 beyit (Mevlânâ, *Mesnevî*, Mecnûn ile devesi), s. 484 7 beyit (“-âne”, Hakkı), s. 485 7 beyit (redif “var ise söyle”, Hakkı), s. 486 7 beyit (redif “-ânımız”, dört sütunlu, Hakkı), s. 487 gazel 7 beyit (redif “-dan almadı hazz”, Hakkı), s. 488 münâcât 9 beyit (“-în”, Fâtiha telmîhli, Hakkı).
+- Kaynaklar ezberden verildi. Âyetler: Şems 91:8; Âl-i ‘İmrân 3:8; Bakara 2:258 (Nemrûd’un sözünün ilk kısmı); Muhammed 47:19; Nahl 16:60; telmih olarak Kehf 18:60–82, Fâtiha 1:5, İnsân 76:21. Hadis: “el-mü’minu mir’âtu’l-mü’min” (Ebû Dâvûd, Edeb). Şiir: İbnü’l-Fârız, *et-Tâ’iyyetü’l-kübrâ* (s. 479 beş beyit, s. 482 iki beyit). Kaynağı tespit edilemeyenler: dn. 10 (ikinci kısım), 12, 18, 20, 21, 22, 25, 26, 28.
+- Kişiler: Hz. Hızır ve Mûsâ (s. 479), Nemrûd (s. 480), Mecnûn ve Leylâ (s. 482–483), İbrâhim bin Edhem (s. 484, nazımda; 08’de tarihlendi), Hz. Ebû Bekir (Sıddîk-ı Ekber, s. 487), Kâsımî (mahlas, s. 479). Adı verilmeyen “ol ‘ârif” (s. 485; söz Niffarî’nin *Mevâkıf* üslubundadır, kaynak doğrulanamadığı için dipnotta ad verilmedi).
+- Aktarılmayanlar: sayfa altlarındaki müteakip kelimeler (ör. s. 481 «طاعتدن», s. 484 «حاسه»), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar ve Arap harfli ibareler hariç): aktarım ~7.230, sadeleştirme ~8.230.
+- Dipnot: 29. Nev‘: 10. Başlık: 11 (fasıl 1, nev‘ 10). Paragraf: 31. Blok manzûme: 10 (10 blok alıntı). Metindeki ✱: 49; «…»: 15.
+- Metinde `[?]` yoktur. Tahmini okuma: 43 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 477 | «ميالن» | meyyâlin | Meyleden nefis; Nev‘-i Hâmis başlığı “rücû‘-ı nefs-i meyyâl” ile doğruluyor. |
+| 477 | «اجمال» | icmâl | “ihmâl”; Nev‘-i Sâlis başlığıyla uyumlu. |
+| 477 | «شريعت باطن حقيقت» | şerî‘at bâtın-ı hakîkat | İzafet işaretsiz; Nev‘-i Râbi‘ başlığı doğruluyor. |
+| 478 | «كوكارينه» | göklerine | **Zayıf.** “gökler ine”; vezin ve “çık” ile uyum. |
+| 478 | «قدابته سن» | Kad bitesin | **Zayıf.** “Kad bite sen”; “selvi gibi boy” benzetmesi. |
+| 478 | «كيم كوزين ايلر» | Kim gözin eyler | **Zayıf.** Mısra anlamı kapalı; “helû‘” ile sabırsızlık anlamı verildi. |
+| 478 | «او حى يول» | o Hayy’ı bul | **Zayıf.** “o hayy yol”; ilk mısradaki “Hayy” ile uyum. |
+| 478 | «قوى خاروزار» | Kovı hâr u zâr | “kavî”; emir anlamı ve “al” ile karşıtlık. |
+| 478 | «ايلر» | ileri | “eyler”; “peder ve mâderinden ileri” bağlamı. |
+| 478 | «صدق» | asdak | Baskıda elif silik; “akreb” ile denklik. |
+| 478 | «جوان» | civân | “cevâb”; “togrı söylemişdir” ile. |
+| 478 | «ايت صورتنده» | it sûretinde | Gazab ‘aksi açıklaması doğruluyor. |
+| 479 | «اوتيكايت» | o hikâyet | **Zayıf.** Leke; “şefâ‘at” ile karşıt. |
+| 479 | «جوعقلله» | cüz’-i ‘akl ile | Bitişik ve hemzesiz. |
+| 479 | «هرجاكه» | Her câ ki | Bitişik. |
+| 480 | «بوتنه» | putuna | “tâgût” ile eş. |
+| 480 | «چكوچ» | çekûc | Çekiç. |
+| 482 | «كنزم» | Kenzim | “Genzim”; gizli hazine telmîhi. |
+| 482 | «سيرايله» | Seyr eyle | “Seyr ile”; emir kipi mısra yapısına uyar. |
+| 482 | «اوكوچكنه» | ol köçegine | Deve yavrusu; Mesnevî’deki “tıfl” doğruluyor. |
+| 482 | «سورندم» | sürindüm | Süründüm. |
+| 483 | «ناقش» | nâkaş | Baskıda harf silik; “Mecnûn”a karşılık “devesinin”. |
+| 483 | «روپس رفتست برفرسنك شنك» | Rû-be-pes reftest ber-ferseng şeng | **Zayıf.** Son kelime silik; baskı yazılışı korundu. |
+| 483 | «راه آن جان» | Râh ân cân | **Zayıf.** “Gum-reh ân cân” beklenirdi; baskı korundu. |
+| 483 | «كوشوم» | gûy şevem | Top olayım; sonraki mısradaki çevgen doğruluyor. |
+| 483 | «كليه» | gelmiye | Olumsuz istek. |
+| 483 | «وعام» | ve ‘âmm | Sayfa sonu; “avam” anlamı. |
+| 484 | «جائزانى» | câ’izânı | **Zayıf.** “câ’izeyi”; bağlam “caiz olanı bulmuşuz”. |
+| 484 | «موجد» | muvahhid | Nokta düşmüş; “muhibb” ile eş. |
+| 484 | «بقااندر» | Bekâ andır | “bekâ ender”; vezin. |
+| 484 | «بونفسى» | bu nefsi ile | “bu nefsile”. |
+| 484 | «حقيقت آكه» | hakîkat-âgeh | Bitişik. |
+| 485 | «مينك» | meyiñ | Şarabın; “şeker” ile uyum. |
+| 485 | «سدره» | Sedd-i reh | “Sidre”; “yol kapayan” bağlamı. |
+| 485 | «اوپنداردن» | o pindârdan | **Zayıf.** Vezin zorlanıyor. |
+| 485 | «آكاهم» | âgâh hem | **Zayıf.** “âgâhım”. |
+| 486 | «حوره مزه» | Çevremize | **Zayıf.** Nokta yok; “nüh felek devr ider” ile. |
+| 486 | «كلك» | kelek | **Zayıf.** “kilk” (kalem); “sal gibi döner” anlamı. |
+| 486 | «تحتيده‌در» | tahtıdadır | Vezin. |
+| 487 | «طبع» | tebe‘an | Uyarak; “iktidâ ile” doğruluyor. |
+| 487 | «طعام حق» | ta‘âm-ı Hak | Açlık “Hakk’ın yemeği” olarak; baskıdaki gibi. |
+| 488 | «جمع فحسب» | Cem‘ fe-hasb | Yalnız cem‘; “Fark fakat” ile koşut. |
+| 488 | «انفس اخص» | enfes ve ahass | Vâv yok; baskıdaki gibi iki sıfat. |
+
+### Notlar
+
+- s. 479’daki İbnü’l-Fârız beyitlerinde baskının ilk ✱ işareti birinci mısra‘ın ortasına (“وَاعْتِذَار۪ي” sonrasına) düşer; dizilişe dokunulmadı (dn. 8).
+- s. 480’deki «لَيْسَ فِي الْوُجُودِ سِوَى اللّٰهِ …» ibaresinin başında ✱ vardır, sonunda yoktur; s. 477’deki Şems âyetinin başında ✱ yoktur. İkisi de baskıdaki gibi bırakıldı (dn. 2, 12).
+- Nemrûd’un sözünün ikinci kısmı (“âlemin benden başka rabbi yoktur”) âyette yoktur; dipnotta ayrıldı (dn. 10).
+- Nev‘-i Sâlis’te müellif “bu bâbın fasl-ı sâbi‘i”ne gönderme yapar (s. 478); sonraki fasıllarda doğrulanacak.
+
+## 22 · Sadeleştirme
+
+Dosya: `sadelestirilmis/22-fenn-i-salis-bab-5-fasl-3.md`.
+
+- Blok eşleşmesi: 10 blok alıntı her iki dosyada aynı yerde; sadeleştirmede her blok için bir italik anlam paragrafı (10).
+- Metindeki ✱ (49) ve «…» (15) birebir aynıdır. Sayfa imleri 477–488 aynı yerlerdedir. Başlık 11/11, paragraf 31/31.
+- Dipnot 29/29, aynı sırada; `[?]` 0.
+- `hazirla.py` 804 parça, yaklaşık 8.227 kelime (~63 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi; nesir içindeki uzun Arapça şiirlerde tek “…” bütün beyitleri karşılar (karar 10). Dipnotlarda yalnız kaynak kaldı.
+- Nesir içindeki Türkçe ve Farsça beyitler (s. 484, 487, 488) satır içinde aslıyla kaldı, anlamı ardından “…” içinde verildi (karar 13).
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı; Mesnevî beyitleri (22 beyit) tek paragrafta karşılandı.
+- Başlıklar: Üçüncü Fasıl; Birinci … Onuncu Tür. Fasıl ve tür girişleri “Bu fasıl/tür … anlatır/bildirir.” kalıbıyla verildi.
+- Nefis adları önceki bölümlerdeki biçimle anıldı. “Hal‘-ı izâr” ilk geçişte ayraçla, sonra “utanç bağını çıkarıp atmak” diye verildi. Sözlükte açıklanmış terimler (heyman, kabz/bast, cem‘iyyet-i hâtır, mevt-i irâdî, tahliye/tahliye, cem‘u’l-cem‘ …) yeniden açıklanmadı; tahliye çifti “arındırma ve süsleme” oldu.
+- İbnü’l-Fârız ilk kez anıldığı için dipnotta ölüm tarihi verildi (ö. 632/1235). İbrâhim bin Edhem 08’de, Hz. Ebû Bekir (Sıddık-ı Ekber) önceki bölümlerde anıldığı için yeniden tarihlenmedi.
+- Dört sütunlu nazım Karar günlüğündeki 21 kararına göre verildi. Yeni genel karar gerekmedi.
+- Sözlüğe 21 satır eklendi.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 478 nazmının 3. beyti (“Kad bitesin … Kim gözin eyler âdemi bu çarh hem helû‘”) genel anlamla verildi.
+- s. 483 Mesnevî beyitlerinde 6. beyit (“ber-ferseng şeng”) ve 10. beyit (“Râh ân cân”) baskı yazılışıyla korundu; anlam paragrafında Mesnevî bağlamına göre verildi. 19. beyitteki “hakîm-i hoş-dehen” adlandırılmadı.
+- s. 485 nazmının 6. ve 7. beyti (“o pindârdan”, “âgâh hem”) yorumdur.
+- s. 486 dört sütunlu nazmın 5. beyti (“Çevremize nüh felek … kelek”) yorumdur.
+- s. 488 münâcâtın 7. ve 8. beyti (fark ve cem‘) kelimesi kelimesine verildi; anlam kapalı kalabilir.
