@@ -2632,3 +2632,125 @@ Dosya: `sadelestirilmis/20-fenn-i-salis-bab-5-fasl-1.md`.
 - s. 460 “ne hucub-ı umûr-ı hissiyye derûna bu‘d-ı evkât ve mesâfedir” genel anlamla verildi.
 - s. 462 “ol ülfeti başa bitürmemekdir” yorumdur.
 - s. 465 gazelin 1. ve 2. beyitleri (“tefrika-i Mevlevî”, “rehmedâ”) genel anlamla verildi.
+
+## 21 · Fenn-i Sâlis, Bâb 5, Fasıl 2 (s. 465–477)
+
+Dosya: `aktarim/21-fenn-i-salis-bab-5-fasl-2.md`. Kaynak: PDF s. 480–492 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sânî’nin tamamıdır. Dosya “### Fasl-ı Sânî” başlığıyla başlar; fasıl girişi faslın dokuz nev‘ olduğunu söyler (dn. 1).
+- Başlangıç: s. 465’teki «﴿فصل ثانى﴾» başlığı. Başlığın hemen üstündeki 7 beyitlik “-b” kâfiyeli gazel (“Çün oldı tefrika-i Mevlevî …”) 20. bölüme, Fasl-ı Evvel’in Nev‘-i Sâmin’ine aittir; aktarılmadı. Sınır baskıda doğrulandı.
+- Bitiş: s. 477’deki «﴿فصل ثالث﴾» başlığından hemen önce. Başlığın üstündeki iki sütunlu musammat nazım (8 beyit; ilk beyti s. 476’nın sonunda nesir içinde ✱ ile dizilmiş) bu fasla, Nev‘-i Tâsi‘’e aittir; fasıl onunla biter (dn. 38). Sınır baskıda doğrulandı.
+- Fasıl dokuz nev‘dir: 1 nefs-i levvâmenin adı, seyri, ‘âlemi, mahalli, hâli, vâridi ve sıfatları; riyâ-yı hafî ve ihlâs tehlikesi; ebrâr ile mukarrebîn; 2 zehirli ağaç temsîli, ebrâr ile mukarrebîn farkı; 3 üçüncü makâma terakkînin ‘ilâcı (erkân-ı sitte, ism-i sânî “Allâh” zikri); 4 halka karışmanın en büyük kâti‘ oluşu, hâl ile makâm farkı, pîr ile mürîd sırrı; 5 ‘âlem-i misâle duhûl, vâkı‘anın beş şartı, müşâfehe; 6 fehvâniyye, tasfiye ve tezkiye ‘alâmetleri; 7 beş kapılı ev temsîli, gazab ve şehvet ile emânet; 8 gazabın menşe’i (kibr, ‘ucb) ve ‘ilâcı (kezm-i gayz, tahallüm); 9 umûr-ı erba‘a, ‘ârif ile mürşid-i kâmil farkı.
+- PDF s. 480–492 görüntüleri 200 dpi üretildi (`scratchpad/s21/`); sayfalar örtüşen yatay şeritlerle okundu. Nazımlar ve şüpheli kelimeler büyütülmüş kırpıntılarla yeniden okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 466: “hâli mahabbetdir / ve vâridi tarîkatdır” arasına.
+  - s. 467: “(Nazm)” etiketinden sonra, nazmın önüne.
+  - s. 468: “mukarrebîn evvele / bir tâ’ifedir” arasına.
+  - s. 469: “sıdk ile tahsîl ide / bilürse” arasına.
+  - s. 470: “halka meyl / ve mahabbetden” arasına.
+  - s. 471: “-ilimiz” redifli nazmın 5. ve 6. beyti arasına; nazım iki blok alıntıya ayrıldı.
+  - s. 472: “‘âlem-i mülk / içinde bulunan” arasına.
+  - s. 473: “ictinâb ve nefret / ‘alâmet-i îkân” arasına.
+  - s. 474: “fuzûl-i nevmi koyub / yigirmi dört” arasına.
+  - s. 475: “müşte‘il oldukda / yüregiñ kanı” arasına.
+  - s. 476: “kat‘ ve men‘e cidd / ve sa‘y iderler” arasına.
+  - s. 477: son nazmın 1. ve 2. beyti arasına; nazım iki blok alıntıya ayrıldı.
+- **Şekil, tablo ve cetvel:** Yoktur. İkinci makâmın ism, seyr, ‘âlem, mahal, hâl, vârid ve sıfat bilgileri (levvâme; lillâh; berzah; fu’âd; mahabbet; tarîkat) baskıda cetvel değil, nesir içinde dizilmiştir; okunacak metne düz cümleler olarak girdi (dn. 3).
+- Düzen özelliği: iki sütunlu nazımlar satır satır sağdan sola okundu; kâfiye sırayı doğruluyor. s. 472’deki “oldukça bu tarz olsun” redifli nazım **dört sütunludur**: her satır bir beyittir; sağdaki iki sütun birinci, soldaki iki sütun ikinci mısra‘dır (dn. 23). s. 476–477’deki musammat nazmın ilk beyti nesir içinde ✱ ile, kalanı iki sütunla dizilmiştir; bloğa alındı, iç ✱ işaretleri düştü (dn. 38). Bu iki düzen için Karar günlüğüne satır eklendi.
+- Blok manzûmeler (10 nazım, 11 blok alıntı), hepsi yazarın (Hakkı mahlaslı): s. 467 7 beyit (“-âr”), s. 468 7 beyit (“-er”), s. 469 7 beyit (“-âl”), s. 470–471 7 beyit (redif “-ilimiz”, iki blok), s. 472 7 beyit (redif “oldukça bu tarz olsun”, dört sütunlu), s. 473 gazel 9 beyit (redif “olmazdı”), s. 474 gazel 7 beyit (redif “oldı cihân”), s. 475 7 beyit (redif “es-sabru miftâhu’l-ferec”), s. 476–477 musammat 9 beyit (kâfiye “-â”, iki blok).
+- Kaynaklar ezberden verildi. Âyetler: Kıyâme 75:2; Yûnus 10:62; Ahzâb 33:72; Bakara 2:30; telmih olarak Sâd 38:18, A‘râf 7:205, Bakara 2:138, İbrâhîm 14:27. Hadîsler: “şeytan kan gibi dolaşır” (ilk kısmı Buhârî, Ahkâm; Müslim, Selâm), “dünyâ mü’minin zindânı” (Müslim, Zühd), kalpleri çeviren duâları (Müslim, Kader; Tirmizî, Kader), “Rahmân’ın iki parmağı” (Müslim, Kader), Cebrâil hadîsi (Buhârî ve Müslim, Îmân), “şeytânım müslüman oldu” ve “câ’e şeytânuki” (Müslim, Sıfâtü’l-münâfikîn), müteşâbih (ihtisâm) hadîsi (Tirmizî, Tefsîr; Ahmed, *Müsned*), “nûr kalbe inince” (Beyhakî, *Şu‘ab*), “el-‘ilmu bi’t-ta‘allüm” (ilk cümlesi Buhârî, ‘İlm, bâb başlığı). Diğerlerinde (“en-nâsu kulluhum helkâ …”, “mûtû kable en temûtû”, “hasenâtü’l-ebrâr …”, “keler deliği”, “emr bi’l-ma‘rûf”, “kalbü’l-mü’min beytullâh”, cüz’î şer ve hayr-ı küllî sözleri, duâ, “es-sabru miftâhu’l-ferec”) “Kaynağı tespit edilemedi.” yazıldı.
+- Kişiler: Hz. ‘Âişe (s. 474), Cebrâ’îl-i Emîn (s. 471). Adı verilmeyen “kâmil bir zât”ın menkıbesi (s. 471).
+- Aktarılmayanlar: forma imzası (s. 473, «– ٦٠ – معرفتنامه»), sayfa altlarındaki müteakip kelimeler, süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar ve Arap harfli ibareler hariç): aktarım ~7.370, sadeleştirme ~8.250.
+- Dipnot: 38. Nev‘: 9. Başlık: 10 (fasıl 1, nev‘ 9). Paragraf: 37. Blok manzûme: 10 (11 blok alıntı). Metindeki ✱: 40; «…»: 22.
+- Metinde `[?]` yoktur. Tahmini okuma: 44 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 465 | «سيرى الله‌در» | seyri lillâhdır | Lâm düşmüş; makâm sırası (ilallâh, lillâh, ‘alallâh …) “lillâh” ister (dn. 3). |
+| 466 | «وخلقه اعتراض» | ve halka i‘tirâz | “halkı”; sıfat listesinde. |
+| 466 | «نيلسونكه» | neylesün ki | Bitişik dizilmiş. |
+| 466 | «براخطاردر» | pür-ahtârdır | “bî-ahtâr”; bağlam tehlike doluluğu ister. |
+| 466 | «بيله» | bile | “bile (bilmek)”; bağlam. |
+| 467 | «اى او قنى» | ey ev kanı | **Zayıf.** “ey o kanı”; ev’e hitap ve “hani” anlamı. |
+| 467 | «فجأته» | fec’eten | Ansızın. |
+| 467 | «ترابن كيرو» | turâbın girü | Bağlam (“toprağını geri almış”). |
+| 467 | «اسماد سميه» | esmâr-ı semmiyye | Dal noktası/râ karışıklığı; “zehirli meyveler”. |
+| 467 | «بعض افعالله» | ba‘z-ı ef‘âl ile | Bitişik dizilmiş. |
+| 467 | «وفكر» | ve fikr | “mekr” beklenirdi; baskı fikr gösterir, korundu. |
+| 468 | «قنده مسجون» | kanda mescûn | Bağlam. |
+| 468 | «اهل معنادرلر» | ehl-i ma‘nâdırlar | Bitişik. |
+| 468 | «نورو حدت» | Nûr-ı vahdet | Vâv ile vahdet ayrık dizilmiş. |
+| 468 | «ايتسه» | itse | **Zayıf.** “ide”/“yetse”; “nûr kalbe yetse (ulaşsa)” anlamı verildi. |
+| 468 | «باده خور» | bâde-hor | Kâfiye “-er” ile bâde-ḫor. |
+| 468 | «شبعان» | şeb‘ân | “câyi‘” beklenirdi; baskı korundu. |
+| 469 | «اللى» | elli | Dirhem miktarı. |
+| 469 | «ادبلنوب» | edeblenüb | Bağlam. |
+| 469 | «شئونى صورت اضواء» | Şu’ûnı sûret-i ezvâ’ | Vezin ve “zılâl” ile karşıtlık. |
+| 470 | «هلاك ايديدن» | helâk idiciden | **Zayıf.** “helâk idenden”; harf eksik. |
+| 470 | «عرضندن» | ‘arazından | Bağlam. |
+| 470 | «ابرازايدوب» | ibrâz idüb | Bitişik. |
+| 471 | «بوريح راح» | Bu rîh-i râh | “rûh-ı râh”; “şarabın kokusu” anlamı. |
+| 471 | «اوحى‌دن» | o Hayy’dan | “vahyden”; “hayât bul” ile uyum. |
+| 471 | «ظاهره‌سنى ذهولندن» | (havâss-ı) zâhiresini zühûlünden | Baskıdaki gibi; “zâhiresiniñ” beklenirdi. |
+| 472 | «كفر ايتدى هب» | Küfr yitdi hep | **Zayıf.** “Küfr itdi”; vezin ve “hep îmândır” karşıtlığı. |
+| 473 | «اعز واعلم» | a‘azz u a‘lem | **Zayıf.** “e‘azz u ekrem” beklenirdi; baskı korundu. |
+| 473 | «پر دم» | pür-dem | **Zayıf.** Redif önü; “dem-be-dem” ile cinas; anlam kapalı. |
+| 473 | «بى خويش» | bî-hîş | Kendinden geçmiş. |
+| 474 | «رجوع» | rücû‘ | “cû‘” (açlık) kastedilmiş olabilir; baskı korundu. |
+| 474 | «ظهور آيينه‌يه» | zuhûr âyîneye | İzafet beklenirdi; baskıdaki gibi. |
+| 474 | «بر يوزنده» | yer yüzünde | Nokta düşmüş. |
+| 474 | «خوتدر / شست» | hûtdur / şest | Balık / olta. |
+| 474 | «رامى» | râmı | Uysalı; kâfiye “-âmı”. |
+| 475 | «قولدن حرامدر» | kuldan harâmdır | “kula”; baskı korundu. |
+| 475 | «الدانمه» | Aldanma | Bağlam. |
+| 475 | «ماومنى» | mâ vü meni | Biz ve ben. |
+| 476 | «مقامات» | makâmât | Hâller listesinde yersiz; baskıdaki gibi (dn. 36). |
+| 476 | «مقام سابعه» | makâm-ı sâbi‘a | Dizgi hatası; “râbi‘a” olmalı (dn. 37). Sadeleştirmede düzeltildi. |
+| 477 | «قاب» | Kalb | **Zayıf.** “Kâb”; “ağaç” benzetmesi “kalb” ister. |
+| 477 | «خرده» | hurde | Ufak tefek. |
+| 477 | «كاشكر» | gâh şeker | Bitişik dizilmiş. |
+| 477 | «اويان» / «كه» | oyan / geh | Uyan; “gâh” ile sıra. |
+
+### Notlar
+
+- Nev‘-i Sâdis’teki uzun müteşâbih hadîsi baskıda tek parça Arapçadır; bölünmedi.
+- s. 474’teki «جَٓاءَ شَيْطَانُكِ» baskıda ✱ ile ayrılmamıştır; aktarımda da ✱ konmadı (dn. 30).
+- Nev‘-i Sâlis’teki zikrin söylenişi (hemze, elif, sakin “he”, yanlış “hellâ”) yazarın tarifiyle aktarıldı (dn. 14).
+
+## 21 · Sadeleştirme
+
+Dosya: `sadelestirilmis/21-fenn-i-salis-bab-5-fasl-2.md`.
+
+- Blok eşleşmesi: 11 blok alıntı her iki dosyada aynı yerde; sadeleştirmede her blok için bir italik anlam paragrafı (11; s. 470–471 ve s. 476–477’de sayfa imiyle bölünen nazımlarda her parçanın anlamı kendi sayfasında).
+- Metindeki ✱ (40) ve «…» (22) birebir aynıdır. Sayfa imleri 465–477 aynı yerlerdedir. Başlık 10/10, paragraf 37/37.
+- Dipnot 38/38, aynı sırada; `[?]` 0.
+- `hazirla.py` 805 parça, yaklaşık 8.255 kelime (~64 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi; dipnotlarda yalnız kaynak kaldı.
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı (Mârifetnâme 10).
+- Başlıklar: İkinci Fasıl; Birinci … Dokuzuncu Tür. Fasıl ve tür girişleri “Bu fasıl/tür … anlatır/bildirir.” kalıbıyla verildi.
+- Nefis adları 20’deki biçimle anıldı (kendini kınayan nefis (levvame), ilham alan nefis (mülhime), huzura ermiş nefis (mutmainne)). Sözlükte açıklanmış terimler (ebrar, mukarrepler, misal âlemi, vakıa, erkân-ı sitte, mevt-i irâdî, mak‘ad-ı sıdk …) yeniden açıklanmadı.
+- Makam bilgileri düz cümleyle verildi: “Bu nefsin seyri Allah içindir (lillah); âlemi berzah âlemidir; yeri gönüldür; hâli muhabbettir; kalbe gelen ilhamı (vârid) tarikattır.”
+- Dirhem miktarlarına gram karşılığı ayraçla eklendi (dn. 13).
+- Dizgi hatası (s. 476 “yedinci makam”) metinde “dördüncü makam” olarak düzeltildi, dn. 37’ye [Sadeleştiren notu] eklendi (Mârifetnâme 04).
+- Hz. Âişe 01’de tarihlendiği için yeniden tarihlenmedi.
+- Yeni genel karar: dört sütunlu manzume ve nesir içinde başlayan musammat nazmın bloklanması Karar günlüğüne eklendi.
+- Sözlüğe 12 satır eklendi.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 467 nazmının 4. beyti (“ey ev kanı”) “ey ev, hani …” diye yorumlandı.
+- s. 472 dört sütunlu nazmın 2. beyti (“Küfr yitdi hep îmândır”) ve 3. beyti (“rikkat mahzûn, himmet mecnûn”) genel anlamla verildi.
+- s. 473 gazelin 2. beyti (“a‘azz u a‘lem”) ve 8. beyti (“pür-dem olmazdı”) yorumdur.
+- s. 474 “görünme aynasına yapışmış kesif şey” (ayna sırrı benzetmesi) serbestçe verildi.
+- s. 477 nazmında “dühul-zen geh dühul” (davulcu / davul) ve “Kalb olmış öyle bir şecer” okuması.
