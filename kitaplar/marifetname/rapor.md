@@ -2113,3 +2113,128 @@ Dosya: `sadelestirilmis/16c-fenn-i-salis-bab-4-fasl-2c.md`.
 - Nev‘ 20’nin 9 beyitlik nazmında 5. beyit (“mu‘avved”) ve Nev‘ 22’nin mesnevîsinde 13. beyit (“merd-i mükedder”) yaklaşık verildi.
 - Nev‘ 22’deki “Biz ‘aşk-zâdeyiz ki odur mâderim Hudâ” nazmının ilk beyti ve Nev‘ 23’teki “bilmem” redifli nazmın 2. ve 5. beyitleri kapalıdır.
 - Müstezâdın 12. bendi (“sevb itmezdi o inkâr”) ve 31. bendi (“o dürr-i yem-i ‘irfân”) serbest verildi.
+
+## 17 · Fenn-i Sâlis, Bâb 4, Fasıl 3 (s. 427–433)
+
+Dosya: `aktarim/17-fenn-i-salis-bab-4-fasl-3.md`. Kaynak: PDF s. 442–448 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sâlis’in tamamıdır. Bâb başlığı yoktur; dosya “### Fasl-ı Sâlis” başlığıyla başlar.
+- Başlangıç: s. 427’nin alt çerçevesindeki «﴿فصل ثالث﴾ حكمت اوليا علم صدور اولديغن …» satırı. Hemen üstünde 16c’nin 32 bentlik müstezâdı «هر دلده سكا حمد وثنا ايلدى حق / يوق اكلدى خلقى / … / ابكار معانى» bendiyle biter. Müstezâd 16c’ye aittir, aktarılmadı. Sınır baskıda doğrulandı.
+- Bitiş: s. 433’ün ilk üç satırı, 9 beyitlik “-ânî” kâfiyeli nazmın son üç beytidir (“‘Ulûmuñ enfa‘ı hikmetdir …”, “İlâhî ‘izzetiñ hakkı …”, “Fakîrullâhı Hakkıdan …”). Bu nazım s. 432’de “(Nazm)” ile başlar ve Fasl-ı Sâlis’e aittir. Hemen altında çizgiyle ayrılmış «﴿فصل رابع﴾ اولياء كرامك فضائل وبركاتن …» gelir; o, 18. bölüme aittir, aktarılmadı. Sınır baskıda doğrulandı.
+- Fasıl dört nev‘dir: Nev‘ 1 hikmetin fazileti (âyetler, hadîs-i kudsî, Türkçe nakledilen hadîsler); Nev‘ 2 hikmetin tanımı, alâmetleri, korunması; Nev‘ 3 ‘ilm-i billâh, zâhir ve bâtın ilmi, ‘ilm ile ma‘rifet farkı; Nev‘ 4 hakîm ile ‘âlimin farkı (Ahmed bin Hanbel ile çoban kıssası, Ebû Hanîfe ile İbrâhîm bin Edhem, gönül bahçeleri temsili).
+- **Şekil ve tablo:** Bu aralıkta şekil, tablo ya da cetvel yoktur. Düzen özelliği olarak iki sütunlu (s. 428, 431, 432) ve üç sütunlu (s. 429) nazımlar vardır. Hepsi satır satır sağdan sola okundu; kâfiye bu sırayı doğruluyor ve dipnotta belirtildi. s. 433’ün başındaki üç satır tam genişlikte dizilmiştir ve kâfiyeli mısra‘ sağ yarıdadır; mısra‘lar kâfiyeye göre sıralandı (dn. 50).
+- PDF s. 442–448 görüntüleri 200 dpi üretildi (`scratchpad/s17/`). Sayfalar örtüşen yatay şeritlerle (1,25 kat) okundu. Nazımlar ve şüpheli satırlar 1,6–2,5 kat büyütülmüş kırpıntılarla yeniden okundu. Gömülü OCR katmanı ve modern baskılar kullanılmadı.
+- Sayfa imleri şu yerlere düşer:
+  - s. 428: Nev‘ 1 nesrinde “kelâm-ı / kadîminde” arasına.
+  - s. 429: Nev‘ 2 nesrinde “Hakk ile nâtık / ve Hakk ile sâkit” arasına.
+  - s. 430: Nev‘ 3 nesrinde “münfekk olmazlar. / Nitekim dinilmişdir” arasına; s. 430 yeni paragrafla başlar.
+  - s. 431: s. 430’un son satırı “(Nazm)” ile biter, 9 beyitlik nazım s. 431’in başında başlar; im “(Nazm)” satırı ile blok arasına konuldu.
+  - s. 432: Nev‘ 4 nesrinde “cemî‘-i âdâb / ve erkân” arasına.
+  - s. 433: Son nazmın 6. ve 7. beyti arasına. Nazım iki blok alıntıya ayrıldı.
+- Blok manzûmeler (4, 5 blok alıntı): s. 428’de 7 beyit (iki sütun, “-uf”), s. 429’da 7 beyit (üç sütun, redif “söyler”), s. 431’de 9 beyit (iki sütun, “-ildir ol”), s. 432–433’te 9 beyit (“-ânî”). Hepsinde mahlas Hakkı’dır.
+- Satır içi şiirler (Mârifetnâme 13 kararı gereği satır içinde bırakıldı): Türkçe nazım 5 (5, 5, 7, 3 ve 7 beyit), Türkçe kıt‘a 1, Farsça mesnevî parçası 1 (3 beyit, Senâ’î), Farsça beyit 1, Farsça rubâ‘î 1.
+- Mahlas s. 429’daki satır içi nazımda «حق», s. 432’deki “söylersin” redifli nazımda «حقى‌يه» yazılmıştır; vezne göre “Hakkı” okundu.
+- Son nazmın son beytinde yazarın şeyhi İsmâ‘îl Fakîrullâh’ın adı mahlasla birlikte geçer («فقير اللهى حقيدن»).
+- Baskıda «سويلمه خنازير اوكنده نثار لؤلؤ ايله» cümlesinin sonu olumlu dizilmiştir; aktarımda “eyle[me]” diye köşeli ayraçla tamamlandı (dn. 31).
+- s. 431’deki çoban kıssasında baskı «قلبنه طوقنمغى اكا لايق كورمش ايكن» (uygun görmüşken) der; bağlam “görmemişken” anlamına daha yatkındır, ama içerikle ilgili olduğu için değiştirilmedi (Mârifetnâme 01 kararı).
+- Kaynaklar ezberden verildi. Kesin bilinenler yalnız kitap adıyla anıldı:
+  - Hadîs: Hızır kıssası (Buhârî, Müslim), “kırk gün ihlâs” ve “bildiğiyle amel eden” (Ebû Nu‘aym, *Hilye*), “hikmet müminin yitiğidir” (Tirmizî), “ilim ikidir” (Dârimî), “domuzlara inci” telmihi (İbn Mâce).
+  - Âyetler: Bakara 2:31, 2:269; Âl-i ‘İmrân 3:8; Yûsuf 12:101; Kehf 18:65; Enbiyâ 21:51, 21:79; Nûr 24:35; Nahl 16:125; İsrâ 17:39; Zümer 39:9, 39:22; Rahmân 55:1–4; ‘Alak 96:5; Şems 91:7–8; İnşirâh 94:1; Kevser 108:1; Muhammed 47:19.
+  - Senâ’î beyitleri yazarın nispetiyle verildi; *Hadîka*’daki yeri doğrulanmadı.
+  - Öbürlerinde (hadîs-i kudsî, altı Türkçe hadîs, “men ‘arefe nefsehû”, “haddesenî kalbî”, “sudûru’l-ahrâr”, “eddebenî rabbî”, Farsça beyit ve rubâ‘î) “Kaynağı tespit edilemedi.” yazıldı.
+- Aktarılmayanlar: “(55 Ma‘rifetnâme)” forma imzası (s. 433), müteakip kelimeler («وحق» s. 428, «نقشبند» s. 430), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar ve Arap harfli ibareler hariç): aktarım ~3.500, sadeleştirme ~4.650.
+- Dipnot: 50. Nev‘: 4. Blok manzûme: 4 (5 blok alıntı).
+- Metinde `[?]` yoktur. Tahmini okuma: 46 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 427 | «مطابق كاور اهلى نقطندن» | "mutâbık gelür ehli nutkundan" | "kâmil ehli", "kelâm ehli"; «كاور» bu dizgide “gelür” yazılışıdır (s. 430’da da öyle). Cümle kapalı. Zayıf. |
+| 428 | «سرا خفيته» | «سِرٌّ اَخْفَيْتُهُ» | "sirran hafiyyeten". |
+| 428 | «باخلاق» | «بِاَخْلَاق۪ي» | «بِاَخْلَاقِ اللّٰهِ». |
+| 428 | «ويعمرك» | «وَيُعَمِّرَكَ» | «وَيَعْمُرَكَ». |
+| 428 | «ثم علمم» | "Sümme ‘ilmim" | "Pes ‘ilmim". |
+| 428 | «ربانيدر» | "Rabbânîdir" | "zebânîdir". |
+| 428 | nazım «بر آكله» | "bir añla" | "bir ola". |
+| 428 | nazım «اوبر پف» | "o bir püf" | "ol bir püf". Zayıf. |
+| 428 | nazım «عوارف / تعرف» | "‘Avârif / Ta‘arruf" (kitap adları) | cins isim "‘avârif / te‘arruf". |
+| 429 | «بر نور ايدر» | "pür-nûr ider" | "bir nûr ider". |
+| 429 | «اولدقدم» | "oldugı dem" | "olduk dem", "oldukda". |
+| 429 | nazım «اويسون آكه» | "uysun aña" | — |
+| 429 | nazım «تمدى» | "tındı" | "tamdı", "bitdi" (dizgi hatası). Zayıf. |
+| 429 | nazım «ناسفته يكدر» | "nâ-süfte yekdir" | "nâ-süftegidir". Zayıf. |
+| 429 | «كيمدر» | "kimdir" | "kemdir". |
+| 429 | «تخفيفى نيلرسن» | "tahfîfi n’eylersin" | "tahkîki". |
+| 429 | «سويلمه … ايله» | "söyleme … eyle[me]" | "söylemek … ile (birdir)". Zayıf. |
+| 429 | nazım «دير اكا كيم» | "dir aña kim" | — |
+| 429 | nazım «خانه‌يى» | "hâneyi" | "hâne-i". |
+| 429 | nazım «يمدن» | "yemden" | — |
+| 429 | nazım «بونيجه انجو» | "bu niçe incü" | "encüm". |
+| 429 | nazım «كرفتا» | "ger fenâ" | "giriftâr" vezne uymaz. |
+| 429 | Senâ’î «كله است» | "külâh est" | "kulleh est". |
+| 430 | «محال» | "mecâl" | "muhâl". |
+| 430 | «حقدندر» | "Hakdandır" | — |
+| 430 | nazım «كركدرا كا» | "Gerekdir aña" | — |
+| 430 | nazım «دمندن نفسى» | "demiñden nefesi" | "deminden nefsi". Zayıf. |
+| 430 | nazım «ايلرنه فلك» | "eyler nüh felek" | "eylerne felek". |
+| 430 | nazım «يورك دترتمه» | "Yürek titretme" | — |
+| 430 | rubâ‘î «كر سينه كتاب كشت ترسى نبود» | "Ger sîne kitâb gaşt tersî nebovad" | Mısra‘ kapalı. Zayıf. |
+| 431 | nazım «طام اوستيدر» | "dam üstidir" | — |
+| 431 | nazım «اردن» | "Ebrden" | Zayıf. |
+| 431 | nazım «قابك» | "kabıñ" | "kalbiñ". |
+| 431 | nazım «معنيده مائلدر» | "ma‘nîde mâ’ildir" | — |
+| 431 | «كورمش ايكن» | "görmiş iken" (baskıdaki gibi) | "görmemiş iken" bağlama uygun; değiştirilmedi. |
+| 431 | «اولوردوب» | "olur diyüb" | — |
+| 431 | «عقلى علم ايله» | "‘aklı ‘ilm ile" | "‘aklî ‘ilm ile". |
+| 431 | «حلم» | "hilm" | "‘ilm". |
+| 432 | kıt‘a «كلسه غم» | "Gelse gam" | "Kâse-i gam". |
+| 432 | nazım «ازلدر» | "ezeldir" | "ezelden". |
+| 432 | nazım «ينه تن» | "yine ten" | — |
+| 432 | nazım «تا بكى» | "Tâ be-key" | — |
+| 432 | «جامع ايدر» | "câmi‘ ider" | Cümle kapalı. Zayıf. |
+| 432 | «مدارسهٔ» | "müdârese" | "medârese". |
+| 432 | nazım «معرف» | "Mu‘arrif" | "ma‘rifet". |
+| 433 | nazım «فقير اللهى حقيدن» | "Fakîrullâhı Hakkıdan" | "Fakîr-i İlâhî Hakkıdan". |
+
+### Notlar
+
+- En zayıf beş okuma: s. 427 “mutâbık gelür ehli nutkundan”, s. 429 “tındı”, s. 429 “eyle[me]”, s. 430 rubâ‘înin son mısra‘ı, s. 432 “câmi‘ ider”. Anlamları bağlamdan verildi.
+- s. 428’deki âyet dizisinde baskı üç yerde iki âyet arasına ✱ koymamıştır; ayrı âyetler oldukları için ayrı «…» ibaresi yapıldı, ✱ eklenmedi (dn. 1).
+- Plan.md’deki “s. 427’nin büyük kısmı önceki faslın nazmı” notu doğrulandı: s. 427’nin yalnız son dört satırı bu fasla aittir.
+- YouTube adı “Velilerin Hikmeti” fasla uygundur; başka baskın konu yoktur. İkinci yarı ‘ilm ile hikmet farkını işlediği için “Hikmet ve İlim” de düşünülebilir, ama mevcut ad korundu.
+
+## 17 · Sadeleştirme
+
+Dosya: `sadelestirilmis/17-fenn-i-salis-bab-4-fasl-3.md`.
+
+- Blok eşleşmesi: aktarım 35 blok, sadeleştirme 35 eşlenen blok ve 5 italik anlam paragrafı.
+- Metindeki ✱ (101) ve «…» ibareleri (26) birebir aynıdır. Sayfa imleri 427–433 aynı yerlerdedir.
+- Dipnot 50/50, aynı sırada; `[?]` 0.
+- `hazirla.py` 444 parça, yaklaşık 4.402 kelime (~34 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi. Dipnotlarda yalnız kaynak kaldı.
+- Yazarın Türkçe naklettiği hadisler “Yine buyurmuştur: “…”” kalıbıyla verildi (Mârifetnâme 01 ve 07 kararları). Hızır kıssası sayfa içinde uzun olduğu için iki noktadan sonra düz anlatıldı.
+- Blok manzûmelerin altına italik anlam paragrafı yazıldı (5 blok). Sayfa imiyle bölünen son nazmın her parçasının anlamı kendi sayfasındadır.
+- Satır içi Türkçe nazım ve kıt‘alar ile Farsça parçalar aslıyla kaldı, anlamı ardından “…” içinde verildi (Mârifetnâme 13 kararı). (Nazm) → (Nazım), (Beyt) → (Beyit), (Kıt‘a) → (Kıta), (Rubâ‘î) → (Rubai).
+- Başlıklar: Üçüncü Fasıl; Birinci … Dördüncü Tür.
+- Baskıda olumlu dizilmiş “nisâr-ı lü’lü’ eyle” cümlesi “inci saçma” diye verildi, `[Sadeleştiren notu]` olarak dn. 31’de belirtildi (Mârifetnâme 04 kararı; aktarımda zaten dipnot vardı).
+- “Hakîm-i İlâhî” ilk geçtiği yerde “ilahî hakîm (hikmeti Allah’tan alan veli)”; “ilm-i ahkâm” “hükümler ilmi (ilm-i ahkâm)”; “ilm-i billâh” “Allah’ı bilme ilmi (ilm-i billâh)”; “sevâdü’l-vech fi’d-dâreyn” anlam paragrafında açıklandı. “Ravza” “bahçe” diye çevrildi.
+- İmam Şâfiî (ö. 204/820) ilk kez anıldığı için tarihlendi; Sühreverdî (ö. 632/1234) ve Kelâbâzî (ö. 380/990) s. 428 nazmının anlam paragrafında tarihlendi. Ahmed bin Hanbel, Ebû Hanîfe, İbrâhim bin Edhem, Zünnûn-ı Mısrî, Ebû Tâlib el-Mekkî, Senâî, Hallâc, Veysel Karanî daha önce tarihlendiği için yeniden tarihlenmedi; Hızır, Musa, Yusuf, Yakup tarihlenmedi.
+- Yeni genel karar yok; Karar günlüğüne satır eklenmedi.
+- Sözlüğe 12 satır eklendi. Sözlükte açıklanmış terimler (ilm-i sudûr, ulûm-ı ledünniyye, akl-ı meâd, rûh-ı izâfî, firaset, mükâşefe, marifet-i ubudiyet / rububiyet, teveccüh-i tâmm, masiva, akl-ı küll, ilm-i kulûb) yeniden açıklanmadı.
+
+### Zor yerler (gözden geçirilmeli)
+
+- Fasıl tanıtımındaki “Kitâb ve Sünnete mutâbık gelür ehli nutkundan te’sîri belîg” ibaresi “Kitap ve Sünnet’e uygun düştüğünü ve ehlinin sözünden etkisinin derin olduğunu” diye serbest verildi.
+- s. 429’daki satır içi nazmın 3. ve 5. beyitleri (“tındı iş”, “nâ-süfte yekdir”) yaklaşık verildi.
+- s. 431 nazmının 1. ve 5. beyitleri kapalıdır; anlam paragrafında yaklaşık verildi.
+- s. 432’deki “Câmi‘de cülûs itmez illâ ki câmi‘ ider” cevabı “toplayan / toplanmış” cinasıyla yorumlandı.
