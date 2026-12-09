@@ -3129,7 +3129,7 @@ Dosya: `aktarim/25a-fenn-i-salis-bab-5-fasl-8a.md`. Kaynak: PDF s. 519–528 (ma
 
 | Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
 |---|---|---|---|
-| 504 | «صهرانى» | sıhrânî | **Zayıf.** “Sıhr” (evlilik hısımlığı) + nispet; Mehmed Efendi’nin yazarın babasıyla hısımlığı anlaşıldı. “Sıhrânî” bir nisbe/lakap da olabilir. s. 507’de tekrar geçer. |
+| 504 | «صهرانى» | Sıhrânî | Nisbe (25b’de düzeltildi). İlk okuma “sıhrânî” (sıhr: evlilik hısımlığı) idi; 25b’de “Monlâ Mehmed Sıhrânî” (s. 516, 523) ve ayrı bir kişi olan “Sıhrânî Şeyh ‘Alî Efendi” (s. 519) geçtiği için hısımlık değil yer ya da aile nisbesi olduğu anlaşıldı. Sadeleştirmede “hısımı (sıhrî akrabası)” yerine “Sıhrânî Mehmed Efendi”. s. 507’de tekrar geçer. |
 | 504 | «صيتيله» | sıytıyla | Ününün yayılmasıyla. |
 | 505 | «ظلمه» | zaleme | “zulme”. |
 | 505 | «بيوت الجودن» | buyûtu’l-cevdden | **Zayıf.** “Sağlam, iyi evlerden”; “buyûtu’l-cûd” (cömertlik evleri). |
@@ -3208,8 +3208,180 @@ Dosya: `sadelestirilmis/25a-fenn-i-salis-bab-5-fasl-8a.md`.
 
 ### Zor yerler (gözden geçirilmeli)
 
-- s. 504/507 “sıhrânî Mehmed Efendi”: hısımlık anlamı tahmindir; bir lakap olabilir. 25b’de Mehmed Efendi’nin kim olduğu açıklanırsa iki dosya birlikte düzeltilmeli.
+- s. 504/507 “sıhrânî Mehmed Efendi”: hısımlık anlamı tahmindir; bir lakap olabilir. 25b’de Mehmed Efendi’nin kim olduğu açıklanırsa iki dosya birlikte düzeltilmeli. (25b’de çözüldü: nisbedir; iki dosya düzeltildi.)
 - s. 509 Dördüncü Türün ziyaret cümleleri (“kıyâm ide bilmezdi”, “eyledikçe olmazdı”, “baka bilürdi”) kapalıdır; sadeleştirme tahminidir (dn. 32).
 - s. 506 Arapça şi‘rin ilk beyti (“murru ahcâr”) ve s. 505 “buyûtu’l-cevd” tahminidir.
 - s. 507 şemâ’il kısmındaki “ögmiş”, “her sınfı”, “çîn-i cebîni tavîl” kelimesi kelimesine verildi.
 - s. 512 planının küçük ölçü yazılarının bir kısmı okunamadı; yalnız okunabilenler alındı.
+
+## 25b · Fenn-i Sâlis, Bâb 5, Fasıl 8, Nev‘ 5–10 (s. 513–528)
+
+Dosya: `aktarim/25b-fenn-i-salis-bab-5-fasl-8b.md`. Kaynak: PDF s. 528–543 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sâmin’in ikinci yarısıdır (Nev‘ 5–10); Nev‘ 1–4 25a’dadır. Başlık düzeni 16b’deki gibi: fasıl başlığı konmadı, dosya `[s. 513]` imi ve doğrudan `#### Nev‘-i Hâmis` başlığıyla başlar.
+- **Başlangıç:** s. 513’ün üst üçte birindeki «﴿نوع خامس﴾». Başlık ayrı satırda değil, nesrin ilk satırının başına dizilidir. Üstündeki 9 beyitlik “kıldıñ ‘âkıbet” redifli nazım Nev‘-i Râbi‘e aittir, 25a’da kalır (25a dn. 40 ile uyumlu); aktarılmadı. Sınır baskıda doğrulandı.
+- **Bitiş:** s. 528’in ortasındaki «﴿خاتمة الكتاب﴾» başlığından hemen önce. Bu başlık da nesir satırının başına dizilidir ve ardından “Keyfiyyet-i sohbet-i Habîb-i Hâlık …” takdimi gelir; ondan hiçbir satır aktarılmadı. **Sınırdaki manzûme:** s. 528’deki 7 beyitlik “-er kıldım” redifli nazım (“Ey hâce bu zindândan ben ‘azm-i sefer kıldım”, Hakkı) Nev‘-i ‘Âşir’e aittir; Şeyhin vefatı, defni ve “Kaddesallâhu sırrahû … el-Fâtiha” cümlesinden sonra gelir, Nev‘-i ‘Âşir’i ve Fasl-ı Sâmin’i bitirir (dn. 52). Görevde “kıt‘a” diye anılan bu manzûme baskıda «(نظم)» etiketlidir. s. 528’in üst yarısı (vefat, defin, nazım) bu dosyadadır.
+- İçerik: 5 ‘Osmân Efendi’nin Hasan Kal‘ası’nda 1081’de doğumu, tahsili, evliliği, Özbekli Dervîş Zekeriyyâ’nın keşfi ve telkîni, Azak seferinde babasının ölümü, “nâr-ı berd” hastalığı, ölen çocukları; 6 1115’te istihâre ve yazarın doğumu (3 beyitlik kıt‘a), Erzurum’a göç, Habîb Efendi, Özbekli vâ‘izin müjdesi, Eyyûb Efendi; 7 1122’de Bitlis, Müks, Hîzân yoluyla Tillo’ya varış, Şeyhin “biri gidecek biri kalacak” sözü, Monlâ Mehmed Sıhrânî’nin gelişi, yazarın 1123’te Tillo’ya gelişi; 8 on keramet (veba, köz, Vân Pâşâsı, yağmur, evliyâ ordusu rüyası ve Seyyid Hamza, deli Beg, Sıhrânî Şeyh ‘Alî Efendi, üzüm muhibbi, ‘Abbâs’ın ağzı, Hâfız’ın kör olup açılması); 9 ‘Osmân Efendi’nin 1132 Recebinde vefatı, Monlâ Ziyâd’a va‘de vefâ, Şeyhin yazarı teselli ve terbiyesi, Arapça hikmetler (s. 523–525), Zeynü’l-‘Âbidîn’in Ricâlallâh manzûmesi; 10 Şeyhin vasıfları, Şerîf Mes‘ûd ve Sultân Mahmûd’un mektup başlıkları, 1147 Şevvâlinde vefatı ve defni.
+- PDF s. 528–543 görüntüleri 200 dpi üretildi (`scratchpad/s25b/`). Sayfalar beş örtüşen yatay şeritle (1,3 kat) okundu; şüpheli kelimeler ve manzûme sütunları 1,6–3 kat büyütülerek yeniden okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 514: “Hemân / hâdim bunı işidüb” arasına.
+  - s. 515: “Arz-ı Rûma göçüb gelmişdir / ve Arz-ı Rûmda” arasına (müteakip kelime «وارضرومده»).
+  - s. 516: “Kürdistânda / taraf-ı Mükse” arasına.
+  - s. 517: s. 516’nın sonundaki “(Nazm)” etiketiyle 4 sütunlu nazım arasına; nazım bütünüyle s. 517’dedir.
+  - s. 518: “tagdan niçe / seyller gelüb” arasına.
+  - s. 519: Seyyid Hamza’nın sözü içinde “görmekle bildim. / Vaktâ ki evliyâ ‘askeri” arasına (müteakip kelime «وقتا»).
+  - s. 520: “ihtirâm ile teşyî‘ / eylemişiz” arasına.
+  - s. 521: “mu‘ârız bulunmışdır. / İbtidâ dimişdir” arasına (müteakip kelime «ابتدا»).
+  - s. 522: “murâd ve maksûdı ancak mevt ile / bulunan” arasına.
+  - s. 523: “oglım Monlâ ‘Osmân / halîm ve selîm” arasına (müteakip kelime «حليم»).
+  - s. 524: bir Arapça hikmetin ortasına (“وَاِنْ عَلَّقْتَهُ / بِاللّٰهِ خَدَمُوكَ”); ibâre iki «…»’ye bölündü, meâl biten sayfada (karar 03).
+  - s. 525: yine bir hikmetin ortasına (“اَبْوَابَ الْكَوْنَيْنِ / فِي جَم۪يعِ الْحَالَاتِ”; müteakip kelime «فى»).
+  - s. 526: Ricâlallâh manzûmesinin 9. ve 10. bendi arasına; manzûme iki bloğa ayrıldı.
+  - s. 527: “mahdûm-ı ‘umûm-ı ehl-i sülûk / idi” arasına (müteakip kelime «ايدى»).
+  - s. 528: “zülâl-i visâl müdâmı ârzû / kılmışdı” arasına.
+- **Manzûmeler:**
+  - Blok (6 nazım, 7 blok): s. 514 7 beyit (redif “yok”, Hakkı); s. 515 7 beyit (kâfiye “-âr”, Hakkı); s. 517 7 beyit musammat (redif “-dasın ey rûhî”, dört sütun; karar 21 uyarınca her satır bir beyit, sağdaki iki sütun 1. mısra‘); s. 521 7 beyit (redif “-ânım ben”, Fakîr–Emîr atışması, Hakkı); s. 525–526 Arapça nakaratlı Ricâlallâh manzûmesi (25 bent: 9 + 16, dört sütun, nakarat ortadaki iki sütunda; karar 14 uyarınca nakarat her bentte yazıldı, iki blok); s. 528 7 beyit (redif “kıldım”, Hakkı). İki sütunlularda satırlar sağdan sola okundu; kâfiye sırayı doğruluyor (dn. 8, 12, 19, 33, 45, 46, 52).
+  - Satır içi (karar 10 ve 13): s. 514 «(قطعه)» 3 beyitlik Türkçe kıt‘a (yazarın doğumu, 1115–1170); s. 516 «(مصرع)» tek mısra‘; s. 516 «(نظم)» etiketli, parçaları ✱ ile ayrılmış Türkçe musammat (“Güzel şevk ü güzel şevk …”, Hakkı); s. 525 «(بيت)» Arapça beyit (“Huzi’l-‘ilme min efvâhi’r-ricâl”).
+  - Nev‘ sonları: Nev‘ 5 → s. 514 nazmı; 6 → s. 515; 7 → s. 517; 8 → s. 521; 9 → Ricâlallâh manzûmesi (s. 526); 10 → s. 528 nazmı.
+- **Arapça hikmetler (s. 523–525):** Şeyhin yazara söylediği ~95 kısa Arapça söz, baskıda ✱ ile ayrılmış uzun bir nesir bloğudur. “Monlâ” / “Monlâ İbrâhîm” hitabı Latin harfle «…» dışında bırakıldı, her söz ayrı «…» oldu; ✱ yerleri baskıdaki gibidir. Aktarımda meâller sayfa başına bir dipnotta sırasıyla toplandı (dn. 37, 39, 42). Bazı sözler halk Arapçasıyla kurulmuştur (“mâ yuhallûn”, “hallaynâk”); baskıdaki gibi harekelendi. Yeni karar: Karar günlüğü, Mârifetnâme 25b.
+- Tablo, şekil, cetvel yoktur. On keramet nesir içinde ✱ ile ayrılmış art arda dizilidir; sırasıyla aktarıldı.
+- Kaynaklar ezberden verildi. Âyet: Şu‘arâ 26:77 (dn. 38), Hadîd 57:4 (dn. 43), Yâsîn 36:58 (Şeyhin vefatında duyduğu ses, baskıda “min rahîm”; dn. 50; Mahmûd’un mektubunda “min rabbi’r-rahîm”, dn. 49); telmîh: Rûm 30:21, Hucurât 49:12, Kamer 54:55, Nûr 24:35. Hadîs: Taberânî, *el-Mu‘cemü’l-kebîr* (“niyyetü’l-mü’min”), Tirmizî, Da‘avât 9 (“efdalü’z-zikr”). Kaynağı tespit edilemeyenler: hikmetler, kudsî hadîs diye anılan “kezebe men idde‘â”, Arapça beyit, duâlar.
+- Kişiler: ‘Osmân Efendi (Hakîrullâh), dedesi Tursun Mehmed oglı Monlâ Ebûbekr, Kara Şeyh oglı Seyyid İbrâhîm Efendi, Hanîfe Hâtûn (yazarın annesi), Dede Mahmûd, Dervîş Zekeriyyâ, Habîb Efendi, Eyyûb Efendi, Monlâ Mehmed Arvâsî, Monlâ Mehmed Sıhrânî, Şeyh ‘Alî (yazarın amcası), Seyyid Hamza, Sıhrânî Şeyh ‘Alî Efendi, ‘Abbâs, Monlâ Ziyâd, ‘Abdülkâdir Efendi; III. Ahmed, I. Mahmûd, Şerîf Mes‘ûd, Zeynü’l-‘Âbidîn.
+- **«صهرانى» düzeltmesi:** s. 516 ve 523’te “Monlâ Mehmed Sıhrânî”, s. 519’da ayrı bir kişi olan “Sıhrânî Şeyh ‘Alî Efendi” geçer; kelime hısımlık değil nisbedir. 25a’nın iki dosyası düzeltildi: aktarımda “sıhrânî Mehmed Efendi” → “Sıhrânî Mehmed Efendi” (2 yer) ve dn. 1, 11; sadeleştirmede “hısımı (sıhrî akrabası) Mehmed Efendi” ve “hısımı Mehmed Efendi” → “Sıhrânî Mehmed Efendi”, dn. 1. 25a’nın tahmini okumalar satırı ve “Zor yerler” notu güncellendi; sözlükteki “sıhr / sıhrânî” satırı “Sıhrânî (nisbe)” olarak değiştirildi.
+- Aktarılmayanlar: sayfa altlarındaki müteakip kelimeler, forma imzaları («– ٦٥ – معرفتنامه» s. 513, «– ٦٦ – معرفتنامه» s. 521), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç): aktarım ~7.850, sadeleştirme ~10.470 (meâller dahil).
+- Dipnot: 52. Başlık: 6 (nev‘). Düz paragraf: 48 (nazım etiketleri ve sayfa imleri arasında bölünen parçalar dahil, anlam paragrafları hariç). Blok: 7 (175 `>` satırı). Metindeki ✱: 222; «…»: 115.
+- Metinde `[?]` yoktur. Tahmini okuma: 86 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 513 | «حسنى» | Hasenî | Hasan Kal‘alı; “Hüsnî” mahlası da olabilir. |
+| 513 | «احترافن» | ihtirâkın | **Zayıf.** Baskı “ihtirâfın” (meslek edinişini) gibi; “hüzn ve hayret” ile “yanış” uyumu gereği. |
+| 513 | «پاى تخت ياسين عليا» | pây-ı taht-ı Pâsîn-i ‘Ulyâ | İlk harf “yâ” gibi görünür; Yukarı Pasin. |
+| 513 | «ملا ابكر» / «ملا بكر» | Monlâ Ebûbekr / Monlâ Bekr | “Ebkr”. |
+| 513 | «فنديقى» | Fındıkî | **Zayıf.** Köy adı; “Fendîkî”. |
+| 513 | «مسافر كلديكى اخشام» | müsâfir geldigi (baskı) | Bağlam “gelmedigi” ister; sadeleştirmede düzeltildi (dn. 4). |
+| 513 | «كان استانبول حريقن» | ke’enne | “kân”; “sanki” anlamı. |
+| 513 | «همتك بوجه طوطكه» | himmetiñ bu vech tut ki | **Zayıf.** “himmetiñi bu vecihle tut”. |
+| 513 | «يتمكدر» | yetmekdir | “irmekdir”. |
+| 514 | «اولدمدم» | ol demde | “ol dem dem”. |
+| 514 | «فيدان» | feddân | Çift öküzle sürülen tarla. |
+| 514 | «مرابه» | merâbe | **Zayıf.** Anlamı kesin değil; “ağıl” alındı. |
+| 514 | «پدر برجودى» | peder-i pür-cûd | “peder-i bercûdî”. |
+| 514 | «بولمش كه» | bulmamış ki | **Zayıf.** Baskı “bulmış” gibi; cümlenin akışı olumsuzluk ister. |
+| 514 | «خناق» | hunnâk | Boğaz hastalığı. |
+| 514 | «سرمه سن» (nazım) | sürmesin | “sürme sen”. |
+| 514 | «سير ايتدمسه» (nazım) | seyr itdimse | Okuma açık. |
+| 515 | «حرمده» | haremde | “Haremde” (evin iç bölümünde). |
+| 515 | «كردور وتسلسل» (nazım) | ger devr ü teselsül | **Zayıf.** “gerdûr”. |
+| 515 | «اولمه» (nazım) | ol meh | “olma”. |
+| 515 | «جانكه مقدار» (nazım) | cânıña mikdâr | **Zayıf.** “cânıñ ki”. |
+| 516 | «سعرده طوغرى» | Si‘irde togrı | Siirt’e doğru. |
+| 516 | «اكاملايوب» | aña Monlâ Eyyûb | **Zayıf.** Bitişik dizilmiş; “aña mülâyim olub”. |
+| 516 | «طكليوب» | tañlayub | **Zayıf.** “Şaşırıp, yadırgayıp”. |
+| 516 | «بومافيوما علتى» | bu mâlîhûlyâ ‘illeti | **Zayıf.** Baskıda “mâ fîhi mâ” gibi; hastalık bağlamı. |
+| 516 | «عبدا كبر» | ‘abd-i çâker | **Zayıf.** “‘abd-i ekber”. |
+| 516 | «نطق برن» | nutkı yirin | Şeyhin sözü yerini buldu. |
+| 516 | «كوزل شوق وكوزل شوق» (musammat) | güzel şevk ü güzel şevk | İkincisi “sevk” de olabilir. |
+| 516 | «حكمت باريله» | hikmet-i Bârî ile | “hikmet-bârıyla”. |
+| 516 | «بنم ايسه» | Benim ise | “nitekim ise”. |
+| 517 | «جارمده» (nazım) | cârımdasın | Kâfiye gereği. |
+| 517 | «انده اليله» | anda eliyle | “andan ile”. |
+| 517 | «پليد كوزى» | pelîd közi | Meşe közü. |
+| 517 | «كوزه» | kûze | Testi; “köze” de okunabilir, teşbih “testi” ister. |
+| 517 | «امر اولندك» | emr olunduñ | “emr olunduk”. |
+| 518 | «اويانوب» | uyanub | Gözünü açıp. |
+| 518 | «يوقارى محله‌ده» | yukarı mahallede | “bu kârî”. |
+| 518 | «تداركى اولمشلردر» | tedârüklü olmışlardır | “tedârükin”. |
+| 518 | «وزين وزينتلى» | vezîn ve zînetli | “vezn ü zînetli”. |
+| 518 | «انلر خرمن يرنده» | atlar | “anlar”. |
+| 518 | «كمند ايچنده قاعديدر» | günbed içinde kâ‘id idi | **Zayıf.** Baskı “kemend”; kubbe içinde oturan baba. |
+| 518 | «غيبدر … تكلم ايله … عيدر» | gaybdır … tekellüm eyle … ‘ıyddır | **Zayıf.** “‘aybdır … tekellüm eyleme”; cümle kapalı. |
+| 518 | «درليوب» | derlenüb | Kendini toparlayıp. |
+| 518 | «قارشوب» | karışub | “karşuyub”. |
+| 519 | «بوكه نيجه» | bu ki niçe | **Zayıf.** “bu gice”. |
+| 519 | «بن ديرايدمكه» | ben dir idim ki | “ben dirâyidem”. |
+| 519 | «اللهى سورسن برقيام ايله» | Allâhı sevirseñ bir kıyâm eyle | “ilâhî sürersin”. |
+| 519 | «عقلى كال اول باشنه» | ‘aklı kâl ol başına | **Zayıf.** “kâl” baskıdaki gibi; anlam “aklı başına geldi”. |
+| 519 | «كوزل اغردوب» | güzel ögüdüb | **Zayıf.** Çiğneyip. |
+| 519 | «بردلى بك» | bir deli Beg | Okuma açık. |
+| 520 | «ايلشمز» | eylemişiz | “eyleşmiz”. |
+| 520 | «عنب مسبق» | ‘İneb-i Müsebbak | **Zayıf.** Üzüm türünün adı. |
+| 520 | «بردورلى» | bir dürlü | Bir türlü. |
+| 520 | «تكرى» | Tañrı | Okuma açık. |
+| 520 | «يوقوش يارى» | yokuş yarı | “kuş yarı”. |
+| 520 | «آزمش بلاسن» | azmış belâsın | **Zayıf.** Azgınlığının belası. |
+| 520 | «شفه‌سيله» | şefesiyle | Dudağıyla. |
+| 521 | «جانمه منتدر» | cânıma minnetdir | “müteddir”. |
+| 521 | «ارادت اهل محبته» | irâdet ehl-i mahabbete | Sadeleştirmede “irade ve sevgi ehline”. |
+| 521 | «اوجه» (nazım) | uca | **Zayıf.** “Yüce” anlamında eski kelime; “öyle”. |
+| 521 | «شبان» (nazım) | şübân | Çoban. |
+| 521 | «اولومدر قتمده» (nazım) | ölümdür katımda | “ulu madrakımda”. |
+| 521 | «دقى» (nazım) | dakı | Dahi. |
+| 521 | «آرزوسندن قالمشدر» | ârzûsından kalmışdır | Baskıdaki gibi; “arzusunda eksik kaldı” anlamı alındı. |
+| 522 | «اولدكمى» | oldıñ mı | “olduk mı”. |
+| 522 | «تا ياتور اولسك» | tâ yatur olsañ | “yanur”. |
+| 522 | «همان اول حضرت وقت ايدوب» | Hemân ol Hazret vakt idüb | **Zayıf.** Sadeleştirmede “tam vaktinde gelip”. |
+| 522 | «نور رمع وبرق» | nûr lem‘ u berk | “rem‘”. |
+| 522 | «وفكرمده قالوب» | ve fikrimde kalub | **Zayıf.** “kederinde kalıp” anlamı alındı. |
+| 523 | «بوخوى خسته‌سين» | bu hûy hastasın | Huyu hasta olanı. |
+| 523 | «طيورمشدر» | tuyurmışdır | Tattırmış. |
+| 523 | «عددى … مددى» (hikmet) | ‘adedî … mededî | **Zayıf.** “‘aduvvî”. |
+| 523 | «انه آكل» (hikmet) | ene âkulu | **Zayıf.** Baskı “innehû”. |
+| 523 | «وجده» (hikmet) | vecedehû | “vucide”. |
+| 525 | «انما كنت» (hikmet) | eynemâ kunte | Baskı “innemâ”. |
+| 525 | «ولد الشايين» (manzûme) | vuldi’ş-şâbbeyn | **Zayıf.** İki gencin (Hasan ile Hüseyin’in) evlâdı. |
+| 525 | «اهل النى» (manzûme) | ehli’l-gayy | 19. bentte “ehlü’l-gayy” ile doğrulandı. |
+| 526 | «والاكم» (manzûme) | vâlâkum | Kâfiye gereği. |
+| 526 | «قدنا هوا» (manzûme) | kad tâhû | “kad nâhû”. |
+| 527 | «وتلقين اكا تعظيم» | ve telkîn aña | **Zayıf.** “Telkin alanlar” anlamı alındı. |
+| 527 | «غوث هر لهفان» | gavs-ı her lehfân | Her muzdaribin yardımcısı. |
+| 527 | «الاسلمة» (mektup) | el-eslime | Baskıdaki gibi; anlam “selâmlar” alındı. |
+| 528 | «اول وصيى يرن بولمشدر» | ol vasiyy yirin bulmışdır | **Zayıf.** Cümle kapalı. |
+| 528 | «بريوجه صندوقه» | bir yüce sandûka | “bir vech”. |
+| 528 | «وحدت يمنى بولدم» (nazım) | vahdet yemini buldum | Birlik denizi. |
+| 528 | «ذوق دكر» (nazım) | zevk-i diger | Kâfiye gereği. |
+
+### Notlar
+
+- **Tarih uyuşmazlığı:** Baskı ‘Osmân Efendi’nin vefâtını 1132 Recebinin ortasına (Mayıs 1720), elli iki yaşına koyar (s. 522; doğum 1081). 25a’nın sadeleştirmesi (giriş paragrafı) “Osman Efendi (ö. 1135/1723)” der. 25a dosyalarına bu görevde dokunulmadı; gözden geçirilip 1132/1720’ye çekilmesi önerilir.
+- Şeyhin vefâtı: 1147 Şevvâlinin ortası (Mart 1735), seksen yaşını geçmiş olarak (s. 528); 25a’daki 1057 doğumuyla uyumludur.
+- Yazarın doğumu 1115 baharı, Muharrem’in ilk cuma sabahı olarak verilir (s. 514); Tillo’ya dokuz yaşında, 1123 Şa‘bânında gelmiştir (s. 516).
+- s. 513’teki «مسافر كلديكى» ve s. 514’teki «بولمش» bağlamın tersini söyler; aktarımda baskı korundu, sadeleştirmede bağlama göre kuruldu (dn. 4, 6).
+- “Monlâ” aktarımda böyle, sadeleştirmede “Molla” yazıldı.
+
+## 25b · Sadeleştirme
+
+Dosya: `sadelestirilmis/25b-fenn-i-salis-bab-5-fasl-8b.md`.
+
+- Blok eşleşmesi: 7 blok alıntı her iki dosyada aynı yerde (175 `>` satırı); sadeleştirmede her blok için bir italik anlam paragrafı (7).
+- Metindeki ✱ (222) ve «…» (115) birebir aynıdır. Sayfa imleri 513–528 (16) aynı yerlerdedir. Başlık 6/6, düz paragraf 48/48; paragraf paragraf dipnot numaraları, ✱ ve «» sayıları denetlendi, fark yok.
+- Dipnot 52/52, aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- `hazirla.py` 1.102 parça, 10.567 kelime (~81 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» ve liste imi sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Başlıklar: Beşinci … Onuncu Tür; tür girişleri “Bu tür … bildirir.” kalıbıyla.
+- Satır içi Türkçe kıt‘a, mısra ve musammat aslıyla kaldı, anlamı ardından “…” içinde (karar 13); satır içi Arapça beyit de öyle (karar 10).
+- Arapça hikmetlerin her birinin meali ibarenin ardında “…” içinde; hitap “Molla, …” / “Molla İbrahim, …”. Sayfaya taşan iki hikmetin meali bittiği sayfada (karar 03). Mektup başlıklarının ve duaların mealleri de metin içinde.
+- Ricâlallâh manzumesi iki blok (sayfa imi), her bloğa bir anlam paragrafı; nakaratın anlamı her paragrafın sonunda bir kez (karar 14).
+- Dizgi hatası düzeltmeleri `[Sadeleştiren notu]` ile: “misafir geldiği” → “gelmediği” (dn. 4), “buldu ki” → “bulamadığı” (dn. 6); bitişik “Molla Eyüp” hitabı mealin başına alındı (dn. 14). 1132 tarih uyuşmazlığı dn. 34’te.
+- Hicrî tarihlere Milâdî karşılık: 1081 (1670), 1110 (1698–1699), 1115 (1703–1704), 1122 (Ağustos 1710), 1123 (Eylül 1711), 1132 Recebi (Mayıs 1720), 1147 Şevvali (Mart 1735), 1170 (1756–1757). İlk geçişte: III. Ahmed (ö. 1149/1736), I. Mahmud (ö. 1168/1754).
+- Sözlükte açıklanmış terimler (tecerrüt, hâlet-i vustâ, bast, üns, kibrît-i ahmer, keşf-i hissî / hayâlî, istiğrak, fenafillah, murakabe, zimmî) yeniden açıklanmadı. Yeni terimler ilk geçişte ayraçta: erbain (kış), şeb-i yeldâ, hamsin, işrâk-ı kulûb, Üveysî, fenâ fi’ş-şeyh.
+- Yer adları: Hasankale, Pasin, Erzurum, Kefe, Azak, Bitlis, Müks, Hizan, Siirt, Tillo, Şirvan, Van.
+- Sözlüğe 21 satır eklendi, 1 satır (“Sıhrânî”) değiştirildi. Yeni genel karar: Karar günlüğü, Mârifetnâme 25b.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 516 Yedinci Türdeki “aña Monlâ Eyyûb”, “tañlayub”, “mâlîhûlyâ ‘illeti” okumaları zayıftır; Derviş’in Şeyhi önce tanıyamayışı anlatılır.
+- s. 518 Beşinci keramette babanın tembihi (“gaybdır … tekellüm eyle … ‘ıyddır”) ve “günbed içinde” kapalıdır.
+- s. 521 Fakîr–Emîr nazmının ilk beytindeki “uca bende-i şübânım” tahminidir.
+- s. 523–525 hikmetlerinde birkaç halk Arapçası söz ve baskıdaki kelime eksikleri (“es-semâvâti’l-arz”, “bihimü’l-Hakk”) baskıdaki gibi bırakıldı.
+- 25a’daki Osman Efendi vefat tarihi (1135/1723) baskıyla çelişir (bkz. Notlar).
