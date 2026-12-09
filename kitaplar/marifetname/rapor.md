@@ -2984,3 +2984,108 @@ Dosya: `sadelestirilmis/23-fenn-i-salis-bab-5-fasl-4-6.md`.
 - s. 492 “esamm turur” “sağır gibi durur” diye verildi; okuma zayıftır.
 - s. 492 nazmının 3. beyti (elif, binler, birlerin sıfır olması) kelimesi kelimesine verildi; anlam kapalı kalabilir.
 - s. 496 mülemma nazmının son beyti (“Ko hazz-ı nefsi asla ki varur o kârvân”) iki anlamlıdır (“asla” / “asl’a”); “asıl olana varır” diye açıklandı.
+
+## 24 · Fenn-i Sâlis, Bâb 5, Fasıl 7 (s. 497–504)
+
+Dosya: `aktarim/24-fenn-i-salis-bab-5-fasl-7.md`. Kaynak: PDF s. 512–519 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Tek fasıldır: Fasl-ı Sâbi‘, sekiz nev‘ («سكز نوع ايله»). Başlık düzeni 22. bölümdeki gibi `###` fasıl, `####` nev‘.
+- Başlangıç: s. 497’nin ortasındaki «﴿فصل سابع﴾» başlığı. Başlığın üstündeki Farsça beyit ve 7 beyitlik “-at” kâfiyeli nazım (“Ey mühendis nedir ol tefrika-i nokta vü hat”) 23. bölüme, Fasl-ı Sâdis’in Nev‘-i Sâlis’ine aittir; aktarılmadı. Sınır baskıda doğrulandı (23 dosyasının son dipnotu ile uyumlu).
+- Bitiş: s. 504’ün alt üçte birindeki «﴿فصل ثامن﴾» başlığından hemen önce. Başlığın üstündeki 7 beyitlik “-den söyle” redifli nazım (“Biz muhibb-i kameriz devr-i kamerden söyle”, Hakkı) Fasl-ı Sâbi‘’e, Nev‘-i Sâmin’e aittir; fasıl onunla biter (dn. 37). Sınır baskıda doğrulandı.
+- 22. bölümde Nev‘-i Sâlis’in “bu bâbın fasl-ı sâbi‘i”ne yaptığı gönderme doğrulandı: Fasl-ı Sâbi‘ kâmil mürşidi (Nev‘ 2), yetenekli sâliki (Nev‘ 3–4) ve şeytanın makam makam girdiği kapıları (Nev‘ 5–8) anlatır.
+- İçerik: 1 nefs-i kâmilenin bilgileri (billâh; kesrette vahdet ‘âlemi; ahfâ; bekâ), ism-i Kahhâr ve kutbun imdâdı, kâmilin vasıfları; 2 mürşid-i kâmilin ta‘lîm ve terbiye usûlü, yeteneksizi san‘atına göndermesi, hâdim, sırları örtmesi, hâlet-i vustâ; 3 yetenekli sâlikin nefsine düşmanlığı, “toprak gibi derviş” kıt‘ası, Dâvûd’a hitap; 4 kabz ve hüzün, bast korkusu, raks eden sâlik menkıbesi; 5–7 şeytanın emmâre (yol ehli kalmadı; ruhsatlar), levvâme (‘ucb, riyâ, hac vesvesesi) ve mülhime (vahdet-i vücûd bahanesiyle ibadeti bıraktırma, ibâhîlik) makamlarındaki tuzakları; 8 mutma’innede şeriatle şeytana galip gelme, ‘Abdülkâdir Geylânî menkıbesi, bâbın hâtimesi ve Fasl-ı Sâmin’in (İsmâ‘îl Fakîrullâh) haber verilmesi.
+- PDF s. 512–519 görüntüleri 200 dpi üretildi (`scratchpad/s24/`); sayfalar örtüşen yatay şeritlerle (1,3–1,4 kat) okundu, nazımlar ve şüpheli kelimeler 1,6–3 kat büyütülmüş kırpıntılarla yeniden okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 498: s. 497’nin son satırındaki Arapça matla‘ ile s. 498’in başındaki altı beyit arasına (beyit sınırı; nazım iki bloğa ayrıldı, dn. 4).
+  - s. 499: “Merd-i Hudâ” nazmının 3. ve 4. beytleri arasına (beyit sınırı; dn. 7).
+  - s. 500: “tefrîti olan cû‘ / ve seher” arasına.
+  - s. 501: “aña lâzımdır ki / mürşidsiz” arasına.
+  - s. 502: “devlet anıñ olurdı. / Pes bu ‘ucb” arasına (cümle sınırı).
+  - s. 503: “sâlik-i tarîk-ı Hak / makâm-ı nefs-i mülhimede” arasına.
+  - s. 504: “şerî‘ate / muvâfık olmayan” arasına.
+- **Şekil, tablo ve cetvel:** Yoktur. Yedinci makâmın ism, seyr, ‘âlem, mahal, hâl, vârid, sıfat ve vird bilgileri baskıda nesir içinde art arda dizilmiştir (dn. 2); okunacak metne düz cümle olarak girdi. s. 498’deki “hamîr ile fatîr, pirinç ile şa‘îr …” karşıtlık dizisi de nesirdir, aynı sırayla aktarıldı.
+- Düzen özelliği: bütün blok nazımlar iki sütunludur, satır satır sağdan sola okundu; kâfiye sırayı doğruluyor (dn. 4, 7, 10, 12, 17, 18, 28, 37). s. 497–498 nazmının Arapça matla‘ı s. 497’nin son satırında, Farsça devamı s. 498’dedir. s. 499’daki Türkçe kıt‘a «(قطعه)» etiketiyle ve s. 504’teki Hamdî beyti «(بيت)» etiketiyle nesir içinde, mısraları ✱ ile ayrılmış olarak dizilmiştir; satır içinde kaldı (karar 13; dn. 8, 36). Nev‘-i Evvel başlığı ayraç içinde «(نوع اول)», diğer nev‘ler «﴿…﴾» içindedir.
+- Blok manzûmeler (10 blok, 8 nazım): s. 497–498 7 beyit (Arapça-Farsça mülemma, “-â”, mahlas Kâsımî; 1+6), s. 498–499 7 beyit (“Merd-i Hudâ”, “-âb”, Hakkı; 3+4), s. 499 7 beyit (“-ân”, son mısra Arapça, Hakkı), s. 500 7 beyit (redif “dilde gam keder neşât”, Hakkı), s. 501 7 beyit (“-âha sen”, Hakkı), s. 502 7 beyit (“-ûrem”, Hakkı), s. 503 7 beyit (musammat, redif “geldi”, Hakkı), s. 504 7 beyit (“-erden söyle”, Hakkı). Satır içi: s. 499 kıt‘a (2 beyit), s. 504 Hamdî beyti.
+- **Sınırdaki manzûmeler:** s. 497 başındaki “-at” nazmı → 23. bölüm (Fasl-ı Sâdis, Nev‘-i Sâlis); s. 504’teki “-den söyle” nazmı → bu fasıl, Nev‘-i Sâmin. Fasıllar arası başka nazım yoktur.
+- Kaynaklar ezberden verildi. Âyetler: Bakara 2:185, 2:115, 2:156; Hac 22:78 (baskıda farklı lafız, dn. 16); Hadîd 57:3; Nûr 24:35; Sâffât 37:96; Şûrâ 42:11; Enbiyâ 21:23; Hicr 15:42; Âl-i ‘İmrân 3:31; A‘râf 7:28 (Geylânî’nin cevabında); telmih olarak Necm 53:9. Hadisler: “men gaşşenâ” Müslim (Îmân 164); “lâkinnî esûmu ve uftiru” Buhârî (Nikâh 1); “kor tutan” Tirmizî (Fiten 73). Kaynağı tespit edilemeyenler: dn. 3 (Buhârî’deki duaya benzer), 9, 11, 23, 24, 32, 35; şairi kesin tespit edilemeyenler: dn. 4 (Kâsımî), 8, 36 (Hamdî).
+- Kişiler: Hz. Muhammed (Habîb-i Ekrem), Hz. Dâvûd (s. 499), ‘Abdülkâdir Geylânî (s. 504; 20’de tarihlendi), Gavs-ı ‘Alevî İsmâ‘îl Fakîrullâh Tillovî (s. 504; 02’de tarihlendi), nazımlarda Kâsımî ve Hamdî mahlasları.
+- Aktarılmayanlar: sayfa altlarındaki müteakip kelimeler (s. 498 «مرد», s. 500 «مرشد», s. 502 «مقام», s. 504 «ذكر»), forma imzası («– ٦٣ – معرفتنامه», s. 497), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç): aktarım ~5.040, sadeleştirme ~5.680.
+- Dipnot: 37. Başlık: 9 (fasıl 1, nev‘ 8). Nesir paragrafı: 22 (nazım etiketleri hariç). Blok manzûme: 10 blok (8 nazım). Metindeki ✱: 47; «…»: 21.
+- Metinde `[?]` yoktur. Tahmini okuma: 30 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 497 | «وصفات اطوارن» | sıfât ve etvârın | “sıfât-ı etvârın”; “ve” düşmüş sayıldı (23’teki kalıp). |
+| 497 | «يرنده‌در» | yerindedir | “berindedir”; ilk harfin noktası belirsiz. |
+| 497 | «يا نجه كلسونكه» | Yâ niçe gelsün ki | **Zayıf.** Anlam “nasıl gelmesin ki” diye alındı; “yâ niçe gelmesün”. |
+| 497 | «ورد اسم قهاردر» | vird ism-i Kahhârdır | Yedinci isim Kahhâr; okuma açık, önceki bölümlerde yedinci isim anılmamıştı. |
+| 497 | «رام» (nazım) | râme | “dâme”; “tükürmeye kalkan” anlamı. |
+| 498 | «زويان» (nazım) | rûyân (mâh-rûyân) | Fazladan nokta; “zûyân”. |
+| 498 | «در بحر محيط» (nazım) | Dürr-i bahr-i muhît | “Der bahr-i muhît” (kuşatıcı denizde). |
+| 498 | «الدايوب» | aldayub | Aldatıp. |
+| 498 | «واهماله» | ve ihmâl ile | “ve ihmâl-i…”. |
+| 498 | «خوش طوق» (nazım) | hoş tok | “hoş tavk”. |
+| 499 | «لبيدر» (nazım) | lübbidir | “lebidir” (dudağıdır). |
+| 499 | «كوكلى طوليدر كتاب» (nazım) | göñli tolıdır kitâb | **Zayıf.** “göñli dolu bir kitâb”. |
+| 499 | «نم ظالم» | benem zâlim | **Zayıf.** İlk harf düşmüş sayıldı; “nem zâlim”. |
+| 499 | «تمكدر» | yetmekdir | Noktası düşmüş; “temekdir”. |
+| 499 | «اولدز» (nazım) | oldı | “oldız”. |
+| 499 | «عزلتك» (nazım) | ‘uzletle | **Zayıf.** Baskı “‘uzletiñ”; anlam “yalnızlıkla keseyim” istiyor. |
+| 499 | «مسئول» (nazım) | meslûl | **Zayıf.** “mes’ûl” (sorumlu); kılıç için “çekilmiş”. |
+| 499 | «الذوان» (nazım) | ez-zibbân | **Zayıf.** “ez-zevân”; kâfiye ve anlam “sinekler”. |
+| 499 | «كيرايت» (nazım) | girer it | “girâyet”. |
+| 500 | «غمكدر» (nazım redifi) | gam keder | **Zayıf.** “gam-gede”, “gam gider”; redifin anlamı “gönülde gam ve keder neşedir” diye alındı. |
+| 500 | «جان سوزيدر» (nazım) | cân sözidir | “cân-sûzdur” (can yakıcıdır). |
+| 501 | «هالك اولور قلور» | hâlik olur kalur | “kılur”. |
+| 501 | «ماحق» (nazım) | lâhık | **Zayıf.** “mâhık” (yok eden); “uyanıklara katıldın” anlamı. |
+| 501 | «بوقدر» (nazım) | yokdur | “bu kadar”. |
+| 502 | «كوكچك ايله» | gökçek eyle | Güzelleştir; “göstericek”. |
+| 502 | «باكرم چو باكرم» (nazım) | bakarım çü kûrem | **Zayıf.** Kâfiye “-ûrem” ikinci kelimeyi “kûrem” (körüm) yapar; ilk kelime “bâkirem” de okunabilir. |
+| 503 | «صايه وجودك» (nazım) | sâye vücûduñ | “sâye-vücûdsuñ”. |
+| 503 | «آوان ثنا» (nazım) | evân-ı senâ | Övgü vakti. |
+| 504 | «ز محب قمرز» (nazım) | Biz muhibb-i kameriz | **Zayıf.** İlk harf eksik görünüyor; “Ze-muhibb”. |
+| 504 | «طور بشر» (nazım) | tavr-ı beşer | “Tûr-ı beşer”. |
+
+### Notlar
+
+- s. 503’te Hz. Peygamber’in “farzların ve vaciplerin birini terk itmişdir” cümlesinde olumsuzluk eki yoktur; aktarımda baskı korundu, sadeleştirmede “hiçbirini terk etmemiştir” diye düzeltildi (dn. 29; karar 04).
+- s. 501’de baskı «وليس عليكم في الدين من حرج» der; Mushaf’ta Hac 22:78 «وما جعل عليكم …» şeklindedir. Baskı korundu (dn. 16; yeni karar).
+- s. 497’de yedinci makâmın virdi Kahhâr olarak verilir (önceki makâmlar: Hak, Hayy, Kayyûm).
+- s. 503’teki şeytanın “Rabbin senin hakîkatindir” telkini ve zinâ, livâta gibi ifadeler, yazarın reddettiği görüş olarak olduğu gibi aktarıldı.
+- Fasl-ı Sâmin (25a) s. 504’ün altında başlar; “bu bâbın hıtâmı teberrük içün … fasılla tamâm olmak” cümlesi onu haber verir.
+
+## 24 · Sadeleştirme
+
+Dosya: `sadelestirilmis/24-fenn-i-salis-bab-5-fasl-7.md`.
+
+- Blok eşleşmesi: 10 blok alıntı her iki dosyada aynı yerde (158 `>` satırı); sadeleştirmede her blok için bir italik anlam paragrafı (10). Sayfa imiyle bölünen iki nazmın (Kâsımî; “Merd-i Hudâ”) her parçasının anlamı kendi sayfasında verildi.
+- Metindeki ✱ (47) ve «…» (21) birebir aynıdır. Sayfa imleri 497–504 aynı yerlerdedir. Başlık 9/9, nesir paragrafı 22/22.
+- Dipnot 37/37, aynı sırada; `[?]` 0.
+- `hazirla.py` 549 parça, 5.468 kelime (~42 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Başlıklar: Yedinci Fasıl; Birinci … Sekizinci Tür. Fasıl ve tür girişleri “Bu fasıl/tür … anlatır/bildirir.” kalıbıyla verildi.
+- Seyir bilgisi önceki bölümlerin kalıbıyla: “Allah iledir (billah)”. Yedinci makamın âlemi “çoklukta birliğin ve birlikte çokluğun âlemi”.
+- Âyet, hadis ve Arapça sözlerin mealleri ibarenin ardından “…” içinde verildi; dipnotlarda yalnız kaynak kaldı. Satır içi kıta (s. 499) ve Hamdî beytinin (s. 504) anlamı ✱’dan ya da ibareden sonra tek “…” ile verildi (karar 13).
+- Sözlükte açıklanmış terimler (nefs-i kâmile, ahfâ, hafî, hâlet-i vustâ, kabz/bast, ucb, ruhsat, hısn, vahdet-i vücut, lâ mevcûde illallah, levvâme, mülhime, mutmainne) yeniden açıklanmadı. “Mürşid-i kâmil” “kâmil mürşit”, “sâlik-i kâbil” “yetenekli sâlik”, “şeytân-ı la‘în” “lanetli şeytan”, “sûret-i Hakdan” “Hak kılığında” diye verildi.
+- Abdülkadir Geylânî (20’de) ve İsmail Fakîrullah (02’de) tarihlendiği için yeniden tarihlenmedi.
+- s. 503’teki dizgi hatası sadeleştirmede düzeltildi (dn. 29, `[Sadeleştiren notu]`).
+- Yeni genel karar: Mushaf’tan farklı lafızlı âyet ibaresi ve ✱’sız Arapça ibarenin yazımı (Karar günlüğü, Mârifetnâme 24).
+- Sözlüğe 14 satır eklendi.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 500 nazmının redifi (“dilde gam keder neşât”) zayıf okumadır; anlam paragrafı “gönülde gam ve keder neşedir” diye kuruldu.
+- s. 499 “Diler bu himmetim” nazmının 2. beyti (“‘uzletle başın”) ve son mısraın Arapçası (“meslûl … zibbân”) tahminidir.
+- s. 502 nazmının 3. beyti (“bakarım çü kûrem”) vezne tam oturmaz.
+- s. 499 “Merd-i Hudâ” nazmının son beytindeki «حقى» hem mahlas hem “Hakk’ı” okunabilir; anlam paragrafında mahlas olarak verildi.
+- s. 504 nazmının 1. ve 4. beyitleri (“Biz muhibb-i kameriz”, “ey cân-ı peder”) kapalıdır; kelimesi kelimesine verildi.
