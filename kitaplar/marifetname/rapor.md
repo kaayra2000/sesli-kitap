@@ -3089,3 +3089,127 @@ Dosya: `sadelestirilmis/24-fenn-i-salis-bab-5-fasl-7.md`.
 - s. 502 nazmının 3. beyti (“bakarım çü kûrem”) vezne tam oturmaz.
 - s. 499 “Merd-i Hudâ” nazmının son beytindeki «حقى» hem mahlas hem “Hakk’ı” okunabilir; anlam paragrafında mahlas olarak verildi.
 - s. 504 nazmının 1. ve 4. beyitleri (“Biz muhibb-i kameriz”, “ey cân-ı peder”) kapalıdır; kelimesi kelimesine verildi.
+
+## 25a · Fenn-i Sâlis, Bâb 5, Fasıl 8, Nev‘ 1–4 (s. 504–513)
+
+Dosya: `aktarim/25a-fenn-i-salis-bab-5-fasl-8a.md`. Kaynak: PDF s. 519–528 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Fasl-ı Sâmin on nev‘dir («اون نوع ايله») ve 24 sayfa tutar. İki bölüme ayrıldı: 25a Nev‘ 1–4’ü, 25b Nev‘ 5–10’u kapsar. Başlık düzeni 16a’daki gibi: `###` fasıl, `####` nev‘; fasıl başlığı ve takdimi (“… on nev‘ ile beyân ve ‘ıyân ider.”) bu dosyadadır.
+- Başlangıç: s. 504’ün alt üçte birindeki «﴿فصل ثامن﴾». Başlığın üstündeki 7 beyitlik “-den söyle” redifli nazım (“Biz muhibb-i kameriz devr-i kamerden söyle”) Fasl-ı Sâbi‘in Nev‘-i Sâmin’ine aittir, 24. bölümdedir; aktarılmadı. Sınır baskıda doğrulandı, 24 dosyasının son dipnotuyla uyumludur. Fasıl başlığı ayrı satırda değil, nesir bloğunun başında dizilidir; Nev‘-i Evvel başlığı s. 505’in ilk satırında, girişin son cümlesinin hemen ardındadır.
+- Bitiş: s. 513’teki «﴿نوع خامس﴾» başlığından hemen önce. Başlık plandaki tahminden yukarıdadır: s. 513’ün ortasında değil, üst üçte birinde, sayfanın başındaki 9 beyitlik “kıldıñ ‘âkıbet” redifli nazmın hemen altındadır. **Sınırdaki manzûme:** bu nazım (“Cân-ı dilde hâne kıldıñ ‘âkıbet”, Hakkı; son beyitte şeyhe hitap) Nev‘-i Râbi‘e aittir ve bu dosyada Nev‘-i Râbi‘i bitirir (dn. 40). Nev‘-i Hâmis’ten hiçbir satır aktarılmadı.
+- İçerik: 1 nesep (Cizre’den 910’da Tillo’ya göç eden Monlâ ‘Alî, ‘Abdülcemâl, Monlâ Kâsım), Tillo’nun tarifi, 1057 Recebinde doğum, gençlik, babasının ve annesinin vefatı, helâl kazançla bağ ve tarla, kırk günlük hastalık, çocukları; 2 kuyu vakası (1114), Arapça şi‘r, sekiz yıllık istigrâk ve ‘uzlet, savma‘a, ‘Osmân Efendi ile Mehmed Efendi’nin hizmete kabulü; 3 ahlâk sıfatları, şemâ’il (baştan ayağa), seherden yatsıya günlük ibâdet ve duâlar; 4 saygı kalıpları, misafir ve hediye âdeti, vecd hâlindeki devrî hareket, giyim, tıraş takımı, mühür, kefen, eşyâ, kitaplar, savma‘a ve evin planı.
+- PDF s. 519–528 görüntüleri 200 dpi üretildi (`scratchpad/s25a/`). PDF s. 524’ün (matbu s. 509) MediaBox’ı kaymıştır; pdftoppm sayfanın sol yarısını kesiyordu. Bu sayfa için gömülü tarama görüntüsü `pdfimages` ile çıkarılıp aynı ölçeğe getirildi. Sayfalar örtüşen yatay şeritlerle (1,4 kat) okundu; nazımlar, Arapça duâlar ve şüpheli kelimeler 1,7–2,5 kat büyütülerek yeniden okundu. Gömülü OCR katmanı, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri:
+  - s. 505: “bu cihânda / zikr-i cemîli” arasına (s. 504’ün altında müteakip kelime «ذكر»).
+  - s. 506: “büyük oglı ‘Abdülkâdir / Efendi kendüden soñra” arasına (dn. 6).
+  - s. 507: “Anı çıkarmak murâd idenlere / dir imişim” arasına (müteakip kelime «دير»).
+  - s. 508: “vech-i vecîhi enver ve mütebessim / ve esmer idi” arasına.
+  - s. 509: “ba‘de salâti’l-magrib / ve’l-evvâbîn” arasına (müteakip kelime «والاوابين»).
+  - s. 510: “masârif-i beytine harc iderdi / ve sâ’ir envâ‘-ı hedâyâyı” arasına.
+  - s. 511: “ikisi büyük idi gusl / içün” arasına (müteakip kelime «ايچون»).
+  - s. 512: s. 511’in yedinci satırında “hânesi şekli budur” cümlesiyle nesir biter, sayfanın geri kalanı boştur; s. 512 tam sayfa plandır.
+  - s. 513: nazımdan önce.
+- **Şekil:** s. 512 tam sayfa bir ev planıdır (kuş bakışı; dört kenarda cenûb, şimâl, meşrık, magrib; kubbeli savma‘a, ocaklar, nar ağacı, pencere ızgarası, kapılar, merdiven, kazan yeri). Seslendirilemeyeceği için plan, okunabilen yazıları bölge bölge (güney, savma‘a, savma‘a avlusu, batı, doğu, kuzey) altı düz paragraf olarak verildi; aktarımda giriş satırı `[Şekil: …]` ile aktaranın eki olarak işaretlendi, sadeleştirmede düz cümle oldu. Liste imi kullanılmadı (hazirla.py “- ” imini okunuşa sızdırıyordu). Okunamayan küçük ölçü yazıları ve kubbenin döşemesi ile tavanına dair iki satır alınmadı (dn. 39). Yeni karar: Karar günlüğü, Mârifetnâme 25a.
+- Tablo ya da cetvel başka yoktur. Şemâ’il (s. 507–508), günlük ibâdet düzeni (s. 508–509), giyim ve eşyâ (s. 510–511) ve kitap listesi (s. 511) baskıda nesir içinde art arda dizilidir; sırasıyla aktarıldı.
+- Blok manzûmeler (4 blok, 4 nazım): s. 506 9 beyit (redif “oldı hoş”, Hakkı), s. 507 7 beyit (musammat, redif “-âdur ilâhî”, Hakkı), s. 509 7 beyit (redif “gelmişdir”, Hakkı), s. 513 9 beyit (redif “kıldıñ ‘âkıbet”, Hakkı). Hepsi iki sütunludur; satır satır sağdan sola okundu, kâfiye sırayı doğruluyor (dn. 7, 12, 30, 40). Satır içi: s. 506’da «(شعر)» etiketli 2 beyitlik Arapça şi‘r (Şeyhin kasîdesinden; dn. 9), karar 10 uyarınca nesirde kaldı.
+- Nev‘ sonlarındaki nazımlar: Nev‘ 1 → s. 506 nazmı; Nev‘ 2 → s. 507 nazmı; Nev‘ 3 → s. 509 nazmı; Nev‘ 4 → s. 513 nazmı.
+- Kaynaklar ezberden verildi. Âyet: Mü’minûn 23:97–98 (akşam duâsının içinde; dn. 23), Meryem 19:54 ve Yûsuf 12:10–21 telmih olarak. Hadîs ve duâlar: Buhârî Ezân 8 (ezan duâsı), Ezân 155 (“lâ mâni‘a”), Tevhîd 58 (“sübhânallâhi ve bi-hamdihî”), Da‘avât (uyanma ve uyku duâları, benzer lafız), Et‘ime (yemek hamdi, ilk kısım); Tirmizî Da‘avât (tehlîl, benzer); Ebû Dâvûd Savm (iftar duâsı); Müslim Tahâret 1 (“et-tuhûru şatru’l-îmân”, yakın lafız). Kaynağı tespit edilemeyenler: dn. 16, 25, 26 ve kısmen 15, 19, 23, 27, 28, 35. Duâ cümleleri: dn. 13, 14, 29.
+- Kişiler: İsmâ‘îl Fakîrullâh (02’de tarihlendi), Monlâ ‘Alî, Monlâ ‘Abdülcemâl, Monlâ Kâsım, çocukları ‘Abdülkâdir, ‘Abdullâh, Hâcî Sâlih, Hafsa; yazarın babası ‘Osmân Efendi (sadeleştirmede ö. 1135/1723) ve Mehmed Efendi; nazımda Veysel Karanî. Kitaplar: Begavî, Gazzâlî, Erdebîlî, Fîrûzâbâdî, Kâdî ‘Iyâz, İmâmzâde (dn. 37).
+- Aktarılmayanlar: sayfa altlarındaki müteakip kelimeler, forma imzaları («– ٦٤ – معرفتنامه» s. 505, «– ٦٥ – معرفتنامه» s. 513), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç): aktarım ~4.450, sadeleştirme ~5.110.
+- Dipnot: 40. Başlık: 5 (fasıl 1, nev‘ 4). Nesir paragrafı ve plan paragrafları dahil düz paragraf: 42 (nazım etiketleri dahil, anlam paragrafları hariç). Blok manzûme: 4 blok (92 `>` satırı). Metindeki ✱: 35; «…»: 19.
+- Metinde `[?]` yoktur. Tahmini okuma: 47 (aşağıda).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 504 | «صهرانى» | sıhrânî | **Zayıf.** “Sıhr” (evlilik hısımlığı) + nispet; Mehmed Efendi’nin yazarın babasıyla hısımlığı anlaşıldı. “Sıhrânî” bir nisbe/lakap da olabilir. s. 507’de tekrar geçer. |
+| 504 | «صيتيله» | sıytıyla | Ününün yayılmasıyla. |
+| 505 | «ظلمه» | zaleme | “zulme”. |
+| 505 | «بيوت الجودن» | buyûtu’l-cevdden | **Zayıf.** “Sağlam, iyi evlerden”; “buyûtu’l-cûd” (cömertlik evleri). |
+| 505 | «صهاريج» | sahârîc | Sarnıçlar. |
+| 505 | «وصدقى رسميله» | ve sıdkı resmiyle | **Zayıf.** “ve sadakî resmiyle”; Meryem 19:54’e telmih sayıldı. |
+| 505 | «ميشه» | mîşe | “bîşe” (orman); ikisi de Farsça. |
+| 505 | «غوغاسزدر» | gavgasızdır | Su kavgası yok anlamı alındı. |
+| 505 | «آدست» | âbdest | Noktası düşmüş “آبدست”. |
+| 505 | «جيبنه» (baskıda «جبينه» gibi) | ceybine | “cebîne” (alnına) bağlama uymaz. |
+| 505 | «سن سنى» | sinn-i seniyyi | “sinn-i sinnî”. |
+| 505 | «حجن» | haccın | “hacc”. |
+| 505 | «نادر در» | nâdir dür | “nâdirdir”. |
+| 506 | «زانى» (nazım) | Zülfi | **Zayıf.** Önceki beyitteki zülf ile uyum; baskı “zânî” gibi görünür. |
+| 506 | «كيفنجه» | keyfince | “kendince”. |
+| 506 | «ظن اولنوب … تخيل قيلمشدر» | zann olunub … tahayyül kılmışdır | Baskıdaki gibi; cümle kapalıdır. |
+| 506 | «وطيها مر احجار» (şi‘r) | ve tayyuhâ murru ahcârin | **Zayıf.** “Örgüsü sert taşlardan”; «مرّ» kesin değil. |
+| 506 | «انك يشلى بئره چالمشدر» | anıñ yeşili bi’re çalmışdır | “anı yeşil bi’re”. |
+| 507 | «كيمكه بكا يقين» | Kim ki baña yakîn | “kimseye yakîn”. |
+| 507 | «الذ واعز» | eleżż ve a‘azz | “ez-zevâ‘iz” gibi görünür; anlam “en lezzetli ve en değerli”. |
+| 507 | «اكا برابر» | aña berâber | Baskıda «اكابرابر» bitişik; “ekâbir-âr”. |
+| 507 | «سوق» (nazım) | şevk | Noktasız; iç kâfiye. |
+| 507 | «سيل» (nazım) | seyl | “sîl”, “meyl”. |
+| 507 | «اوكمش» | ögmiş | **Zayıf.** “Övülecek biçimde”; “ölçmüş” de olabilir. |
+| 507 | «هر صنفى» | her sınfı | **Zayıf.** Gözlerin “her yanı”; “her sıfatı”. |
+| 507 | «كولج» | güleç | “göklü”. |
+| 507 | «بهين» | behîn | “yehîn”. |
+| 507 | «وچين جبينى طويل» | çîn-i cebîni tavîl | Alnın çizgileri; okuma açık, anlam kapalı. |
+| 508 | «كيرويه» | geriye | Parmakların geriye bükülmesi. |
+| 508 | «تخيلاته» (duâ) | tahliyâtihî | Duânın kalıbına göre. |
+| 508 | «كرپج» | kerpiç | Okuma açık. |
+| 508 | «اوننجيده» | onuncıda | “oncığa”. |
+| 509 | «آغاچ قابق» / 510 «آغاج قايق» | agaç kabık | Ağaç kap; “agaç kayık”. |
+| 509 | «بو ييله» (nazım) | böyle | **Zayıf.** “bu yil ile”. |
+| 509 | «متجلى كن» (nazım) | mütecellî gör | “mütecellî kün”. |
+| 509 | «قيام ايده بيلمزدى» | kıyâm ide bilmezdi | **Zayıf.** Bedence zayıflığı (Nev‘ 3) gereği; “kıyâm ider bilmezdi”. |
+| 509 | «ايلدكجه اولمازدى» | eyledikçe olmazdı | **Zayıf.** Sadeleştirmede “sakındırmadığı ziyaret olmazdı” diye kuruldu (dn. 32). |
+| 509 | «باقه بيلوردى» | baka bilürdi | **Zayıf.** “Bu vakarı bozup etrafa bakmazdı” anlamı alındı. |
+| 510 | «طشره‌يه كلوردى» | taşraya gelürdi | Yanındakiler dışarı çıkardı. |
+| 510 | «يتمزدى» | yetmezdi | “bitmezdi”. |
+| 510 | «كله بوش» | kelle-pûş | Takke. |
+| 510 | «طبونى» | tobunı (don) | **Zayıf.** “tonı”. |
+| 510 | «ايلك» | iplik | “ipek”. |
+| 510 | «بيلكى» / «چنغى» | bileği / çanagı | Bileği taşı; çanak. |
+| 511 | «بهره» | behre | **Zayıf.** Eyvanın Arapça adı; kesin tespit edilemedi. |
+| 512 | «علوى» (plan) | ‘uluvv | Yükseklik; baskı «طولى» gibi de görünür. |
+| 513 | «دانهٔ يوز دانه» (nazım) | dâne-i yüz dâne | “dâneyi yüz dâne”. |
+
+### Notlar
+
+- s. 506’da Şeyhin kırk sekizinci yaşı hicrî 1114’e denk getirilir; 1057 doğumu için 1104–1105 gerekir. Baskı korundu (dn. 8).
+- s. 505’te “yigirmi dört yaşında iken tekmîl-i ma‘ârif” ibaresinde fiil yoktur; aktarımda baskı korundu, sadeleştirmede “tamamladı” diye kuruldu (dn. 5).
+- Saygı ve duâ kalıpları (celle şânuhû, radıyallâhu ‘anh …) s. 509’da Arap harfleriyle, ✱’sız nesir içindedir; Latin harfle yazıldı (dn. 31; yeni karar).
+- “Monlâ” (baskıda «منلا») aktarımda böyle, sadeleştirmede “Molla” yazıldı. Şeyhin adı sadeleştirmede 02 ve 05’teki gibi “İsmâil Fakîrullah”.
+- Fasıl, yazarın kendi tanıklığını içerir: “bu Hakkı yetîm”, Mesâbîh’i sekiz ayda Şeyhten okuması, tıraş hizmetinin babasından kendisine kalması.
+
+## 25a · Sadeleştirme
+
+Dosya: `sadelestirilmis/25a-fenn-i-salis-bab-5-fasl-8a.md`.
+
+- Blok eşleşmesi: 4 blok alıntı her iki dosyada aynı yerde (92 `>` satırı); sadeleştirmede her blok için bir italik anlam paragrafı (4).
+- Metindeki ✱ (35) ve «…» (19) birebir aynıdır. Sayfa imleri 504–513 aynı yerlerdedir. Başlık 5/5, düz paragraf 42/42 (plan paragrafları dahil).
+- Dipnot 40/40, aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- `hazirla.py` 524 parça, 4.967 kelime (~38 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» ve liste imi sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Başlıklar: Sekizinci Fasıl; Birinci … Dördüncü Tür. Fasıl ve tür girişleri “Bu fasıl/tür … anlatır/bildirir.” kalıbıyla verildi; uzun fasıl girişi sayfa imiyle bölündüğü için iki parçaya ayrıldı.
+- Duâ ve Arapça sözlerin mealleri ibarenin ardından “…” içinde; dipnotlarda yalnız kaynak kaldı. Satır içi Arapça şi‘rin meali tek “…” ile verildi (karar 10).
+- Hicrî tarihlere Milâdî karşılık eklendi: 910 (1504–1505), 1057 Recebi (Ağustos 1647), 1114 (1702). İlk geçişte tarih: ‘Osmân Efendi (ö. 1135/1723), Veysel Karanî (ö. 37/657), Begavî, Gazzâlî, Erdebîlî, Fîrûzâbâdî, Kadı İyaz, İmamzâde (dipnotta). İsmâil Fakîrullah 02’de tarihlendiği için yeniden tarihlenmedi.
+- Ölçüler: merhale “konak (bir günlük yol)”, zirâ‘ “arşın” (sözlükte var), kadem “ayak”, şibr “karış”.
+- “Savma‘a” ilk geçişte “küçük ibadet odası (savma‘a)”, sonra “ibadet odası”; “Delîlü’l-mütehayyirîn” “şaşkınların kılavuzu (Allah)”; “Enîsü’l-müstevhişîn” “yalnızların dostu (Allah)”.
+- Sözlükte açıklanmış terimler (istiğrak, sahv/sekr, ülfet, tecerrüd, makâm-ı kutbiyye, hâlet-i vustâ, murâkabe, teheccüt, îsâr) yeniden açıklanmadı.
+- Plan (s. 512) altı düz paragraf hâlinde, Türkçe karşılıklarıyla verildi.
+- Yeni genel karar: şekil/plan aktarımı ve Arap harfli saygı kalıplarının Latin yazımı (Karar günlüğü, Mârifetnâme 25a).
+- Sözlüğe 26 satır eklendi.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 504/507 “sıhrânî Mehmed Efendi”: hısımlık anlamı tahmindir; bir lakap olabilir. 25b’de Mehmed Efendi’nin kim olduğu açıklanırsa iki dosya birlikte düzeltilmeli.
+- s. 509 Dördüncü Türün ziyaret cümleleri (“kıyâm ide bilmezdi”, “eyledikçe olmazdı”, “baka bilürdi”) kapalıdır; sadeleştirme tahminidir (dn. 32).
+- s. 506 Arapça şi‘rin ilk beyti (“murru ahcâr”) ve s. 505 “buyûtu’l-cevd” tahminidir.
+- s. 507 şemâ’il kısmındaki “ögmiş”, “her sınfı”, “çîn-i cebîni tavîl” kelimesi kelimesine verildi.
+- s. 512 planının küçük ölçü yazılarının bir kısmı okunamadı; yalnız okunabilenler alındı.
