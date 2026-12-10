@@ -3524,3 +3524,126 @@ Dosya: `sadelestirilmis/26-hatime-fasl-1-2.md`.
 - s. 535 “Sefîhe hilm …” cümlesi (“magrûr”, “şûm añladıñ”) kapalıdır.
 - s. 536 “Nazar-ı şehvet” beyti ve Arapça kurt beyti, s. 537 «هويت السمان» beyti, s. 538 “Emvâc-ı kesret” beytinin ikinci mısra‘ı zayıf okumalardır.
 - s. 536 “‘Avretine yük olmayasın” okuması baskıdaki dizilişin tersidir; cümlenin devamı (“mâlından istignâ kılasın, zîrâ ki ol imtinânı iksâr … idendir”) olumsuzluğu destekler.
+
+## 27 · Hâtime, Fasıl 3 (s. 538–546)
+
+Dosya: `aktarim/27-hatime-fasl-3.md`. Kaynak: PDF s. 553–561 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Hâtimetü’l-Kitâb’ın Fasl-ı Sâlis’i (13 nev‘) tek dosyadır. Hâtime ana kısmı 26’da açıldığı için dosya `###` fasıl başlığıyla başlar (22 ve 24’teki gibi); nev‘ler `####`.
+- **Başlangıç:** s. 538’in ortası (PDF s. 553, 21. satır). «﴿فصل ثالث﴾» başlığı, Fasl-ı Sânî’nin son beyti “Hallâk-ı cihân ‘âleme kıldıkda tecellî ✱ Her kulını bir hâl ile kılmış müteselli”nin hemen ardından aynı satıra dizilidir. **Sınırdaki manzûme:** bu beyit Fasl-ı Sânî’ye (26, dn. 111) aittir; alınmadı. 26’nın raporu ve son dipnotuyla uyumlu.
+- **Bitiş:** s. 546’nın ortası (PDF s. 561). Fasl-ı Sâlis, Nev‘-i Sâlis ‘Aşer’in sonundaki Türkçe beyitle (“Sabr eyle sen eylik kıl cevr eylese hemsâye ✱ Yokdur iki ‘âlemde eylik gibi sermâye”) biter; hemen ardından aynı satırda «﴿فصل رابع﴾» gelir. **Sınırdaki manzûme:** bu beyit Fasl-ı Sâlis’e (Nev‘ 13) aittir ve alındı (dn. 32). Fasl-ı Râbi‘ (28. bölüm) alınmadı. Sınırlar baskıda doğrulandı.
+- Nev‘ sınırları: N1 s. 538 (Kul–Mevlâ; 15 âdâb; dört sütunlu nazımla s. 539’da biter), N2 s. 539 (âlim–talebe; 17 âdâb; kıt‘a), N3 s. 539 (talebe–üstâd; “15” denir, 16 sayılır; mülemma‘ beyit, s. 540), N4 s. 540 (evlât–anne baba; 15; beyit), N5 s. 540 (ârifin evlenmesi; beyit), N6 s. 540 (cimâ‘ âdâbı; iki Arapça beyit, s. 541), N7 s. 541 (cimâ‘ vakitleri ve çocuğun hâlleri; bentli nazımla s. 542’de biter), N8 s. 542 (kocanın eşiyle; 30; beyit, s. 543), N9 s. 543 (kadının kocasıyla; 20; dörtlük, s. 544), N10 s. 544 (evlât; 20; beyit), N11 s. 544 (köle ve cariye; 17; Arapça beyit, s. 545), N12 s. 545 (akraba; 7; Arapça şiir, s. 546), N13 s. 546 (komşu; 40; beyit). Bütün nev‘ başlıkları nesir satırlarının içine dizilidir; ayrı başlık yapıldı.
+- PDF s. 553–561 görüntüleri 200 dpi üretildi (`scratchpad/s27/`). Her sayfa 8 örtüşen yatay şeritle (1,4 kat) okundu; nazım sütunları, sayfa sonları ve şüpheli kelimeler 1,6–2,5 kat büyütülerek yeniden okundu. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri (hepsi nesir içinde, söz ortasında):
+  - s. 539: “me’yûs olub / gitmekdir” (müteakip kelime «كتمكدر»).
+  - s. 540: “bile ta‘zîm / ve ikrâm itmekdir”.
+  - s. 541: “ehli dahı andan / bulmadıkça” (müteakip kelime «بولمدقچه»).
+  - s. 542: “ol sebkat hükmiyle kız / olub”.
+  - s. 543: “vâcib bilsün. / Ve biri” (müteakip kelime «وبرى»).
+  - s. 544: “bir gam getürmemekdir / ve biri”.
+  - s. 545: “yâ bey‘ ve yâ tezvîc / ile çırâg itmekdir” (müteakip kelime «ايله»).
+  - s. 546: «(شعر)» etiketi s. 545’in son satırında, Arapça şiir s. 546’nın ilk satırındadır; im etiketle şiir arasına konuldu.
+- **Manzûmeler:**
+  - Blok (2): s. 539 Türkçe nazım, 15 beyit, dört sütunlu; her satır bir beyit (sağdaki iki sütun birinci, soldaki iki sütun ikinci mısra‘; karar 21); redif “neylerem”, ilk üç sütun iç kâfiyeli (-mışam), kâfiye sırayı doğruluyor (dn. 5). s. 542 Türkçe bentli nazım, 5 bent × 3 beyit + ortaya dizilmiş nakarat “Demler o demler idi zamân ol zamân idi”; iki sütunlu, sağ sütun birinci mısra‘; nakarat her bentte yazıldı, tek blok ve tek anlam paragrafı (karar 14; dn. 15).
+  - Satır içi (karar 10 ve 13): s. 538 «(بيت)» Farsça beyit (Mevlânâ’ya nispet); s. 539 «(قطعه)» Türkçe kıt‘a; s. 540 «(بيت)» mülemma‘ beyit (Türkçe + «من علمنى حرفا …»), «(بيت)» Türkçe beyit (vâlideyn rızâsı), «(بيت)» Türkçe beyit (semîn ve ‘arîz); s. 541 «(بيت)» iki Arapça beyit (kadınlar şeytan / reyhan); s. 543 «(بيت)» Farsça beyit (Sa‘dî’ye nispet), «(بيت)» Türkçe beyit (serv-i nâz); s. 544 «(بيت)» Türkçe dört mısra‘ (sensiz), «(قطعه)» Türkçe kıt‘a (ilimler), «(بيت)» Türkçe beyit (âyîne-i ‘âlem); s. 545 «(بيت)» Türkçe beyit (medh ü zemm), «(بيت)» Arapça beyit (İlâhî ‘abdüke’l-‘âsî); s. 545–546 «(شعر)» Arapça iki beyit (akârib ke’l-‘akârib); s. 546 «(بيت)» Türkçe beyit (hemsâye).
+  - Nev‘ sonları: N1 → dört sütunlu nazım; N2 → kıt‘a; N3 → mülemma‘ beyit; N4 → rızâ beyti; N5 → “Bize lâzım degül” beyti; N6 → Arapça cevap beyti; N7 → bentli nazım; N8 → “serv-i nâz” beyti; N9 → “sensiz” dörtlüğü; N10 → “âyîne-i ‘âlem” beyti; N11 → Arapça münâcât beyti; N12 → Arapça “akârib” şiiri; N13 → “hemsâye” beyti (faslın sonu).
+- **Olumsuz mastarlar:** Âdâb listelerinde baskı olumsuz mastarı «…ممكدر» diye dizer (s. 546’da açıkça: «تبول ايتممكدر», «ضرب ايتممكدر»); s. 538–545’te ikinci mîm çoğu yerde sıkışıp «…مكدر» gibi görünür. Sayımın ve cümlenin açıkça yasak bildirdiği yerlerde olumsuz okundu (dn. 1; yeni karar: Karar günlüğü, Mârifetnâme 27). Bu okumalar tahmini okumalar tablosunda toplu satırdadır.
+- Âyet yoktur. Kudsî hadîs 2 (s. 538), Arapça söz ve hadîs 6, Arapça şiir 4. Kaynaklar ezberden ve yalnız emin olunanlar verildi: Tirmizî, Menâkıb 63 (benzeri); Ebû Dâvûd, Cihâd 61; Nesâî, Cihâd 6 (benzeri); Buhârî, Edeb 13 ve Müslim, Birr 17 (benzeri); Müslim, Îmân (kaçak köle, bâb numarası verilmedi). Öbürlerinin kaynağı tespit edilemedi. Şiir nispetleri (Mevlânâ, Sa‘dî, Hz. ‘Alî) “nispet edilir” diye verildi.
+- Kişiler: Hz. Peygamber, Hz. Âdem ve Havvâ, Hz. Hızır ve Mûsâ, Hz. Yûsuf ve kardeşleri, Hz. ‘Ömer, Hz. ‘Osmân, Hz. ‘Âişe, Ebû Zerr, Ebû ‘Ubeyde bin el-Cerrâh (baskıda “‘Ubeyde ibnü’l-Cerrâh”).
+- Tablo, şekil, cetvel yoktur. Âdâb listeleri baskıda nesir içinde “biri … ve biri …” diye art arda dizilidir; aktarımda böyle bırakıldı, sadeleştirmede her madde “Biri, …” ile başlayan ayrı cümle oldu. Liste imi kullanılmadı.
+- Aktarılmayanlar: sayfa altlarındaki müteakip kelimeler, forma imzası («– ٦٩ – معرفتنامه» s. 545), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri, başlıklar ve Arap harfli ibareler hariç): aktarım ~5.350, sadeleştirme ~5.600 (meâller dahil).
+- Dipnot: 32. Başlık: 14 (1 fasıl, 13 nev‘). Düz paragraf: 37 (nazım etiketleri ve sayfa imleriyle bölünen parçalar dahil, anlam paragrafları hariç). Blok: 2 (98 `>` satırı). Metindeki ✱: 53; «…»: 13.
+- Metinde `[?]` yoktur. Tahmini okuma: 47 satır (14’ü zayıf; ilk satır olumsuz mastarları toplu verir).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 538–545 | «…مكدر» (âdâb listeleri) | …memekdir (olumsuz) | Baskıda «…ممكدر»; ikinci mîm sıkışık. Yerler: s. 538 “i‘tirâz itmemekdir”; s. 539 “gitmemekdir”, “iş‘âr itmemekdir”, “söylememekdir”, “iltifât eylememekdir”; s. 540 “oturmamakdır”, “gitmemekdir”, “ref‘-i savt itmemekdir”, “da‘vet itmemekdir”, “imtinân itmemekdir”, “nazar itmemekdir”, “tezevvüc itmemekdir”; s. 541 “mudâvemet kılmamakdır”, “sürtmemekdir” ve öbürleri; s. 543–545 benzerleri. |
+| 538 | «جوار حكى» | cevârihiñi | “civâr-ı Hakkı”. |
+| 538 | «اويله بر وقتدن» | öyle bir vakitden | “evvel”. |
+| 538 | «اكوب اوكونه» | egüb öñüne | Başı öne eğmek. |
+| 539 | «اين آنى» (nazım) | în ânı | **Zayıf.** “eyn ü ânı” (mekânı ve zamanı). |
+| 539 | «طويمشم» (nazım) | toymışam | “duymışam”. |
+| 539 | «بو دشمنانى» (nazım) | bu düşmenânı | “bu düşmânı”. |
+| 539 | «داركم» (nazım) | dârikem | **Zayıf.** İdrak edenim. |
+| 539 | «بخشيدر» (nazım) | bahşîdir | “bahşişdir”. |
+| 539 | «اولمش انكله» (nazım) | ölmiş anıñla | “olmış”. |
+| 539 | «ويلانى» (nazım) | ü yalanı | Vav-ı atıf + yalan. |
+| 539 | «جوانده» (nazım) | cevânda | “cevândır”. |
+| 539 | «حق جميع خلقدن» (nazım) | Hak cemî‘-i halkdan | **Zayıf.** Vezin aksar; “Hak’la”. |
+| 539 | «متعجزه» | müte‘accize | **Zayıf.** “müte‘acrife” (kibirliye). |
+| 539 | «صلاح ايلمكدر» | salâh eylemekdir | “ıslâh”. |
+| 539 | «بيله‌سنجه كتمكدر» | bilesince gitmekdir | Beraberce yürümek. |
+| 540 | «قول قنات» | kol kanad | “kavl-i kanâ‘at”. |
+| 540 | «آنك نامزادا اولوب» | anıñ nâmzâdı olub | **Zayıf.** Dizgi kapalı. |
+| 540 | «آغرنجه آلتون دكر» | agırınca altun deñer | Ağırlığınca altın değer. |
+| 540 | «بايلور» | bayılur | “ayılur”. |
+| 540 | «برشاة ايله» | bir şât ile | Bir koyunla. |
+| 540 | «رخلرين» | ruhların | Yanaklarını. |
+| 540 | «الذ واحلى» | elezz ve ahlâ | Bitişik dizilmiş. |
+| 541 | «دوردى آراسنه» | dördi arasına | Dört uzvun arası. |
+| 541 | «ازارلته بيله» | izârıyla bile | **Zayıf.** “izârlıyken bile”. |
+| 541 | «اكرهله» | ikrâh ile | Bitişik dizilmiş. |
+| 542 | «روح پاكمزه» (nazım) | rûh-ı pâkimize | “pâkîze”. |
+| 542 | «اولمش ايدى» / «كلمش ايدى» (nazım) | olmış idi / gelmiş idi | **Zayıf.** Bağlam “olmamış / gelmemiş” bekler; baskı korundu. |
+| 542 | «آيرى دوشوب» (nazım) | ayrı düşüb | “âyâ”. |
+| 542 | «وصباوته» (nazım) | ü sabâvete | **Zayıf.** “şakâvete”. |
+| 542 | «مهينيدر» | mihmânıdır | **Zayıf.** “mühînidir”. |
+| 542 | «غريمدر» | garîmdir | Alacaklı. |
+| 543 | «اكابار خاطر اتمكدر» | ekâbire ihtâr itmekdir | **Zayıf.** Dizgi kapalı; “ikbâr-ı hâtır”. |
+| 543 | «صبى سله‌دن» | sabî silleden | Tokattan. |
+| 543 | «قلن دوشورمكدر» | kılın düşürmekdir | “katın devşürmekdir”. |
+| 543 | «مومن» | mûmın | Mumunu. |
+| 543 | «آزا اولور» (beyit) | az olur | “âzâd olur”. |
+| 544 | «شويله درحالا» | şöyledir hâlâ | Bitişik dizilmiş. |
+| 544 | «مؤنثسز … باكه» | mü’ennessiz … baña ki | **Zayıf.** Cümle kapalı. |
+| 544 | «كوچك» (iki yerde) | gökçek | **Zayıf.** “küçük”; 26’daki «كوكچك» ile karşılaştırıldı. |
+| 544 | «ياون بيله‌دك» | yâ on yılladek | **Zayıf.** “on yaşınadek”. |
+| 544 | «يانده دلانلرينه» | yanında dilenlerine | **Zayıf.** “dolananlarına”. |
+| 545 | «چراغ اتمكدر» | çırâg itmekdir | Azat edip yerleştirmek. |
+| 545 | «خصملغى» | hısımlıgı | “hasımlıgı”; bağlam akrabalık. |
+| 546 | «قوكشى چناغى» | koñşı çanagı | Komşu çanağı. |
+| 546 | «دوشرمكدر» | devşürmekdir | “düşürmekdir”. |
+| 546 | «بوقدر» (beyit) | yokdur | “bu kadar”. |
+
+### Notlar
+
+- Nev‘-i Sâlis’te baskı âdâbın “on beş” olduğunu söyler, sayılanlar on altıdır (dn. 7). Öbür nev‘lerin sayımları denetlenmedi (N5, N8, N13 uzun ve maddeleri iç içe).
+- Nev‘-i Sâbi‘ (s. 541–542): son iki şart aynı lafızla dizilmişdir (dn. 14); baskıdaki gibi bırakıldı, içerik şüphesi sayıldı (karar 08).
+- Nev‘ 5–7’deki cinsellikle ilgili hükümler, çocukların hâllerine dair inanışlar ve kadınlarla ilgili sözler (yazı öğretilmemesi, “kadınlar şeytandır” beyti) yazarın naklidir; iki metinde de yumuşatılmadan aktarıldı (kural 1.1).
+
+## 27 · Sadeleştirme
+
+Dosya: `sadelestirilmis/27-hatime-fasl-3.md`.
+
+- Blok eşleşmesi: 2 blok alıntı her iki dosyada aynı yerde (98 `>` satırı); her birinin altında bir italik anlam paragrafı.
+- Metindeki ✱ (53) ve «…» (13) birebir aynıdır. Sayfa imleri 538–546 (9) aynı yerlerdedir. Başlık 14/14, düz paragraf 37/37; paragraf paragraf dipnot numaraları, ✱ ve «» sayıları denetlendi, fark yok.
+- Dipnot 32/32, aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- `hazirla.py` 598 parça, 5.546 kelime (~43 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» ve liste imi sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Başlıklar: `### Üçüncü Fasıl`, Birinci … On Üçüncü Tür; giriş cümleleri “Bu fasıl/tür … anlatır/bildirir.” kalıbıyla.
+- Âdâb listeleri her madde “Biri, …” ile başlayan ayrı cümle oldu; liste imi kullanılmadı (karar 25a).
+- Arapça sözlerin ve beyitlerin meâli ibarenin ardından “…” içinde (karar 01, 05, 10); dipnotta yalnız kaynak ve nispet kaldı. Satır içi Türkçe ve Farsça beyitler, kıt‘alar ve dörtlük aslıyla kaldı, anlamı ardından “…” içinde (karar 13).
+- İki blok nazmın altına birer italik anlam paragrafı; bentli nazımda nakaratın anlamı yalnız başta ve sonda söylendi (karar 14).
+- Yeni terimler ilk geçişte ayraçta: velime, mehir, hünsa, akika, azil, karz-ı hasen, nâsut; ölçüler: miskal (dört yüz miskal ≈ iki kilogram), fersah (≈ beş buçuk kilometre). Sözlükte açıklanmış terimler (murakabe, tecerrüt, îsâr, sıla-i rahim, zimmî, Ebü’l-ezyâf) yeniden açıklanmadı.
+- Ölüm tarihi ilk geçişte: Ebu Ubeyde bin Cerrah (ö. 18/639) metinde. Hz. Ömer, Hz. Osman, Hz. Aişe ve Ebu Zer’e önceki bölümlerde tarih verildiği için verilmedi.
+- Baskıdaki “‘Ubeyde ibnü’l-Cerrâh” sadeleştirmede DİA biçimiyle “Ebu Ubeyde bin Cerrah” oldu (karar 02); dipnotta belirtildi.
+- Nev‘-i Sâbi‘in tekrarlı son şartı ve bentli nazımdaki “olmış / gelmiş idi” değiştirilmedi (karar 08); dipnotta belirtildi.
+- Sözlüğe 23 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 27.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 539 dört sütunlu nazımda 2. beytin “în ânı”, 7. beytin “dârikem”, 15. beytin “Hak cemî‘-i halkdan” okumaları.
+- s. 540 “anıñ nâmzâdı olub” ve s. 544 “mü’ennessiz evlâd istedim, baña ki benât ihsân eylemişdir” cümleleri kapalıdır.
+- s. 543 “gayrı büyük umûrı ekâbire ihtâr itmekdir” okuması tahminîdir.
+- s. 542 bentli nazımda “olmış idi / gelmiş idi” olumlu dizilişi anlamca çelişkilidir.
+- Olumsuz mastar okumaları (dn. 1) baskının sıkışık dizgisine dayanır; özellikle s. 539 talebe âdâbı ve s. 540 evlât âdâbı.
