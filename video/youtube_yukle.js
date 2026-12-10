@@ -64,12 +64,17 @@ async (page) => {
   await page.waitForTimeout(6000);
   await page.getByRole('button', { name: 'Bitti' }).last().click();
   await page.waitForTimeout(3000);
-  await d.locator('#next-button').click(); await page.waitForTimeout(2000);
-  await d.locator('#next-button').click(); await page.waitForTimeout(2500);
+  await d.locator('#step-badge-3').click(); await page.waitForTimeout(3000);
   await d.locator('tp-yt-paper-radio-button[name="PUBLIC"]').click();
   await page.waitForTimeout(1000);
   const link = await d.locator('a[href*="youtu.be"]').first().getAttribute('href').catch(() => null);
-  await d.locator('#done-button').click();
-  await page.waitForTimeout(5000);
-  return 'LINK ' + link;
+  // Yayınla düğmesi yükleme bitmeden basılırsa video taslak kalıyor: "Video yayınlandı" görünene dek bekle, gerekirse yeniden bas.
+  let ok = false;
+  for (let i = 0; i < 40 && !ok; i++) {
+    const btn = d.locator('#done-button');
+    if (await btn.isVisible().catch(() => false) && (await btn.getAttribute('aria-disabled')) !== 'true') await btn.click().catch(() => {});
+    await page.waitForTimeout(15000);
+    ok = await page.getByText('Video yayınlandı').first().isVisible().catch(() => false);
+  }
+  return (ok ? 'LINK ' : 'UYARI: yayınlanmadı, taslak olabilir. LINK ') + link;
 }
