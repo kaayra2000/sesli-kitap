@@ -1,4 +1,4 @@
-"""YouTube yükleme adımlarını (video/youtube_yukle.js A-D) bir bölüm için .playwright-mcp/yt_{A,B,C,D}.js olarak yazar.
+"""YouTube yükleme adımlarını (video/youtube_yukle.js A-E) bir bölüm için .playwright-mcp/yt_{A,B,C,D,E}.js olarak yazar.
 
 Kullanım: python3 video/yt_hazirla.py <kitap> <no>   -> dosya yollarını da yazdırır (mp4, jpg, srt)
 """
@@ -18,7 +18,7 @@ b = {"baslik": re.search(r"\*\*Başlık:\*\* (.*)", blok).group(1), "acik": blok
      "liste": re.sub(r"\s*\(.*\)$", "", v.get("oynatma_listesi", "")),
      "etiketler": v.get("etiketler_yt", "sesli kitap,Mârifetnâme,Marifetname,Erzurumlu İbrahim Hakkı,tasavvuf,sadeleştirilmiş,Osmanlıca")}
 kod = (KOK / "video" / "youtube_yukle.js").read_text(encoding="utf-8")
-parcalar = re.split(r"\n// ([ABCD])\n", kod)
+parcalar = re.split(r"\n// ([A-E])\n", kod)
 for ad, govde in zip(parcalar[1::2], parcalar[2::2]):
     (KOK / ".playwright-mcp" / f"yt_{ad}.js").write_text(govde.replace("__BILGI", json.dumps(b, ensure_ascii=False)), encoding="utf-8")
 d = KOK / "dist" / f"{kitap}-video"

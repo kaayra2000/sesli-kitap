@@ -1,4 +1,4 @@
-// YouTube yükleme, 4 adım: A (video seç) / B (başlık, küçük resim seç) / C (ayarlar, altyazı seç) / D (yayınla).
+// YouTube yükleme, 4 adım: A (video seç) / B (başlık, küçük resim seç) / C (ayarlar, altyazı seç) / D (yayınla) / E (taslak kaldıysa yayınla).
 // Dosya seçme pencereleri Playwright MCP browser_file_upload ile doldurulur; __BILGI yerine bölüm bilgisi yazılır.
 
 // A
@@ -77,4 +77,26 @@ async (page) => {
     ok = await page.getByText('Video yayınlandı').first().isVisible().catch(() => false);
   }
   return (ok ? 'LINK ' : 'UYARI: yayınlanmadı, taslak olabilir. LINK ') + link;
+}
+// E
+async (page) => {
+  // D "UYARI" dönerse: Studio içerik listesinde bu başlıklı taslağı Görünürlük adımından herkese açık yayınlar.
+  const B = __BILGI;
+  await page.goto('https://studio.youtube.com/channel/UCsIpNwWtvHmQfXkpOsa_n4w/videos/upload');
+  await page.waitForTimeout(6000);
+  const row = page.locator('ytcp-video-row').filter({ hasText: B.baslik.split(' | ')[0] }).first();
+  await row.hover();
+  const ed = row.getByText('Taslağı düzenle');
+  if (!(await ed.count())) return 'taslak değil: ' + (await row.innerText()).replace(/\s+/g, ' ').slice(-60);
+  await ed.click();
+  await page.waitForTimeout(5000);
+  const d = page.locator('ytcp-uploads-dialog');
+  await d.locator('#step-badge-3').click();
+  await page.waitForTimeout(3000);
+  await d.locator('tp-yt-paper-radio-button[name="PUBLIC"]').click();
+  await page.waitForTimeout(1500);
+  await d.locator('#done-button').click();
+  await page.waitForTimeout(8000);
+  const ok = await page.getByText('Video yayınlandı').first().isVisible().catch(() => false);
+  return ok ? 'YAYINLANDI' : 'UYARI: hâlâ yayınlanmadı';
 }
