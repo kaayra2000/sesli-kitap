@@ -3922,3 +3922,88 @@ Dosya: `sadelestirilmis/30-dibace-mukaddime-fasl-1.md`.
 - s. 2 “Vâhid ve Ferd ve Vâcid”; s. 3 “heb idüb eyleyen mutasarrıf bir anı”.
 - s. 7 “hayye-i safrâ”; s. 8 “mülk-i serîr”, “karn ve kovan”, “berzah-ı evvelde”.
 - Âyet zincirinde baskı lafzı Mushaf’tan iki yerde farklıdır (Âl-i İmrân 3:109, Lokmân 31:29); sadeleştirmede meâl değişmez.
+
+## 31 · Mukaddime, Fasl-ı Sânî ve Sâlis (s. 9–15)
+
+Dosya: `aktarim/31-mukaddime-fasl-2-3.md`. Kaynak: PDF s. 26–32 (matbu sayfa + 17). Eşleme görüntüde doğrulandı: s. 9–15’in süslü sayfa numaraları PDF s. 26–32’dedir.
+
+### Kapsam ve yöntem
+
+- Birleştirme bölümüdür (Mukaddime’nin iki faslı). Her fasıl `###`, nev‘ler `####` (karar 23 ve 30). Dosya Mukaddime’nin içinden devam ettiği için `#` başlığı yoktur.
+- **Başlangıç:** s. 9 (PDF s. 26), 15. satırın sonu. Fasl-ı Evvel’i bitiren ayraç içindeki Arapça tesbîhin («سبحان من خلق الكائنات … واحصى كل شىء عددا») hemen ardından aynı satırda «﴿فصل ثانى﴾» gelir (dn. 1). 30. bölümün raporu bu yeri “11. satırın ortası” diye anar; satırlar yeniden sayıldığında başlık 15. satırdadır. Sınır aynıdır, yalnız satır sayımı farklıdır.
+- **Fasl-ı Sânî ile Sâlis sınırı:** s. 12’nin (PDF s. 29) 8. satırı. Fasl-ı Sânî Beyt-i Ma‘mûr’a giren meleklerle (“… kıyâmete degin bir dahi nevbet gelmez”) biter; aynı satırda «﴿فصل ثالث﴾» başlar (dn. 9). **Sınırda manzûme yoktur.** Fasl-ı Sânî’deki tek manzûme, s. 11’de Nev‘-i Sâlis’i bitiren Farsça beyittir; bu beyit Fasl-ı Sânî’ye (Nev‘-i Sâlis’e) aittir (dn. 7).
+- **Bitiş:** s. 15 (PDF s. 32), 44 satırın 39.’sunun ortası. Fasl-ı Sâlis “… harâret-i şemse aslâ tahammül olunmazdı” ile biter; aynı satırda «﴿فصل رابع﴾» başlar. Başlık ve sonrası (“Keyfiyyet-i hilkat-i bihâr-ı seb‘ayı ve cibâl-i Kâf-ı semâniyeyi …”) 32. bölüme aittir (dn. 26). **Sınırda manzûme yoktur;** Fasl-ı Sâlis’te manzûme bulunmaz.
+- Yapı: Fasl-ı Sânî (s. 9–12): Nev‘-i Evvel s. 9–10 (sekiz cennetin adları ve maddeleri, Adn, kapılar, nehirler, Kevser, dereceler), Nev‘-i Sânî s. 10–11 (cennet nimetleri, Tûbâ, hûrîler, gılmân, haftalık likâ, Rıdvân), Nev‘-i Sâlis s. 11 (Türkçe nakledilmiş uzun hadîs-i kudsî ve Farsça beyit), Nev‘-i Râbi‘ s. 11–12 (Livâ’ü’l-Hamd, Beyt-i Ma‘mûr, Hacer-i Esved). Fasl-ı Sâlis (s. 12–15): Nev‘-i Evvel s. 12–13 (perdeler, yedi deniz, yedi gök, adları, melekleri, tesbîhleri, reisleri), Nev‘-i Sânî s. 13 (gök denizi, Güneş’in ve Ay’ın arabaları, Ay’ın evreleri, doğuş ve batış yerleri), Nev‘-i Sâlis s. 13–14 (gece ve gündüz, Güneş’in secdesi, tutulmalar ve faydaları), Nev‘-i Râbi‘ s. 14–15 (bahr-ı mekfûf, yağmur, kar ve dolu, üç rüzgâr, bulut, Ra‘d, şimşek, yıldırım, gökkuşağı, hava kuşları, katların sırası).
+- PDF s. 26–33 görüntüleri 200 dpi üretildi (`scratchpad/s31/`). Sayfalar 7 satırlık örtüşen yatay şeritlerle 1,25 kat okundu; şüpheli kelimeler (“bahr-ı en‘âm”, “bahr-ı kamkâm”, “arza karîb”, “tedârük üzre”, “öglerine”) 2,5–3 kat büyütülerek yeniden okundu. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri: s. 10 Nev‘-i Evvel içinde, Kevser’in akışında (“cinânı cereyân ile / devrân ider”); s. 11 Nev‘-i Sânî’nin son cümlesinde (“ve cennât / içinde leyl ve nehâr olmaz”); s. 12 Nev‘-i Râbi‘ içinde (“yine cennetde olan / mekânına ref‘ olunsa gerekdir”); s. 13 Fasl-ı Sâlis Nev‘-i Evvel’in son cümlesinde (“ve cebel-i sâmin / derûn-ı semâ-yı dünyâda”); s. 14 Nev‘-i Sâlis içinde (“leyl muzlim olur / ve şems-i enver”); s. 15 Nev‘-i Râbi‘ içinde (“semâdan arza bir katre / nâzil olmaz”).
+- Âyetler: Kevser 108:1 (dn. 3), İsrâ 17:12 parçası (dn. 19), Nûr 24:43 parçası (dn. 23; baskıda «وننزل», Mushaf’ta «وَيُنَزِّلُ», karar 24 uyarınca baskıdaki gibi), Ra‘d 13:13 parçası (dn. 24), Fâtiha 1:2 (Livâ’ü’l-Hamd’ın üçüncü satırı, dn. 8).
+- Hadîs ve sözler: “Ene lâ u‘azzibu …” (dn. 2), Türkçe nakledilmiş uzun hadîs-i kudsî (“yâ ibn-i Âdem …”, dn. 6), belâ ve rehâ hadîsi (dn. 22), kavs-i kuzah hadîsi (Türkçe, dn. 25): kaynakları tespit edilemedi. Yedinci göğün meleklerinin tesbîhi Müslim’de (Zikir 79) Cüveyriye rivayetinde daha uzun lafızla geçer; meleklere nispeti kaynaksızdır (dn. 11). Altı göğün tesbîhleri (dn. 12–17) kaynaksız. Kelime-i tevhîd, besmele ve «الله اكبر» baskıdaki ayraçlarla «…» içinde.
+- Dua ve saygı kalıpları (sallallâhu te‘âlâ ‘aleyhi ve sellem, ‘aleyhi’s-selâm) ve nesir içindeki Arapça kalıplar (ba‘de haşri’l-ümem, mâbeyne’s-semâ’i ve’l-arz, beyne’s-semâ’i ve’l-arz, ile’l-yevmi’l-kıyâme, kable’t-tûfân, yevmen fe-yevmen, şey’en fe-şey’en, ke’l-evvel) ✱’sız dizildiği için Latin harfle yazıldı (karar 25a).
+- Manzûme: s. 11’de «(بيت)» etiketli Farsça beyit, nesir içinde, mısra‘ları ✱ ile; satır içinde bırakıldı (karar 13). Mahlası Sâib’dir (Sâib-i Tebrîzî), dn. 7. Çok sütunlu manzûme yoktur.
+- Kişiler: Sâib-i Tebrîzî (mahlas). Peygamberler: Hz. Muhammed, Âdem, Nûh, İbrâhîm. Melekler: Cebrâ’îl, Mîkâ’îl, İsmâ‘îl (dünya göğünün reisi), Rıdvân, Ra‘d ve göklerin reisleri. Kavimler: ‘Âd, Nûh kavmi.
+- **Dizgi hatası:** s. 14’te «نهار ايچون تعيين اولنان ملك ليل» (nehâr için ta‘yîn olunan melek-i leyl); bağlam “melek-i nehâr”ı ister. Aktarımda baskıdaki gibi bırakıldı (dn. 21), sadeleştirmede düzeltildi.
+- Tablo, şekil ya da cetvel yoktur. s. 22–23 kozmoloji levhası bu bölüme girmez (32’ye aittir).
+- Aktarılmayanlar: süslü sayfa numaraları, s. 9’un altındaki forma işareti («-٣- معرفتنامه-»), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç, başlıklar dahil): aktarım ~4.490; Arap harfli ibareler ~120 kelime. Sadeleştirme ~4.160 (meâller dahil).
+- Dipnot: 26. Başlık: 10 (iki fasıl, sekiz nev‘). Düz paragraf: 24 (sayfa imleriyle bölünen parçalar dahil). Blok alıntı: 0. Metindeki ✱: 32; «…»: 18.
+- Metinde `[?]` yoktur. Tahmini okuma: 26 satır (11’i zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 9 | «اشجار اثمار ايله» | eşcâr-ı esmâr ile | “eşcâr u esmâr ile”; aralarında vav yoktur. |
+| 9 | «موفادر» | mûfâdır | “müveffâdır”; bol ve tam anlamında. |
+| 10 | «اوكارينه كلور» | öglerine gelür | **Zayıf.** Önlerine gelir; “ögerine”. |
+| 10 | «ارائك اوزرنده» | erâ’ik üzerinde | Süslü koltuklar; “aralarıñ”. |
+| 10 | «سروى بويلى» | servi boylı | “serv-i boylı”. |
+| 10 | «ومخصوص مؤمنلر» | ve mahsûs mü’minler | “mahsûsan”. |
+| 11 | «بنعيم جهان نيالايد» | be-na‘îm-i cihân neyâlâyed | Farsça “bulaştırmaz”; vezin ve kâfiye uyar. |
+| 12 | «حجر اسعد» | Hacer-i Es‘ad | Baskıda böyle; hemen ardından “Hacer-i Esved”. Dizgi hatası sayılmadı (uğurlu taş anlamı da yerinde). |
+| 12 | «وفور اوزره» | vüfûr üzre | **Zayıf.** “bir mertebe vüfûr üzredir” (o kadar çoktur ki). |
+| 12 | «بحر انعام» | bahr-ı en‘âm | **Zayıf.** Nimetler denizi; “in‘âm”. |
+| 12 | «بحر قمام» | bahr-ı kamkâm | **Zayıf.** Dizgide «قمام» gibi; “kumâm” (süprüntü) bağlama uymaz, “kamkâm” (derin deniz) seçildi. |
+| 12 | Göklerin adları | ‘Arîbâ, Rak‘â, Dînkâ, Arkalûn, Mâ‘ûn, Kaydûm, Berkî‘â | **Zayıf.** Harekesiz özel adlar; baskı imlâsına göre okundu. |
+| 12 | Reislerin adları | Rukyâ’îl, Kemhâ’îl, Semhâ’îl, Kâkâ’îl, Safdâ’îl, Mîhâ’îl | **Zayıf.** Harekesiz özel adlar; “Rufyâ’îl”, “Semhâ’îl/Simhâ’îl”. |
+| 12 | «مقوله‌سنى امور تحديد» | makûlesini umûrı tahdîd | “makûlesi umûrı”; anlam: yedi gök gibi şeyleri ölçüyle sınırlamak. |
+| 12 | «ابوابنى بوابلرى» | ebvâbını bevvâbları | Kapıları kapıcıları açar. |
+| 13 | «اوزه قريب» | arza karîb | **Zayıf.** Büyütmede «اوزه» gibi; “üzere” anlamsız, bağlam “yere yakın” ister. |
+| 13 | «سباح ايلمشدر» | sebbâh eylemişdir | “sebâh”; yüzdürmüştür. |
+| 13 | «كاهيجه هلال» | gâhî ince hilâl | **Zayıf.** “gâhî gice hilâl”. |
+| 13 | «آصوب» | asub | Asıp. |
+| 14 | «اشعار ايلر» | iş‘âr eyler | “işâret eyler”. |
+| 14 | «يدرلر» | yederler | Götürürler. |
+| 14 | «محاقيله» | mahâkıyla | **Zayıf.** “muhakkakıyla”; sadeleştirmede “Ay’ın mahakı gibi”. |
+| 14 | «تدارك ارزوه اولوب» | tedârük üzre olub | **Zayıf.** «اوزره» harfleri yer değiştirmiş sayıldı; “tedârük ârzûsı”. |
+| 15 | «ريح سواد» | rîh-i sevâd | **Zayıf.** “rîh-i sevdâ”; kara rüzgâr. |
+| 15 | «سوطى» | sevti | Kamçısı. |
+| 15 | «شررندن» | şererinden | Kıvılcımlarından; “şerrinden”. |
+
+### Notlar
+
+- Nev‘-i Evvel’de sekiz cennetin her birinin adı ve maddesi sayılır; Adn hem “cümlesiniñ a‘lâsı” hem sekizinci cennet olarak anılır, baskıdaki gibi bırakıldı.
+- Fasl-ı Sâlis’te göklerin “ölçülerinin” sayı ve mesafe belirtmek için değil kudretin büyüklüğünü anlatmak için verildiği yazarın kendi notudur (s. 12).
+
+## 31 · Sadeleştirme
+
+Dosya: `sadelestirilmis/31-mukaddime-fasl-2-3.md`.
+
+- Başlıklar: `### İkinci Fasıl`, `#### Birinci Tür` … `#### Dördüncü Tür`, `### Üçüncü Fasıl`, `#### Birinci Tür` … `#### Dördüncü Tür`. Tanıtım cümleleri “Bu fasıl / tür … açıklar / bildirir.” kalıbıyla.
+- Âyet, hadîs ve tesbîhlerin meâli ibarenin ardından “…” içinde; dipnotta yalnız kaynak ve baskı notu. Türkçe nakledilmiş hadîs-i kudsî (Nev‘-i Sâlis) baştan sona “…” içinde doğrudan söz oldu (karar 01). Farsça beyit aslıyla kaldı, anlamı ardından “…” içinde (karar 13).
+- Metindeki ✱ (32) ve «…» (18) birebir aynıdır. Sayfa imleri 9–15 aynı yerlerdedir. Başlık 10/10, düz paragraf 24/24, dipnot 26/26 aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- Dizgi hatası (s. 14, “melek-i leyl” yerine “melek-i nehâr”) sadeleştirmede düzeltildi; dn. 21 `[Sadeleştiren notu]` (karar 04).
+- `hazirla.py` 415 parça, 4.131 kelime (~32 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Yeni terimler ilk geçişte ayraçta: huri, cennetlerin adları (Celal Yurdu, Esenlik Yurdu, Barınak, Ebedîlik, Nimet, Durak cennetleri), sıddıklar, Kevser, Rahîk-ı Mahtûm, sündüs ve istebrak, erâik, vildan, burak, Rıdvan (açıklamalı), Livâü’l-Hamd, Makâm-ı Mahmûd, Beyt-i Mamur, Hacer-i Esad/Esved, denizlerin adları, rûhâniyyûn, mahak, bedir, şihap, seba-i seyyare, küsuf ve husuf, tehlil, bahr-ı mekfûf, rîh-i akîm, berk, sâika, kavsullah. Sözlükte açıklanmış terimler (Arş, Kürsî, Sidre, Tûbâ, bahr-ı mescûr, mukarreb, Kâf, fersah, gılman, Tesnim, Selsebil, Kâfur) yeniden açıklanmadı.
+- Sadeleştirme metninde ayın ve hemze kaldırıldı: Raka, Rad, bahr-ı enâm, seba-i seyyare. Göklerin ve reislerin adları uzun ünlüleriyle korundu (Arîbâ, Rukyâil …).
+- Sözlüğe 28 satır eklendi. Yeni genel karar yok.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 12 “bahr-ı en‘âm”, “bahr-ı kamkâm”, göklerin ve reislerin adları.
+- s. 13 “arza karîb”, “gâhî ince hilâl”; s. 14 “mahâkıyla”, “tedârük üzre”; s. 15 “rîh-i sevâd”.
