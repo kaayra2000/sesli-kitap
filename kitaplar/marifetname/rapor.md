@@ -3750,3 +3750,97 @@ Dosya: `sadelestirilmis/28-hatime-fasl-4.md`.
 - s. 549 “pür-hışm”, s. 550 “hıfz-ı nefs / hazz-ı nefs”, s. 551 “evi yâ babası”, s. 553 Habîb-i ‘Acemî’nin lakabı.
 - s. 548 “mechûlüñ saña ta‘arruz ider, kendi işine gider” baskıdaki gibi olumlu bırakıldı; sadeleştirmede “sana bir sataşır, kendi işine gider” yazıldı.
 - Olumsuz istek kipi okumaları (dn. 1) baskının eksik dizgisine dayanır; özellikle s. 549 ve s. 551.
+
+## 29 · Hâtimetü’l-Hâtime (s. 559–562, 564)
+
+Dosya: `aktarim/29-hatimetul-hatime.md`. Kaynak: PDF s. 574–579 (matbu sayfa + 15).
+
+### Kapsam ve yöntem
+
+- Hâtimetü’l-Kitâb’ın son kısmıdır: Fasl-ı Râbi‘in tanıtımındaki “bir hâtime” budur, ama bütün Hâtime’yi de bitirdiği için fasıl düzeyinde `###` başlıkla açıldı; içindeki «﴿مناجات﴾» ve mektup başlığı `####`.
+- **Başlangıç:** s. 559’un üst üçte biri (PDF s. 574). Ortalanmış «﴿خاتمة الخاتمة﴾» başlığı, Gazzâlî’ye nispet edilen Arapça münâcâtın (“… bi-rahmetike yâ erhame’r-râhimîn”) hemen altındadır; o münâcât ve üstündeki her şey 28’e aittir (28, dn. 19–20). Sınır baskıda doğrulandı; 28’in raporu ve son dipnotuyla uyumlu.
+- **Bitiş (müellif metni):** s. 562’nin ortası. Münâcât “yâ Kerîm, bi-rahmetike yâ erhame’r-râhimîn” ile biter, altında kesik çizgiyle ayrılmış «﴿ختمت هذا الكتاب بمناجاة العارفين﴾» satırı ve «(نظم)» etiketli, 1170 tarihli dört beyitlik nazım gelir. **Sınırdaki manzûme:** bu nazım (3 Türkçe beyit, mahlas “Hakkı”, ve Arapça târîh beyti) müellifindir ve Hâtimetü’l-Hâtime’nin kapanışıdır; alındı (dn. 17).
+- **Alınmayan tâbi‘ hâtimesi (s. 562 altı–563):** «الحمد لله الذي اكرم العلماء بعلم الدين» diye başlayan Arapça hamdele ve Türkçe kolofon tâbi‘ındır. Kitabı “ehlinin ragbet ettiği, faydası halka umumî, her ilmi içine alan *Ma‘rifetnâme*” diye över ve “Bu kitap ağırlığınca altınla satılsa satan aldanmış olur; gizli cevheri verip altın almak ne ziyandır” anlamında iki Arapça beyit nakleder. Müellifi uzun unvanlarla (Seyyid el-Hâc eş-Şeyh İbrâhîm Hakkı, Tillolu İsmâ‘îl Fakîrullâh’ın halîfesi) üçüncü şahısla ve “rahimehullâh” duasıyla anar. s. 563’teki Türkçe kısım kitabın Sultan Mehmed Reşâd Hân (V.) devrinde, Sultan Bâyezîd’de Çadırcılar Kapısı’ndaki Ahmed Kâmil Efendi Matbaası’nda basıldığını ve “hüsn-i hitâma” erdiğini bildirir. Müellifin sözü olmadığı, baskının kolofonu olduğu için alınmadı.
+- **Alınan mektup (s. 564):** Ortalanmış «هذه صورة مكتوب ابراهيم حقى لبعض اخوانه فى الله» (İbrâhîm Hakkı’nın Allah yolundaki bazı kardeşlerine mektubunun sûreti) başlığıyla, kolofondan sonra basılmış tek sayfalık Arapça mektuptur. Müellifin imzasını (“Hakkı ibn Hakîrullâh mürîd-i Fakîrullâh”) taşır ve müellife ait olduğu için alındı (dn. 18–19). Altındaki övgü satırı «والله لنعم الوصايا القدسية ✱ لطلب المعرفة والمحبة الانسية» ile mahlaslı Türkçe beyit (“Şifâ-yı sadr-ı mü’mindir vasiyyetnâme-i Hakkı …”) ve son satır «تم الكتاب بعون الله الملك الوهاب» de alındı; övgü satırının müellifin mi tâbi‘ın mı olduğu belli değildir (dn. 20). Kitap fihrist ya da hata-sevap cetveliyle bitmez; PDF s. 579 (matbu 564) son sayfadır.
+- Yapı: s. 559–560 nesir (tevhîd ile ibadetin kolaylaşması, ‘ârifin hâli) ve satır içi manzûmeler; s. 560 ortası–561 başı iki sütunlu 33 beyitlik nazım; s. 561–562 Arapça münâcât; s. 562 hatm satırı ve târîh nazmı; s. 564 mektup.
+- PDF s. 574–579 görüntüleri 200 dpi üretildi (`scratchpad/s29/`). Sayfalar örtüşen yatay şeritlerle (1,3–1,8 kat) okundu; sınır satırları, nazım satırları ve şüpheli kelimeler 2–3 kat büyütülerek yeniden okundu. İki sütunlu nazımda sütunların yeri ayrı kırpılarak doğrulandı. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri: s. 560 “Zîrâ ki / ol ‘abd-i râzî” (nesir içinde); s. 561 nazmın 26. ve 27. beyitleri arasında (beyit sınırı; nazım iki bloğa ayrıldı); s. 562 münâcâtın içinde “es’elüke / el-fenâ’e fîke” (ibâre sayfa iminden bölündü, meâl s. 562’de); s. 564 mektup başlığından önce. s. 563’te müellif metni olmadığı için imi yoktur.
+- **Manzûmeler:** s. 559 Türkçe gazel (5 beyit, redif “lâ ilâhe illallâh”), Türkçe kıt‘a (2 beyit), s. 559 sonu Türkçe beyit; s. 560 Arapça şiir (2 beyit) — hepsi baskıda nesir içinde «(بيت)» / «(شعر)» etiketiyle dizilidir, satır içinde bırakıldı (karar 10, 13). s. 560–561 iki sütunlu nazım (33 beyit, mesnevî tarzı): her satırda sağ sütun birinci, sol sütun ikinci mısra‘; kâfiye (kemâliñ / dalâliñ, mebde’ / menşe’, ko / yu, irşâd / isnâd …) sırayı doğruluyor; sayfa imi beyit sınırında olduğu için iki blok (karar 20), dn. 7. s. 562 târîh nazmı ortalanmış tek sütunda, her satırda bir beyit; blok alıntı yapıldı, rakamla «١١٧٠» satırı bloğun son satırıdır. s. 564 Türkçe beyit satır içinde.
+- **Münâcât (s. 561–562):** Baskı ilk yarıyı ✱ ile 54 kısa cümleye böler, ikinci yarıda ✱ yoktur. Cümleler anlam birimlerine göre 8 «…» grubuna ayrıldı; grup içindeki ✱ işaretleri «…» içinde yerinde kaldı (yeni karar 29). Aktarımda her grubun meâli kendi dipnotundadır (dn. 8–15).
+- Âyet: Hadîd 57:3 (münâcât içinde, dn. 10). İktibaslar: Bakara 2:156, Yâsîn 36:83, Hûd 11:107, 11:123, Burûc 85:16, Kâf 50:16, Âl-i ‘İmrân 3:119. Hadîs yoktur. “Et-tevhîdu iskâtu’l-izâfât” sûfî sözü olarak, Bâyezîd-i Bistâmî’nin süt kıssası kaynaksız verildi. Münâcâtın, Arapça şiirin, duanın ve mektuptaki ‘ârif sözünün kaynağı tespit edilemedi.
+- Târîh: Arapça mısra‘ «غفع نفع الله من به انتفع» diye dizilidir; «غفع» ebcedle 1150 eder, rakamla verilen 1170 «غقع» ister (ف/ق nokta farkı). Baskıdaki harf korundu, dn. 17’de belirtildi; sadeleştirmede 1170 (1756-57) yazıldı.
+- Kişiler: Bâyezîd-i Bistâmî (ö. 234/848; 04’te tarih verildi), İbrâhîm Hakkı (mahlas ve imza), İsmâ‘îl Fakîrullâh (imzada).
+- Tablo, şekil, cetvel yoktur.
+- Aktarılmayanlar: tâbi‘ hâtimesi ve kolofon (yukarıda), sayfa altlarındaki müteakip kelimeler, forma imzası (“- 71 - Ma‘rifetnâme”), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç, başlıklar dahil): aktarım ~1.360; Arap harfli ibareler ~1.670 kelime. Sadeleştirme ~3.690 (meâller dahil).
+- Dipnot: 22. Başlık: 3 (Hâtimetü’l-Hâtime, Münâcât, mektup). Düz paragraf: 12 (sayfa imleriyle bölünen parçalar dahil). Blok: 3 (nazım iki parça, târîh nazmı). Metindeki ✱: 80; «…»: 18.
+- Metinde `[?]` yoktur. Tahmini okuma: 33 satır (9’u zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 559 | «وروحن شادان» | rûhı şâdân | “rûhun”. |
+| 559 | «غالب وحيدر» | gâlib ve hayydır | Karşılığı “maglûb ve meyyitdir”. |
+| 559 | «مقلبدن غفلتله» | Mukallib’den gafletle | “maklûbdan”. |
+| 559 | «وحانيتدن بى فر» | rûhâniyyetden bî-fer | **Zayıf.** «رو» dizilmemiş görünür; “insâniyyetden bî-haber” ile koşut. |
+| 559 | «مكبولدر» | mekbûbdur | **Zayıf.** Düşkün; “meşgûldür”, “mecbûldür” ile karışabilir. |
+| 559 | «تنهايه كنديسه» | tenhâya gidise | “gitse”. |
+| 559 | «قلبنه طولوب» | kalbine tolub | “tulû‘ idüb”. |
+| 559 | «لامى بولدكايسه» | Lâmı bulduñ ise | “Lâ” kelimesi kastedilir. |
+| 559 | «بروز كنج خفيدر» | burûz-ı genc-i hafîdir | “be-rûz”. |
+| 559 | «وطالح» | ve tâlih (kötü) | “sâlih”in karşıtı. |
+| 560 | «انى ذل» | anı zill | **Zayıf.** “ânî”; zamir okundu. |
+| 560 | «هر كوكلده» | her göñülde | **Zayıf.** “her gördükde”. |
+| 560 | «قلبن خالقه ويروب» | kalben Hâlıka irüb | **Zayıf.** “varub”, “yürüyüb”. |
+| 560 | «شركى دكلودر» | şirki degül mi | **Zayıf.** Harf dizisi açık değil; vezin ve 5. beyitteki anlam esas alındı. “degüldür” anlamı tersine çevirir. |
+| 560 | «طابعه‌يى قو» | tapuyı ko | Kâfiye ko / yu. |
+| 560 | «ال يو» | el yu | Elini yıka. |
+| 560 | «انكچوندر بكم» | Anıñçündür begim | **Zayıf.** “ki hem”, “bigi”. |
+| 560 | «خفيدر كرجليدر» | hafîdir ger celîdir | “eger … ger” (ister … ister). |
+| 560 | «قودن پاك» | kamudan pâk | “kovdan”. |
+| 560 | «اودكلو» | o deñlü | O kadar. |
+| 560 | «بيلمه‌ميسن سوت» | bilmemisin süd | Bilmiyor musun. |
+| 560 | «يوره كيم» | yüregim | Bâyezîd’in süt kıssası. |
+| 560 | «اول قوى هوايى» | evvel kov hevâyı | “ol kavî”. |
+| 561 | «سركده» | sırrıñda | — |
+| 561 | «كيت هدايى» | git hüdâyı | **Zayıf.** “git, Hüdâyî” (hitap); hidâyet anlamı alındı. |
+| 561 | «قبل حروف الحدود» | kable hurûfi’l-hudûd | **Zayıf.** “hudûsi’l-hudûd” beklenebilir; baskı korundu. |
+| 561 | «ايطلب» | e-yutlebu | Soru. |
+| 562 | «واشهدنى بلطفك» | ve eşhidnî bi-lutfike | — |
+| 562 | «غفع» | غفع (1150) | 1170 için «غقع»; baskı korundu. |
+| 564 | «وتخلق باخلاق» | ve tetehallaka bi-ahlâkin | “ahlâkillâh” düşmüş olabilir; sadeleştirmede “güzel ahlak”. |
+| 564 | «منك تكون» | minke tekûne | Bağlaç yok. |
+| 564 | «لطلب» | li-talebi | “li-tâlibi”. |
+| 564 | «حقى ابن حقير الله» | Hakkı ibn Hakîrullâh | İmza; mütevazı kalıp. |
+
+### Notlar
+
+- Hâtimetü’l-Hâtime kitabın kendi sonudur; “Hatemtü hâze’l-kitâbe bi-münâcâti’l-‘ârifîn” cümlesi ve 1170 tarihli nazım müellifin hitam kaydıdır. Mektup kitaba sonradan eklenmiş olabilir ama müellifindir.
+- Nazımdaki “Zeyd ü ‘Amr” herhangi bir kişi anlamındadır; sadeleştirmede adlar korundu.
+
+## 29 · Sadeleştirme
+
+Dosya: `sadelestirilmis/29-hatimetul-hatime.md`.
+
+- Başlıklar: `### Hâtimenin Hâtimesi` (28’in son dipnotundaki adla), `#### Münacat`, `#### İbrahim Hakkı’nın Bir Din Kardeşine Mektubu`. Giriş cümlesi “Bu hâtime … bildirir.” kalıbıyla.
+- Bloklar 3/3 (nazım iki parça, târîh nazmı) aslıyla; her bloğun altında italik anlam paragrafı (3). Satır içi manzûmeler aslıyla kaldı, anlamları ardından “…” içinde (karar 10, 13).
+- Metindeki ✱ (80) ve «…» (18) birebir aynıdır. Sayfa imleri 559, 560, 561, 562, 564 aynı yerlerdedir. Başlık 3/3, düz paragraf 12/12, dipnot 22/22 aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- Münâcât, Arapça şiir, dua, hatm satırı ve mektubun meâli ibarenin ardından “…” içinde; dipnotta yalnız kaynak ve baskı notu kaldı. Bölünen münâcât parçasının meâli s. 562’deki parçanın ardındadır (karar 03).
+- `hazirla.py` 362 parça, 3.556 kelime (~27 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Yeni terimler ilk geçişte ayraçta: vahdet ehli, mâsivâ, tûtiya, nevâsî, esmâ-i hüsnâ, şeâirullah, îsâr (sözlükte vardı; ayraçta yalnız terim), ehadî / vâhidî, vahdet-i zat. Sözlükte açıklanmış terimler (Mukallib, Mukallibü’l-kulûb, ağyar, uzlet, muvahhit, ehadiyet, vahdaniyet, ferdaniyet, ledün, tecelli, fena, beka) yeniden açıklanmadı.
+- Hicrî tarih: 1170 (1756-57). Bâyezîd-i Bistâmî’ye 04’te tarih verildiği için verilmedi.
+- Sözlüğe 13 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 29.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 560 nazmın 4. beyti “Kişiniñ şirki degül mi ‘azâbı” ve 8. beyit “begim” tahminîdir.
+- s. 559 “rûhâniyyetden bî-fer”, “mekbûbdur”; s. 560 “anı zill”, “her göñülde”, “kalben Hâlıka irüb”.
+- s. 561 son beyit “git hüdâyı” ve münâcâttaki “hurûfi’l-hudûd”.
+- s. 564 övgü satırının ve son satırın müellife aidiyeti belirsizdir; alındı.
