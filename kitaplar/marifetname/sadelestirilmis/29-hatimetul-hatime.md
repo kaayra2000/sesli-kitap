@@ -147,7 +147,7 @@ o razı kul, teslimiyet ve rızayla kendi nefsinden ve isteklerinden geçip fani
 >
 > 1170[^17]
 
-*Bu kitap Hakkı’ya ölmez bir evlattır; onu sayısızca hayırla andırır. Bunu okuyan iş eri olur; anlayan ondan faydalanır. Ey her şeyden müstağni olan Allah’ım, bu kitabı okuyanı ve yazanı marifet hazinesiyle zengin et. Bu kitabın yazılışı şu tarihe denk geldi: Ondan faydalananı Allah faydalandırsın. 1170 (1756-57).*
+*Bu kitap Hakkı’ya ölmez bir evlattır; onu sayısızca hayırla andırır. Bunu okuyan iş eri olur; anlayan ondan faydalanır. Ey her şeyden müstağni olan Allah’ım, bu kitabı okuyanı ve yazanı marifet hazinesiyle zengin et. Bu kitabın yazılışı şu tarihe denk geldi: Ondan faydalananı Allah faydalandırsın. 1170 (1756–1757).*
 
 [s. 564]
 

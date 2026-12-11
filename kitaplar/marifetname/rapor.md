@@ -3844,3 +3844,81 @@ Dosya: `sadelestirilmis/29-hatimetul-hatime.md`.
 - s. 559 “rûhâniyyetden bî-fer”, “mekbûbdur”; s. 560 “anı zill”, “her göñülde”, “kalben Hâlıka irüb”.
 - s. 561 son beyit “git hüdâyı” ve münâcâttaki “hurûfi’l-hudûd”.
 - s. 564 övgü satırının ve son satırın müellife aidiyeti belirsizdir; alındı.
+
+## 30 · Dîbâce; Mukaddime, Fasl-ı Evvel (s. 2–9)
+
+Dosya: `aktarim/30-dibace-mukaddime-fasl-1.md`. Kaynak: PDF s. 19–26 (matbu sayfa + 17). Eşleme görüntüde doğrulandı: s. 3–9’un süslü sayfa numaraları PDF s. 20–26’dadır; s. 2’de numara yerine serlevha vardır.
+
+### Kapsam ve yöntem
+
+- Kitabın başıdır. Ana kısım `#` ile açıldı: aktarımda `# Dîbâce` (baskıda başlık yoktur, aktaranın eki; dn. 1) ve `# Mukaddimetü’l-Kitâb`; fasıl `###`, nev‘ler `####` (yeni karar 30).
+- **Alınmayanlar (PDF s. 1–18):** PDF s. 1 TBMM kütüphane fişidir. PDF s. 2–17 kitabın kendi numarasıyla 1–16 sayfalık fihristidir; sonunda bölüm sayısı (606) ve Mehmed Zekî Efendi’nin iki beyitlik manzum kıt‘ası vardır. PDF s. 18 (matbu s. 1) unvan sayfasıdır: kitabın adı, müellifin adı ve duası, “tâbi‘ ve nâşiri Yûsuf Ziyâ”, İstanbul, Matba‘a-i Ahmed Kâmil, 1330; üstte 1941 tarihli el yazısı satış notu ve kütüphane damgası. Bunların hiçbiri müellif metni değildir. Dîbâce’den önce müellife ait manzum giriş ya da başka metin yoktur.
+- **Başlangıç:** s. 2 (PDF s. 19), içinde «معرفتنامه» yazılı süslü serlevha ve altındaki besmele. Besmele ayrı paragraf olarak alındı (dn. 1); Dîbâce “Hamd-i bî-hadd ✱ ve şükr-i bî-‘add …” ile başlar.
+- **Dîbâce ile Mukaddime sınırı:** s. 3’ün üst üçte biri; Dîbâce “… târîh-i ihtitâmı bin yüz yetmişe yetmişdir” ile biter, altında ortalanmış «﴿مقدمة الكتاب﴾» başlığı vardır (dn. 5–6). Mukaddime’nin tanıtım cümlesinin sonunda satır içinde «﴿فصل اول﴾», faslın tanıtımının sonunda «﴿نوع اول﴾» gelir; başlıklar ayrı satıra alındı (dn. 7).
+- **Bitiş:** s. 9’un üst üçte biri (PDF s. 26), 11. satırın ortası. Fasl-ı Evvel Dîkü’l-‘Arş kıssasından sonra ayraç içindeki Arapça tesbîhle («سبحان من خلق الكائنات بقدرته … واحصى كل شىء عددا») biter; aynı satırda «﴿فصل ثانى﴾» başlığı başlar. Başlık ve sonrası (“Esmâ ve evsâf ve a‘dâd-ı cinânı …”) 31. bölüme aittir (dn. 98). **Sınırda manzûme yoktur.** Bölümdeki tek manzûme s. 6’daki rubâ‘îdir ve Nev‘-i Sânî’nin içindedir.
+- Yapı: Dîbâce (s. 2–3), Mukaddime tanıtımı (s. 3), Fasl-ı Evvel tanıtımı ve altı nev‘: Nev‘-i Evvel s. 3–5 (Mushaf sırasıyla yaratılış âyetleri), Nev‘-i Sânî s. 5–6 (cevher-i evvel, ruhların ve cisimlerin yaratılış sırası, rubâ‘î), Nev‘-i Sâlis s. 6 (Arş ve hamele-i ‘Arş), Nev‘-i Râbi‘ s. 6–8 (Arş’ın çevresindeki nehirler, Harkâ’îl, perdeler, saflar, hayye, melekler ve dört büyük melek), Nev‘-i Hâmis s. 8 (Kürsî, Levh, Kalem, Sidre, Tûbâ, Sûr ve berzah), Nev‘-i Sâdis s. 8–9 (Sidre melekleri ve Dîkü’l-‘Arş). Fihristteki nev‘ sayfaları (3, 5, 6, 6, 8, 8) baskıyla uyuşur.
+- PDF s. 18–26 görüntüleri 200 dpi üretildi (`scratchpad/s30/`); PDF s. 1–17 düşük çözünürlükte yalnız içerik tespiti için açıldı. Sayfalar örtüşen yatay şeritlerle (1,25–1,3 kat) okundu; şüpheli kelimeler (“Vâcid”, “heb idüb eyleyen”, “su rîh”, “karn ve kovan”, hadîs sonları) 2,2–3 kat büyütülerek yeniden okundu. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri: s. 3 Dîbâce içinde (“dü-cihân / fenn-i evvel”); s. 4 En‘âm 6:59’un içinde (“ve lâ ratbin / ve lâ yâbisin”; âyet sayfa iminden bölündü, dipnot ikinci parçada); s. 5 Câsiye 45:36–37’den sonra, âyet sınırında; s. 6 Nev‘-i Sânî içinde (“semâvât-ı seb‘a / ve ‘anâsır-ı erba‘a”); s. 7 Nev‘-i Râbi‘ içinde (“sekiz nehr / ‘azîm”); s. 8 Nev‘-i Râbi‘in son cümlesinde (“hazret-i İsrâfîl / ve Cebrâ’îl”); s. 9 Nev‘-i Sâdis içinde, dördüncü saffın zikrinden önce.
+- **Âyet zinciri (s. 3–5):** “el-âyâtü’l-mektûbe ‘ale’t-tertîbi’llezî fi’l-Mushafi’ş-şerîf” ibaresinden sonra besmeleden Nûh 71:20’ye kadar Mushaf sırasıyla dizilmiş âyetler; baskı bunları ✱ ile ayırır. 81 «…» birimi yapıldı, her biri kendi dipnotunda meâl ve sûre:âyet aldı (dn. 8–88). Bitişik dizilmiş âyetler (Âl-i İmrân 3:5–6, Meryem 19:93–94, Yâsîn 36:34–35, 36:39–40, Mülk 67:1–3, Nûh 71:15–20; Feth 48:4 + 48:14 + Rahmân 55:29–30) tek «…» oldu. Âyet içindeki iki ✱ (Teğâbün 64:4, Talâk 65:12) yerinde kaldı, dipnot son parçada. Sıra dışı iki âyet: Rûm 30:26 (En‘âm arasında) ve Câsiye 45:13 (Câsiye 45:36–37’den sonra). Mushaf’tan farklı lafızlar baskıdaki gibi bırakıldı: Âl-i İmrân 3:109 «ما فى السموات والارض» (Mushaf: «وَمَا فِي الْاَرْضِ»), Lokmân 31:29 «لاجل» (Mushaf: «اِلٰى اَجَلٍ»). Teğâbün 64:4’te baskıdaki «وارض» harf-i tarifsiz dizgi hatası olarak düzeltildi, dipnotta belirtildi. Zincirin başındaki açılış ayracının kapanışı yoktur, alınmadı (dn. 8).
+- Diğer âyetler: Kâf 50:38 (s. 6), Ra‘d 13:39 (s. 8), Kasas 28:88 parçası (s. 9).
+- Hadîs ve sözler: “Levlâke” ve “Küntü kenzen mahfiyyen” hadîs-i kudsî olarak nakledilir, kaynakları tespit edilemedi (dn. 2, 4). “Cerâ mâ cerâ ve cefe’l-kalem” ve üç Arapça tesbîh (hamele-i ‘Arş, saflar, fasıl sonu) kaynaksız (dn. 91–93, 98). Kısa zikirler (Sübhânallâh, el-hamdülillâh, lâ ilâhe illallâh, Allâhu ekber, kelime-i tevhîd, besmele) baskıdaki ayraçlarla «…» içinde.
+- Dua ve saygı kalıpları (‘aleyhi’s-salâtu ve’s-selâm, rıdvânullâhi te‘âlâ ‘aleyhim ecma‘în, e‘azzeke’llâhu fi’d-dâreyn, ‘aleyhi’s-selâm, sallallâhu ‘aleyhi ve sellem, ‘alâ merâtibihim ile’l-yevmi’l-kıyâme) nesir içinde ✱’sız dizildiği için Latin harfle yazıldı (karar 25a). Kalem’e hitap «اكتب» ise Arap harfiyle kaldı (dn. 93).
+- Manzûme: s. 6’da «(رباعى)» etiketli Türkçe rubâ‘î, nesir içinde ✱ ile; satır içinde bırakıldı (karar 13), dn. 89.
+- Kişiler: İbrâhîm Hakkı (müellif), oğlu es-Seyyid Ahmed Na‘îmî (dn. 3). Melekler: İsrâfîl, Cebrâ’îl, Mîkâ’îl, ‘Azrâ’îl, Harkâ’îl.
+- Tablo, şekil ya da cetvel yoktur. s. 2’deki süslü serlevha bir süsleme kalıbıdır, şekil sayılmadı; içindeki «معرفتنامه» yazısı dipnotta anıldı. s. 22–23 kozmoloji levhası bu bölüme girmez (32’ye aittir).
+- Aktarılmayanlar: yukarıdaki ön sayfalar, sayfa altlarındaki müteakip kelimeler (ör. s. 2’de «فن»), s. 8’in altındaki forma işareti («عا»), süslü sayfa numaraları, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç, başlıklar dahil): aktarım ~3.940; Arap harfli ibareler ~1.470 kelime. Sadeleştirme ~5.000 (meâller dahil).
+- Dipnot: 98 (81’i âyet zinciri). Başlık: 9 (Dîbâce, Mukaddimetü’l-Kitâb, Fasl-ı Evvel, altı nev‘). Düz paragraf: 23 (besmele satırı ve sayfa imleriyle bölünen parçalar dahil). Blok alıntı: 0. Metindeki ✱: 139; «…»: 101.
+- Metinde `[?]` yoktur. Tahmini okuma: 16 satır (6’sı zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 2 | «واحد وفرد واحد» | Vâhid ve Ferd ve Vâcid | **Zayıf.** Üçüncü kelime birinciyle aynı dizilmiş; noktası düşmüş «واجد» sayıldı. “Vâhid” tekrarı da mümkün; “Ehad” beklenebilir. |
+| 2 | «ومبين قيلوب» | ve mübeyyin kılub | “mübîn”. |
+| 2 | «جامع اسمنه صورت» | Câmi‘ ismine sûret | “câmi‘-i esmâya”. |
+| 3 | «فن اول» | fenn-i evvel | İyelik eki dizilmemiş; “fenn-i evveli”. |
+| 3 | «هب ايدوب ايلين متصرف بر آنى» | heb idüb eyleyen mutasarrıf bir anı | **Zayıf.** “hep idüp eyleyen tasarruf sahibini yalnız O bulunca”; “hebâ idüb”, “bir ânî” (bir anlık) da okunabilir. |
+| 3 | «بيك يوز يتمشه يتمشدر» | bin yüz yetmişe yetmişdir | “yetmişe itmişdir”. |
+| 5 | «وزبد اعلاسندن» | zebed-i a‘lâsından | “zebedâ ‘alâsından”. |
+| 5 | «بعد ارواح عابدينى» | ba‘de | Diğer yerlerde “ba‘dehu”; baskı korundu. |
+| 6 | «زندان بلا وغم محنتدر» | Zindân-ı belâ vü gamm u mihnetdir | Vezin için “u” eklendi; “gam-ı mihnet”. |
+| 6 | «صوريح» | su rîh (üzerinde) | Büyütmede «صو ريح» iki kelime; “Arş su üzerinde, su rüzgâr üzerinde”. |
+| 6 | «اذنلرى شحمه سيله» | üzünleri şahmesiyle | Kulak memeleri; “uzunları”. |
+| 6 | «حفق طير» | hafk-ı tayr | Kuşun kanat çırpışı. |
+| 7 | «اوج بيك يل قدرينه» | üç bin yıl kadrine | “kadarınca”. |
+| 7 | «حية صفرانك» | hayye-i safrânıñ | **Zayıf.** Sarı (cismi zeheb-i asfar); “safîriniñ” (ıslığının) da mümkün. |
+| 8 | «ملك السرير» | mülk-i serîr | **Zayıf.** “melikü’s-serîr”, “mülk ü serîr”. |
+| 8 | «قرن وقوان» | karn ve kovan | **Zayıf.** Boynuz ve içi boş boru; Sûr’un şekli. |
+| 8 | «عالم برزخ اولده» | ‘âlem-i berzah-ı evvelde | **Zayıf.** “ol”/“evvel”; karşılığı “berzah-ı sânîde”. |
+
+### Notlar
+
+- Dîbâce kitabın tertibini (bir mukaddime, üç fen, bir hâtime) ve hitam tarihini (1170) verir; Hâtimetü’l-Hâtime’nin sonundaki târîh kıt‘asıyla uyuşur (29, dn. 17).
+- Mukaddime’nin tanıtımı dört faslı (cennet ve cehennem, gökler, kıyamet ve mahşer dahil) haber verir; bu bölüm yalnız Fasl-ı Evvel’dir.
+
+## 30 · Sadeleştirme
+
+Dosya: `sadelestirilmis/30-dibace-mukaddime-fasl-1.md`.
+
+- Başlıklar: `# Önsöz` (sadeleştirenin başlığı, dn. 1), `# Mukaddime`, `### Birinci Fasıl`, `#### Birinci Tür` … `#### Altıncı Tür`. Tanıtım cümleleri “Bu mukaddime / fasıl / tür … açıklar / bildirir.” kalıbıyla.
+- Âyet zincirinde her «…»ın meâli ardından “…” içinde verildi (81 meâl); dipnotta yalnız sûre:âyet ve baskı notu kaldı. Bölünen En‘âm 6:59’un meâli s. 4’teki parçanın ardındadır. İç içe tırnaklar ‘…’ ile.
+- Metindeki ✱ (139) ve «…» (101) birebir aynıdır. Sayfa imleri 2–9 aynı yerlerdedir. Başlık 9/9, düz paragraf 23/23, dipnot 98/98 aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- Rubâ‘î aslıyla kaldı, anlamı ardından “…” içinde (karar 13). Kısa zikirler ve tesbîhler Arap harfiyle kaldı, meâlleri ardından “…” içinde (karar 05); «…» sayısı iki dosyada eşit kalsın diye Latin harfe çevrilmedi.
+- `hazirla.py` 468 parça, 4.979 kelime (~38 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]` ve «» sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Yeni terimler ilk geçişte ayraçta: Vâhid/Ferd/Vâcid, Câmi ismi, ism-i âzam, hey’et (astronomi), teşrih, hakkalyakîn, Arş, Kürsî, Kalem, Sidretü’l-Münteha, hamele-i Arş, Kerûbîler, esîrî cisimler, tahte’s-serâ, mukarreb, Sûr, sâffûn ve hâffûn, hafaza, bahr-ı mescûr, Tûbâ ağacı, Ümmü’l-Kitâb, Dîkü’l-Arş. Sözlükte açıklanmış terimler (Levh-i Mahfûz, akl-ı evvel, akl-ı küll, nefs-i küllî, rûh-ı izâfî, nûr-ı Muhammedî, enfüs ve âfâk, kenz-i mahfî, levlâk, ilmelyakîn, aynelyakîn, mâsivâ, Mukallibü’l-kulûb, melekût, lâhut, ceberut, berzah, âlem-i mücerredât, kevn ü fesat, Kirâmen Kâtibîn, fersah, Yezdan) yeniden açıklanmadı.
+- Hicrî tarih: 1170 (1756–1757). `hazirla.py` “1756-57” biçimini “elli altıelli yedi” diye okuduğu için tam yazıldı.
+- Sözlüğe 25 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 30 (kitabın başının başlık düzeni, âyet zinciri, tarih aralığı yazımı).
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 2 “Vâhid ve Ferd ve Vâcid”; s. 3 “heb idüb eyleyen mutasarrıf bir anı”.
+- s. 7 “hayye-i safrâ”; s. 8 “mülk-i serîr”, “karn ve kovan”, “berzah-ı evvelde”.
+- Âyet zincirinde baskı lafzı Mushaf’tan iki yerde farklıdır (Âl-i İmrân 3:109, Lokmân 31:29); sadeleştirmede meâl değişmez.
