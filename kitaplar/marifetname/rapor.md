@@ -4104,3 +4104,115 @@ Dosya: `sadelestirilmis/32-mukaddime-fasl-4.md`.
 - s. 16–17 denizlerin, yer katlarının ve sâkinlerinin adları; öküzün adı “Leyûnân”.
 - s. 17 “hışmından”, “ahaff ve edakk”; s. 18 “Sûr-ı İsrâfîliñ”, “reng ü dûd u harâretsiz”; s. 21 “hey’et-i hükemâyı tuyurdugıçün”.
 - s. 22–23 levhalarının kenar yazıları silik; dipnotta yalnız okunabilen başlıca yazılar anıldı.
+
+## 33 · Fenn-i Evvel, Bâb-ı Evvel, Fasl-ı Evvel ve Sânî (s. 24–30)
+
+Dosya: `aktarim/33-fenn-i-evvel-bab-1-fasl-1-2.md`. Kaynak: PDF s. 41–44 (matbu s. 24–27, sayfa + 17) ve PDF s. 45 (matbu s. 30, sayfa + 15). Eşleme görüntüde doğrulandı: s. 24–27’nin süslü sayfa numaraları PDF s. 41–44’te, s. 30’unki PDF s. 45’tedir. **s. 28–29 TBMM taramasında yoktur**; bu kısım HathiTrust nnc1.0023397969 (Columbia) nüshasının s. 7–10’undan aktarıldı.
+
+### Kapsam ve yöntem
+
+- Fenn-i Evvel’in başıdır. Başlık düzeyi karar 01/26/30’a göre: `# Fenn-i Evvel`, `## Bâb-ı Evvel`, `### Fasl-ı Evvel` / `### Fasl-ı Sânî` (karar 23, birleştirme bölümü), nev‘ler `####`. Baskıda fennin ayrı bir adı yoktur; tanıtım cümlesi onu “mir’ât-ı kâ’inât” diye niteler (dn. 1).
+- **Başlangıç:** s. 24 (PDF s. 41) en üstte çerçeve içindeki «(الفن الاول)». Fennin tanıtım cümlesi, «(باب اول)», «(فصل اول)» ve «(نوع اول)» başlıkları aynı sayfanın ilk altı satırında, satır içindedir. Öncesi 32. bölüme aittir (32, dn. 15): s. 21’de biten Mukaddime ve s. 22–23 levhaları.
+- **Bitiş:** s. 30 (PDF s. 45), daire şeklinin hemen altındaki «﴿فصل ثالث﴾» başlığının öncesi. Fasl-ı Sânî, “bu fasl hatm olunub … hisâb ve hendeseden birer fasl yazılmak münâsib görülmişdir (ve sûret-i dâ’ireteyn bunlardır)” cümlesi ve daire şekliyle biter. Fasl-ı Sâlis (‘ilm-i hisâb) aynı sayfada başlar, 34. bölüme aittir. **Sınırdaki manzûme** (s. 30’un başındaki gazel) ve ardındaki paragraf Fasl-ı Sânî’nin Nev‘-i Râbi‘ine aittir (dn. 17).
+- Yapı: Fasl-ı Evvel üç nev‘: Nev‘-i Evvel s. 24 (Vâcibü’l-vücûdun ispatı, âlemin hudûsu, vâcib / mümteni‘ / mümkin, “mevcûd ma‘dûm olmaz”); Nev‘-i Sânî s. 25–26 (beş cevher: heyûlâ, sûret, cism-i tabî‘î, nefs, ‘akl; akılların ve nefislerin adları, cism-i basît / mürekkeb, mevâlîd, küreviyyet; sonunda Türkçe rubâ‘î); Nev‘-i Sâlis s. 26 (dokuz araz ve makûlât-ı ‘aşere; sonunda Türkçe beyit). Fasl-ı Sânî dört nev‘: Nev‘-i Evvel s. 26–27 (üç ma‘rifetle akılların, nefislerin ve dokuz feleğin sudûru, felekler sırası, ‘akl-ı fa‘‘âl, unsurlar, mevâlîd, insan); Nev‘-i Sânî s. 27 (unsurların hayyizleri ve deliller, istihâle, tarîk-ı mebde’ ve me‘âd); Nev‘-i Sâlis s. 27 ve Columbia s. 7–8 (istihâlenin delilleri, mevâlîdin doğuşu, mercan / hurma / maymun aracılığı, insanın şerefi); Nev‘-i Râbi‘ Columbia s. 8–10 ve s. 30 (vücûd-ı sârînin iniş ve çıkış yayları, kemâle eren ve ermeyen varlık, ma‘denden insân-ı kâmile yükseliş, rabb-i mukayyed / Rabbü’l-erbâb; Mevlânâ’dan beş beyit, Niyâzî mahlaslı gazel, dâ’ire-i vücûd ve şekil).
+- PDF s. 41–47 görüntüleri 200 dpi üretildi (`scratchpad/s33/`). Metin sayfaları 8 satırlık örtüşen yatay şeritlerle 1,3 kat okundu; şüpheli kelimeler ve s. 30’daki manzûme 1,6–2,5 kat büyütülerek yeniden okundu. Columbia sayfaları (`iterasyonlar/hathi/nnc/seq059–069.jpg`, yalnız okundu) 1,6–2,4 kat şeritlerle okundu. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri: s. 25 Fasl-ı Evvel Nev‘-i Sânî başlığından sonra (başlık s. 24’ün son satırının sonunda, tanıtım cümlesi s. 25’in başında; dn. 8); s. 26 Nev‘-i Sânî içinde (“… heyûlâ ve sûret ve cismdir / bunlarıñ mecmû‘ını”); s. 27 Fasl-ı Sânî Nev‘-i Evvel içinde (“kevâkib-i sevâbit / ândadır”); s. 30 gazelin birinci ve ikinci beyti arasında, iki blok alıntı arasında ayrı satırda. `[s. 28]` ve `[s. 29]` imi konmadı; eksik kısmın başına (dn. 12) ve sonuna (dn. 16) görevde verilen kalıpla `[Aktaran notu]` dipnotu kondu.
+
+### Eksik sayfalar (s. 28–29) ve Columbia nüshası
+
+- 1330’un s. 27’si “… zîrâ ki harâret-i hevâ bürûdet-i mâya mübeddel olsa hevâ mâ olur” ile biter. Bu söz Columbia s. 7’nin (seq065) 17.–18. satırındadır; eksik metin hemen ardından “ve ammâ âbıñ hâke munkalib oldugına delîl budur …” diye başlar.
+- 1330’un s. 30’u gazelin “Bahr-ı cân tugyân idüb cismim gemisin dagıda” beytiyle başlar. Columbia s. 10’da (seq068) bu beyitten önce «(قطعه)» etiketiyle bir beyit daha vardır (“Devr idüb geldim cihâna yine bir devrân ola”); 1330’un s. 29’u bu beyitle bitmiş olmalıdır.
+- Aradaki metin Columbia s. 7 (alt yarı), s. 8, s. 9 ve s. 10’un üst kısmından aktarıldı: Nev‘-i Sâlis’in sonu (su→toprak, toprak→ateş delilleri, mevâlîdin doğuşu, aracılar), Nev‘-i Râbi‘ başlığı ve tanıtımı, nev‘in büyük kısmı, «(مثنوى)» etiketli Farsça beş beyit (Mevlânâ) ve gazelin ilk beyti. Columbia’da da Nev‘-i Râbi‘ s. 8’de başlar; 1330 fihristinin “27” gösterdiği dördüncü nev‘ aslında eksik s. 28’dedir.
+- Columbia nüshası bu kısımda ✱ kullanmaz; aktarılan metne ✱ eklenmedi (dn. 12). Columbia’nın sayfa imleri metne konmadı, yalnız dipnotlarda anıldı. Columbia’da kelime ve harf düzeni 1330’dan farklıdır, satırlar başka yerden kırılır.
+- **Örtüşen kenarlarda iki baskının farkları:**
+  - s. 27 son satırları: 1330 «شبنم وچه», Columbia «شبنم وچيسه» (çise); 1330’daki «وچه» Columbia’ya göre “çise” okundu. 1330 “zâhirdir ✱ Ammâ âteşiñ” ve “hevâ olurlar ✱ Ammâ hevânıñ” yerlerinde ✱ koyar, Columbia koymaz. Öbür kelimeler (ör. «علولرى», «علوى», «اولمسيدى») iki baskıda aynıdır.
+  - s. 30 manzûmesi: 1330 «جسمم كمى سين» (iki parça), Columbia «جسمم كميسين»; öbür mısra‘lar (ör. «يوكلر», «برحدى», «صانكم», «يوم تبلى در») aynıdır. 1330 son cümleyi ayraç içinde «(وصورت دائرتين بونلردر)» dizer; Columbia ayraçsız ve «صورة» imlâsıyla dizer. Daire şekli iki baskıda aynı düzendedir.
+- **Columbia baskısının künyesi:** belirlenemedi. Elde yalnız seq059–069 vardır; bunlarda kapak, unvan sayfası ya da tâbi‘ hâtimesi yoktur. seq059’da Mukaddime’nin mahşer levhası «اشكال هيئت اسلام» başlığı ve “29” sayfa numarasıyla vardır; Fenn-i Evvel seq060’ta süslü bir serlevhayla başlar ve sayfa numarası yeniden başlar (aktarılan kısım s. 7–10). Katalogdaki “[Istanbul? 1737]” tarihi bu sayfalarda doğrulanamadı.
+
+### Şekil ve manzûmeler
+
+- **Daire şekli (s. 30):** Metnin “sûret-i dâ’ireteyn” dediği, dikey bir çapla iki yaya bölünmüş, iç içe iki halkalı varlık dairesi. Sağ yarı yukarıdan aşağıya ilk akıl, dokuz akıl, dokuz nefs, felekler, dört keyfiyet ve dört unsur (kavs-i nüzûl); sol yarı aşağıdan yukarıya dönüş yayı (en üstte insân-ı kâmil); iç halkada ahadiyyet ve vâhidiyyet mertebeleri. Karar 32’ye göre yazıları okunacak metne alınmadı: aktarımda sayfa imiyle tek satırlık `[Şekil: …]` paragrafı ve ayrıntılı dipnot (dn. 19), sadeleştirmede “Burada, varlık dairesini … gösteren bir şekil vardır.” cümlesi. Sol yarının yazılarının çoğu silik ve küçük olduğu için okunamadı; dipnotta belirtildi.
+- s. 26: «(رباعى)» etiketli Türkçe rubâ‘î (Nev‘-i Sânî’nin sonu) ve makûlât-ı ‘aşereyi sayan Türkçe beyit (Fasl-ı Evvel’in sonu); ikisi de nesir içinde, mısra‘ları ✱ ile; karar 13 ile satır içinde bırakıldı (dn. 9–10).
+- Columbia s. 9–10: Mevlânâ’nın *Mesnevî*’sinden (III. defter) “Ez cemâdî mürdem …” diye başlayan beş beyit, iki sütunlu; Latin harfle blok alıntı (dn. 15).
+- Columbia s. 10 ve 1330 s. 30: 9 beyitlik Türkçe gazel, iki sütunlu; sağdan sola satır satır okundu, kâfiye (-ân) ve redif (ola) sırayı doğruluyor; ilk beyit Columbia’dan. Sayfa imi iki blok arasında. Son beyitte Niyâzî mahlası vardır; şiir Niyâzî-i Mısrî’nin olmalıdır, divanında doğrulanmadı (dn. 17).
+- Âyetler: Nûr 24:35, En‘âm 6:73 + Teğâbün 64:3 karışık lafız (karar 24 ile baskıdaki gibi bırakıldı, dn. 3), Kasas 28:88 parçası, Fussilet 41:53, Zâriyât 51:20–21 (önünde ✱, kapanış ayracı alınmadı), İsrâ 17:44, Bakara 2:115, Necm 53:9 parçası (baskıda ayraçsız). Sözler: “Her şey aslına döner” ve “İş O’ndan başladı ve O’na döner”; kaynakları tespit edilemedi (dn. 13–14).
+- İçerikle ilgili, değiştirilmeyen yerler: s. 24 âyetin karışık lafzı; s. 25 “nefs-i insâniyye ve yâ nefs-i felekiyye” (nefs için iki ad); s. 26 Fasl-ı Sânî Nev‘-i Evvel’de üç ma‘rifetten ikincisi “ma‘rifet-i nefs” yerine yalnız “nefsdir” diye dizilmiş; s. 26 felek-i a‘zamın nefsi “külldür” (nefs-i küll kastediliyor). Baskıdaki gibi bırakıldı.
+- Aktarılmayanlar: süslü sayfa numaraları, sayfa altı müteakip kelimeleri (s. 24 «ممكن», s. 26 «آنده», s. 30 «واحد»), s. 25’in altındaki forma işareti («ـ ٤ ـ معرفتنامه»), “TBMM KÜTÜPHANESİ” damgası; Columbia’daki Google / Columbia University damgaları ve müteakip kelimeler («ايكن», «فصل»).
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç, başlıklar dahil): aktarım ~4.520; Arap harfli ibareler ~140 kelime. Sadeleştirme ~4.510 (meâller dahil).
+- Dipnot: 19. Başlık: 11 (fen, bâb, iki fasıl, yedi nev‘). Düz paragraf: 30 (sayfa imleri, etiket satırları ve şekil paragrafı dahil). Blok alıntı: 3 (Mesnevî, gazelin ilk beyti, gazelin kalanı). Metindeki ✱: 54; «…»: 10.
+- Metinde `[?]` yoktur. Tahmini okuma: 36 satır (10’u zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 24 | «ذات پاكى مطلق بولنمشدر» | zât-ı pâki mutlak bulunmışdır | Anlam: hepsinden bağımsız (mutlak) bulunmuştur. |
+| 24 | «بهره منداندر» | behre-mendândır | Çoğul “behre-mendân”. |
+| 25 | «تايوز ييله دك» | tâ yüz yıladek | “yüz yıla dek”. |
+| 25 | «ديدلر» | didiler | “dirler” de olabilir; önceki fiiller “dirler”. |
+| 25 | «كماليله» | kemâliyle | Mîm sıkışık; “kâmiliyle” anlamsız. |
+| 25 | «زمان متعديه ده» | zamân-ı müte‘addiyede | **Zayıf.** “zamân-ı mümteddede” (uzun zamanda) beklenir; sadeleştirmede “uzunca bir zaman”. |
+| 26 | «بيل اول كائناتى» | Bil evvel kâ’inâtı | “Bil ol kâ’inâtı”; sonraki mısra‘lar sırayı (önce akıl ve can) ister. |
+| 26 | «حس اولنانه» | hiss olınana | **Zayıf.** “hiss olınanı”; anlam: duyulanların ilki dönen felektir. |
+| 26 | «ثخندر» | sihandır | Kalınlık (cism-i ta‘lîmî). |
+| 26 | «منقسم اولوردى» | munkasim olur | **Zayıf.** Baskıda sonda fazladan «دى» vardır (“olurdı”); öbür maddeler “olur”. |
+| 26 | «آنى ناعتدر» | anı nâ‘itdir | Araz cevheri niteler. |
+| 26 | «اندن اضافتله» | andan izâfetle | Beyitte. |
+| 26 | «ينفعلدر اى فتى» | yenfa‘ildir ey fetâ | Vezin fâ‘ilâtün. |
+| 26 | «ونفسى كلدر» | ve nefsi külldür | “nefs-i külldür” kastedilmiş. |
+| 26 | «جوفنده» | cevfinde | Noktası seçilmiyor; “çukurında” anlamsız. |
+| 27 | «براودر» | bir odur | “bir oldur”. |
+| 27 | «بو اول كوكبدر» | bir ol kevkebdir | **Zayıf.** Baskıda «بو» (bu) dizilmiş görünüyor; öbür feleklerdeki “bir odur” kalıbına göre okundu. |
+| 27 | «انبان منفوخى» | anbân-ı menfûhı | Şişirilmiş tulum. |
+| 27 | «علولرى» / «علوى» | ‘ulüvvleri / ‘ulüvvi | **Zayıf.** Alevlerin uçları; Columbia da aynı dizer. |
+| 27 | «شبنم وچه» | şebnem ve çise | Columbia «وچيسه». |
+| C. 7 | «قطره لر هالك» | katreler helâk | Noktasız “hâlik” de okunabilir. |
+| C. 7 | «مصلا بتدكده» | meselâ bitdikde | **Zayıf.** «مثلا» sayıldı; ص / ث karışması. |
+| C. 7 | «ذره بذره» | zerre be-zerre | Zerre zerre. |
+| C. 7 | «برك اولور» | berk olur | Sertleşir (mercan). |
+| C. 8 | «برك وبارى» | berg ü bârı | Yaprağı ve meyvesi (hurma). |
+| C. 8 | «يمون» | maymûn | Eski imlâ. |
+| C. 8 | «حكميله» | hükmiyye ile | **Zayıf.** “hikemiyye ile”. |
+| C. 8 | «عوق» | ‘avk | Gecikme. |
+| C. 9 | «طين لزج» | tîn-i leziç | Yapışkan çamur. |
+| C. 9 | «جوهره متقطره» | cevher-i mütekattıra | **Zayıf.** Madenleri niteleyen söz; “mütekattıra” (damla damla oluşan) sayıldı. |
+| C. 9 | «ارزن» | erzen | Darı. |
+| 30 | «كمى سين» | gemisin | Columbia «كميسين». |
+| 30 | «يوكلر» | yüñler | **Zayıf.** “yükler”; Kâri‘a 101:5’teki atılmış yün benzetmesine göre. |
+| 30 | «برحدى» | bir haddi | Columbia’da ح açık. |
+| 30 | «صانكم» | sanki | **Zayıf.** “sankim”, “sanasın”. |
+| 30 | «برابره» | berâbere | İki eşit parçaya. |
+
+(“C.” Columbia nüshasının sayfasıdır.)
+
+### Notlar
+
+- Fasl-ı Sânî’nin sonu, kitabın kozmoloji kısmını hisâb ve hendeseye bağlar: hey’et ilmine “vâsıta ve mukaddime” olarak iki fasıl yazılacağı söylenir (Fasl-ı Sâlis ve Râbi‘, 34 ve sonrası).
+- Nev‘-i Râbi‘deki iniş ve çıkış yayları, 01’deki “mebde’ ve me‘âd” teriminin felsefî açıklamasıdır; sözlükteki “mebde ve mead” karşılığı korundu.
+
+## 33 · Sadeleştirme
+
+Dosya: `sadelestirilmis/33-fenn-i-evvel-bab-1-fasl-1-2.md`.
+
+- Başlıklar: `# Birinci Fen`, `## Birinci Bâb`, `### Birinci Fasıl` / `### İkinci Fasıl`, `#### Birinci Tür` … (01 ve 05’teki gibi). Fennin ayrı bir adı olmadığı için `#` başlığına ad eklenmedi; “kâinatın aynası” niteliği tanıtım cümlesinde kaldı. Tanıtım cümleleri “Bu fen / bâb / fasıl / tür … açıklar / bildirir.” kalıbıyla.
+- Âyet ve sözlerin meâli ibarenin ardından “…” içinde; dipnotta yalnız kaynak ve baskı notu. Baskıdaki ayraçlar kaldırıldı (karar 03). Satır içi rubâ‘î ve beyit aslıyla kaldı, anlamları ardından “…” içinde (karar 13); beyitteki baskı ayracı sadeleştirmede kaldırıldı. Mesnevî ve gazelin iki parçası blok alıntıda, her parçanın altında italik anlam paragrafı (karar 01, 20).
+- Eksik sayfa notları (dn. 12, 16) sadeleştirmede de `[Aktaran notu]` olarak, aynı kalıpla kaldı. Şekil için karar 32’deki “Bu sayfada … levha vardır.” kalıbı, şekil sayfanın ortasında olduğu için “Burada, … bir şekil vardır.” diye yazıldı.
+- Fasl-ı Evvel Nev‘-i Sâlis’te “çünki … zamm itmişlerdir ✱ Pes …” cümlesi “… ekledikleri için ✱ hepsine … demişlerdir” diye bağlandı; ✱ yerinde kaldı.
+- Metindeki ✱ (54) ve «…» (10) birebir aynıdır. Sayfa imleri 24, 25, 26, 27, 30 aynı yerlerdedir. Başlık 11/11, düz paragraf 30/30, blok 3/3, dipnot 19/19 aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- `hazirla.py` 419 parça, 4.407 kelime (~34 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» ve `[Şekil` sızıntısı yoktur.
+
+### Uygulanan kararlar
+
+- Yeni terimler ilk geçişte ayraçta ya da Türkçe karşılığıyla: mümkinü’l-vücûd, mümteniü’l-vücûd, şerîk-i Bârî, âfâk ve enfüs, hâl / mahal / mevzû, cisim ve tür sureti, tabii cisim, cevher-i mukârin / mufârık, akl-ı âşir / fa‘‘âl / feyyâz, orta akıl, dokuz araz ve on kategori, matematik cisim, felek-i a‘zam ve öbür adları, burçlar ve sabit yıldızlar feleği, gezegen adları, vâhibü’s-suver, hayyiz, istihale, başlangıç ve dönüş yolu, illet-i gâiye, vücûd-ı sârî, iniş ve yükseliş yayı, rabb-i mukayyed, Rabbü’l-erbâb, nesnas, alaka ve mudga, hatt-ı mevhûm. Sözlükte açıklanmış terimler (Vâcibü’l-vücûd, araz, cevher, hâdis, heyula, akl-ı evvel, akl-ı küll, nefs-i küllî, nefs-i nâtıka, mevâlîd-i selâse “üç doğan”, âbâ ve ümmehât, kevn ü fesat, mebde ve mead, insan-ı kâmil, ehadiyet, Samed, mezâhir, ecrâm-ı esîriyye, hakîm-i İlâhî, kâbe kavseyn, ilm-i hey’et) yeniden açıklanmadı.
+- Niyâzî-i Mısrî’ye ilk geçişte ölüm tarihi verildi (ö. 1105/1694, dipnotta); Mevlânâ’nınki önceki bölümlerde verildiği için tekrarlanmadı.
+- Sözlüğe 34 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 33 (eksik sayfaların başka nüshadan tamamlanması).
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 25 “zamân-ı müte‘addiye”; s. 26 rubâ‘înin “hiss olınana”sı ve “munkasim olurdı”; s. 27 “bir ol kevkebdir”, “‘ulüvvleri”.
+- Columbia s. 7 “meselâ bitdikde”, s. 8 “mahabbet-i asliyye-i hükmiyye”, s. 9 “cevher-i mütekattıra”.
+- s. 30 gazelde “atıla yüñler gibi” ve “sanki”; şiirin Niyâzî-i Mısrî’ye nispeti divandan doğrulanmalı.
+- Şeklin sol yarısındaki silik yazılar okunamadı.

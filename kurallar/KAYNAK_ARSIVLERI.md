@@ -40,6 +40,7 @@ Telif kuralı değişmez: yazarın ve varsa çevirmenin ölüm yılı yetkili bi
     - Princeton Islamic MSS NS 961q (1792–1809 yazması): görüntü yok.
     - İTÜ Nadir Eserler kaydı (nadireserko/220113): site zaman aşımına uğradı, kullanıcı kendi tarayıcısından bakmalı.
     - Kalan yollar: Milli Kütüphane ve Yazma Eserler Kurumu (yazmalar.gov.tr; ikisi de üyelik istiyor), HathiTrust ve Google Books (kullanıcının tarayıcısından).
+  - 2026-12-22: Çözüldü. HathiTrust'ta Columbia Üniversitesi'nin Osmanlı harfli baskısı tam erişimli: https://babel.hathitrust.org/cgi/pt?id=nnc1.0023397969 (660 s.; katalogdaki "[Istanbul? 1737]" tarihi güvenilir değil, künye belirlenemedi). 1330'un s. 28–29'u bu nüshanın Fenn-i Evvel s. 7–10'una (seq 65–68) denk gelir; 33. bölüm buradan tamamlandı. Görüntüler Playwright sekmesinde sayfa içi `fetch('/cgi/imgsrv/image?id=…&seq=N&size=200')` ile alınır; doğrudan istek 403 alır. Aynı katalogda Michigan'ın 1220/1806 yazması da tam erişimli: mdp.39015079129824.
 - el-Munkız mine'd-Dalâl tercümesi (Said ve Zihnî, Matbaa-i Âmire 1287/1870): HathiTrust'ta bulundu, "pd": https://babel.hathitrust.org/cgi/pt?id=uc1.a0001767219 (116 tarama). Said Efendi'nin kimliği ve ölüm yılı belirsiz; Mehmed Zihnî 1913'te öldü (TDV).
 - Gazâlî'nin diğer Osmanlıca basma tercümelerinin HathiTrust taramaları ("pd"):
   - Minhâcü'l-Âbidîn, 1280, anonim: https://babel.hathitrust.org/cgi/pt?id=hvd.32044091673509

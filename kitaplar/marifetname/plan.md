@@ -241,6 +241,7 @@ Fenn-i Sâlis ve Hâtime başlıklarının hepsi sayfa görüntüsünde kontrol 
 
 ### Eksik sayfa
 - **s. 28–29 PDF’de yok** (bkz. § 0). Bölüm 33 eksik kalır. Ya başka bir nüshadan (ör. 1310 Bulak baskısı ya da yazma nüsha) tamamlanmalı ya da kayıtta eksiklik belirtilmeli.
+- **Çözüldü (2026-12-22):** s. 28–29 HathiTrust nnc1.0023397969 (Columbia, Osmanlı harfli baskı) nüshasından tamamlandı; bkz. rapor.md “## 33” ve kurallar/KAYNAK_ARSIVLERI.md.
 
 ### Şekil, levha ve tablolar (çoğu Fenn-i Evvel’de)
 Bunlar seslendirilemez. Aktarımda `[Şekil: …]` ya da `[Cetvel: …]` notuyla geçilmeli. Cetvellerin yalnız başlığı ve kısa bir özeti okunmalı. Şekil içindeki yazılar aktarılmamalı. Video için şekiller görsel olarak kullanılabilir.
