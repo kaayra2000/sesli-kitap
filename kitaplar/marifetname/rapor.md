@@ -4007,3 +4007,100 @@ Dosya: `sadelestirilmis/31-mukaddime-fasl-2-3.md`.
 
 - s. 12 “bahr-ı en‘âm”, “bahr-ı kamkâm”, göklerin ve reislerin adları.
 - s. 13 “arza karîb”, “gâhî ince hilâl”; s. 14 “mahâkıyla”, “tedârük üzre”; s. 15 “rîh-i sevâd”.
+
+## 32 · Mukaddime, Fasl-ı Râbi‘ (s. 15–23)
+
+Dosya: `aktarim/32-mukaddime-fasl-4.md`. Kaynak: PDF s. 32–40 (matbu sayfa + 17); s. 24 (PDF s. 41) yalnız sınır için açıldı. Eşleme görüntüde doğrulandı: s. 15–24’ün süslü sayfa numaraları PDF s. 32–41’dedir.
+
+### Kapsam ve yöntem
+
+- Mukaddime’nin son faslıdır. Fasıl `###`, beş nev‘ `####` (karar 23 ve 30); dosya Mukaddime’nin içinden devam ettiği için `#` başlığı yoktur. Nev‘-i Hâmis’in sonundaki «﴿تنبيه﴾» başlıklı uyarı `##### Tenbîh` olarak alındı (yeni karar 32, dn. 12).
+- **Başlangıç:** s. 15 (PDF s. 32), 44 satırın 39.’sunun ortası. Fasl-ı Sâlis “… harâret-i şemse aslâ tahammül olunmazdı” ile biter; aynı satırda «﴿فصل رابع﴾» gelir (dn. 1). 31. bölümün sonuyla (31, dn. 26) uyuşur.
+- **Bitiş:** s. 21 (PDF s. 38), son metin satırı. Mukaddime Tenbîh’in sonundaki uzun Arapça duayla («اللهم يا واجب الوجود … يا ارحم الراحمين») biter; sayfanın kalanı boştur. s. 22–23 (PDF s. 39–40) tam sayfa iki levhadır ve Mukaddime’ye aittir. s. 24 (PDF s. 41) en üstteki «(الفن الاول)» başlığıyla Fenn-i Evvel’e geçer; Bâb-ı Evvel ve Fasl-ı Evvel başlıkları da o sayfadadır, hepsi 33. bölüme aittir. Görevde verilen “s. 15–24” aralığı bu yüzden metin bakımından s. 15–23’tür; s. 24’te Mukaddime’den bir satır bile yoktur. **Sınırda manzûme ya da hâtime manzûmesi yoktur;** kapanış duası ve Tenbîh Mukaddime’ye aittir (dn. 15).
+- Yapı: Nev‘-i Evvel s. 15–16 (yedi göğün ve yerin cevher-i ahdardan yaratılışı, zelzele meleği, yedi deniz ve adları, sekiz Kâf dağı, göğün mavi görünüşü, büyük yılan, yeri taşıyan melek, yeşil kaya, kırmızı öküz Leyûnân, büyük balık, alttaki deniz, yedi kat cehennem, rîh-i ‘âsıf, zulmet ve hicâb); Nev‘-i Sânî s. 16–17 (yerin yedi katı, adları ve sâkinleri, İblîs’in tahtı; cehennemin yedi kapısı, zebânîler, Mâlik, yedi tabakanın adları ve ehli); Nev‘-i Sâlis s. 17–19 (meleklerin yerleştirilmesi, darı ve tavus kıssası, cinlerin yaratılışı ve helâki, İblîs’in yükselişi, Âdem’in yaratılışı, secde, cennet, Havvâ, hübût, Arafat’ta buluşma, Hz. Muhammed’in doğuşundan vefatına, hicrî 1170); Nev‘-i Râbi‘ s. 19–20 (gizli ve açık alametler, nefha-i ûlâ ve sâniye, her şeyin fenâsı, «لمن الملك اليوم»); Nev‘-i Hâmis s. 20–21 (yağmurla diriliş, nefha-i sâlise, mahşer, defterler, hesap, mîzân, şefâ‘at, sırât, Kevser, cennet, A‘râf) ve Tenbîh s. 21. Nev‘ler s. 15, 16, 17, 19, 20’de başlar.
+- PDF s. 32–42 görüntüleri 200 dpi üretildi (`scratchpad/s32/`). Metin sayfaları 8 satırlık örtüşen yatay şeritlerle 1,3 kat okundu; şüpheli kelimeler (“Leyûnân”, “feminde”, “Berşem”, “Celde”, “Melsel”, “Mahtât”, “Sûr-ı İsrâfîliñ”, “kupkurı”, “hey’et-i hükemâyı tuyurdugıçün”) 2–2,6 kat büyütülerek yeniden okundu. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri: s. 16 Nev‘-i Evvel içinde (“halk idüb andan / kalan mükedder”); s. 17 Nev‘-i Sânî içinde (“anlarıñ ta‘âmı / turâb”); s. 18 Nev‘-i Sâlis içinde (“ervâh-ı mücerrede cünûd / mücennede olub”); s. 19 Âdem’in cevabının ortasında (“ünsiyyet kılub andan / kâm almışımdır”); s. 20 Nev‘-i Râbi‘ içinde (“mahlûkâtıñ / cümlesi”); s. 21 Nev‘-i Hâmis içinde (“yâ ‘ulemâdan / ve yâ sulehâdan”); s. 22 ve s. 23 levhalar.
+- **Levhalar (s. 22–23):** İki tam sayfa kozmoloji levhası. s. 22 kâinatın katlarını yukarıdan aşağıya gösterir: lâhût âlemi, Arş-ı ‘Azîm, ceberût, Kürsî, ‘âlem-i ervâh ve melekût; kemer içinde Kalem, Sidretü’l-Müntehâ, Tûbâ ve basamaklı cennet katları, cennet kapıları; yedi gök kemeri, kar ve dolu dağları, bulutlar, Kâ‘be; iki yanda Kâf dağları ve yedi kat yer; “yedi kat yeri taşıyan meleğin yeri” ve kaya; “cehennemin sırtındaki sırât köprüsü”; en altta yedi kat cehennem, zakkûm ağacı ve kazan; kenarlarda berzaha ve Sûr’a dair küçük yazılar. s. 23 aynı üst kısımla mahşer yerini gösterir: A‘râf suru, büyük oval içinde Güneş, Livâ’ü’l-Hamd, arz-ı mahşer, Makâm-ı Mahmûd, peygamberlerin minberleri, âlimlerin kürsüleri, mîzân ve amel defterleri; altta “es-su‘ûd / el-hübût” yazılı sırât ve yedi kat cehennem. Levhaların yazıları okunacak metne alınmadı (görev ve yeni karar 32): aktarımda her sayfa imiyle tek satırlık `[Şekil: …]` paragrafı ve ayrıntılı dipnot (dn. 16–17), sadeleştirmede “Bu sayfada … gösteren bir levha vardır.” cümlesi. Silik kenar yazılarının bir kısmı okunamadı; dipnotta belirtildi.
+- Âyetler: Tevbe 9:36 parçası (dn. 5), A‘râf 7:12 / Sâd 38:76 parçası «اَنَا خَيْرٌ» (baskıda ayraçsız, «…» içine alındı; dn. 6), Mü’min 40:16’nın iki parçası (dn. 9–10), Bakara 2:32 (son duanın içinde, dn. 15).
+- Dualar ve sözler: Nev‘-i Sânî, Sâlis ve Hâmis birer Arapça duayla biter (dn. 4, 8, 12); ikisinde baskıda açılış ayracının kapanışı yoktur. Cehennemin mü’mine seslenişi yazarın Türkçe naklettiği rivayettir (dn. 11). Seyyid Şerîf Cürcânî’ye ve Gazzâlî’ye nispet edilen hey’et ve teşrîh sözleri (dn. 13–14). Kaynakların hepsi tespit edilemedi. “va’llâhu a‘lem bi-mülkihî ve bi-mâ fî mülkihî” ve dua kalıpları ✱’sız dizildiği için Latin harfle yazıldı (karar 25a, dn. 2).
+- Manzûme: s. 19’da «(نظم)» etiketli Türkçe iki beyit (Âdem ile Havvâ’nın Arafat’ta buluşması), nesir içinde, mısra‘ları ✱ ile; satır içinde bırakıldı (karar 13), dn. 7. Sonundaki tek kapanış ayracı alınmadı. Çok sütunlu manzûme yoktur.
+- İçerikle ilgili, değiştirilmeyen yerler (karar 04/08): s. 19 “üç sene Mekkede kefereden cefâlar görmişdir” (on üç yıl beklenir), “onuncı sene Mekkeye gâlib gelüb feth idüb” (fetih hicrî 8’dedir); s. 20 sekiz melek sayılırken dördü adıyla, dördü “hamele-i ‘Arş” olarak anılır, sonra “ol melâ’ike-i seb‘a” denir; s. 19 açık alametler “on” denip on bir madde sayılır. Hepsi baskıdaki gibi bırakıldı.
+- Aktarılmayanlar: süslü sayfa numaraları, sayfa altı müteakip kelimeleri (s. 16 «(تراب)», s. 18 «كام», s. 20 «ويا صلحادن»), s. 17’nin altındaki forma işareti («معرفتنامه»), s. 19’daki okuyucu mürekkep işaretleri (bazı “ba‘dehu”ların üstünde çizgiler), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnotlar, sayfa imleri ve Arap harfli ibareler hariç, başlıklar dahil): aktarım ~4.200; Arap harfli ibareler ~140 kelime. Sadeleştirme ~3.940 (meâller dahil).
+- Dipnot: 17. Başlık: 7 (fasıl, beş nev‘, Tenbîh). Düz paragraf: 20 (sayfa imleriyle bölünen parçalar ve iki levha paragrafı dahil). Blok alıntı: 0. Metindeki ✱: 49; «…»: 10.
+- Metinde `[?]` yoktur. Tahmini okuma: 40 satır (17’si zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 15 | «ارضين» | arazîn | “erazîn”; önceki bölümlerdeki imlâ. |
+| 16 | «قينس» | Kaynas | **Zayıf.** Harekesiz deniz adı; “Kaynes”, “Kayyis”. |
+| 16 | «اصم» | Asam | “Esamm”. |
+| 16 | «مظلم» | Muzlim | “Muzlem”. |
+| 16 | «مرماس» | Mermâs | **Zayıf.** “Mirmâs”. |
+| 16 | «باكى» | Bâkî | **Zayıf.** “Bâkey”, “Bâkâ”. |
+| 16 | «حيطان امثالى» / «حيتان امثالى» | hîtân emsâli | Dağlar için ط ile (duvarlar gibi), denizler için ت ile (balıklar gibi); ikisi de “hîtân” yazıldı, sadeleştirmede anlamlarına göre. |
+| 16 | «ازرق فام» | ezrak-fâm | Mavi renkli. |
+| 16 | «منكبى» | menkibi | Omzu. |
+| 16 | «ليونان» | Leyûnân | **Zayıf.** Öküzün adı; “Liyûnân”, “Lûyânân”. |
+| 16 | «انك فمنده» | anıñ feminde | **Zayıf.** Ağzında; ilk harf «ق» gibi de görünür. |
+| 16 | «بحر فراوان» | bahr-ı firâvân | Engin deniz. |
+| 16 | «دمكا» | Demkâ | Harekesiz ad. |
+| 16 | «برشم» | Berşem | **Zayıf.** “bir Şem” de okunabilir; önce “bir nev‘ mahlûk” dendiği için ad sayıldı. |
+| 16 | «جلده» | Celde | **Zayıf.** “Cilde”, “Hulde”. |
+| 16 | «طمس» | Tams | “Tums”. |
+| 16 | «عرقا» | ‘Arkâ | “‘Urkâ”. |
+| 16 | «قبس» | Kabs | “Kubs”. |
+| 17 | «خربا» | Harbâ | “Hirbâ”. |
+| 17 | «جلهام» | Celhâm | Harekesiz ad. |
+| 17 | «ملثل» | Melsel | **Zayıf.** “Mülsil”, “Meltel”. |
+| 17 | «محطاط» | Mahtât | **Zayıf.** “Muhtât”. |
+| 17 | «قطاقه» | Katâka | “Katâfe”. |
+| 17 | «عجبا» | ‘Acbâ | “‘Acebâ”. |
+| 17 | «جثوم» | Cüsûm | **Zayıf.** “Cesûm”. |
+| 17 | «حشمندن» | hışmından | **Zayıf.** «خشم»ın noktası seçilmiyor; “haşmından”. |
+| 17 | «ديرلريدى جهنمك» | dirler yedi cehennemiñ | “dirler idi”; ardındaki “yedi cehennemiñ hâkimi” bunu ister. |
+| 17 | «اخف وادقدر» | ahaff ve edakkdır | **Zayıf.** “ahaff u ednâdır”. |
+| 17 | «محيل» | muhîl | Hilekâr. |
+| 18 | «صور اسرافلك» | Sûr-ı İsrâfîliñ | **Zayıf.** «ي» dizilmemiş sayıldı; “sûr-ı esrâ-yı eflâk” anlamsız. |
+| 18 | «طارى» | tarı | Darı; ardından Farsça karşılığı “erzen” gelir. |
+| 18 | «رنك ودودو حرارتسز» | reng ü dûd u harâretsiz | **Zayıf.** “-siz” eki üç kelimeye birden bağlı sayıldı. |
+| 18 | «يكا كندى روحندن» | yine kendi rûhundan | **Zayıf.** “yañı”. |
+| 18 | «ضلع معوج ايسريدن» | dıl‘-ı mu‘avvec-i eyseriden | Eğri sol kaburgadan. |
+| 19 | «يتمش وباتمشدر» | yitmiş ve batmışdır | “itmiş”. |
+| 19 | «طولنمسيدر» | tolanmasıdır | **Zayıf.** “tolunmasıdır”; anlam: yine orada batması. |
+| 20 | «حيزنده» | hizinde | Hizasında. |
+| 20 | «قوقورى» | kupkurı | «قوپقورى»nın noktası düşmüş sayıldı. |
+| 21 | «سكيردر فرس» | segirdir feres | Koşan at. |
+| 21 | «هيئت حكماى طيورديغيچون» | hey’et-i hükemâyı tuyurdugıçün | **Zayıf.** “hey’et hükemâsı duyurdugıçün”; anlam: hükemânın hey’etini teşrîhle birlikte andığı için. |
+
+### Notlar
+
+- Fasıl, kitabın Dîbâce’de bildirdiği tertibin (Mukaddime, üç fen, Hâtime) ilk kısmını kapatır; Tenbîh, hey’et ve teşrîh bahislerinin Fenn-i Evvel ve Fenn-i Sânî’de neden işlendiğini açıklayarak sonraki kısma geçişi kurar.
+- Nev‘-i Sâlis’te hicrî 1170 “bu zamân” olarak verilir; Dîbâce’deki hitam tarihiyle (30) uyuşur.
+
+## 32 · Sadeleştirme
+
+Dosya: `sadelestirilmis/32-mukaddime-fasl-4.md`.
+
+- Başlıklar: `### Dördüncü Fasıl`, `#### Birinci Tür` … `#### Beşinci Tür`, `##### Uyarı`. Tanıtım cümleleri “Bu fasıl / tür … açıklar / bildirir.” kalıbıyla.
+- Âyet ve duaların meâli ibarenin ardından “…” içinde; dipnotta yalnız kaynak ve baskı notu. Baskıdaki ayraçlar sadeleştirmede kaldırıldı (karar 03); 30 ve 31’in sadeleştirmesinde bu ayraçlar kalmıştır, karar 03 ile tutarsızdır (dokunulmadı). Türkçe iki beyit aslıyla kaldı, anlamı ardından “…” içinde (karar 13).
+- s. 19’a taşan Âdem’in cevabı dolaylı anlatıldı (karar 02).
+- Metindeki ✱ (49) ve «…» (10) birebir aynıdır. Sayfa imleri 15–23 aynı yerlerdedir. Başlık 7/7, düz paragraf 20/20, dipnot 17/17 aynı sırada; `[?]` 0. Sadeleştirme dipnotlarında Arap harfi yoktur.
+- `hazirla.py` 400 parça, 3.899 kelime (~30 dk) üretti. Okunuşta Arap harfi, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» ve `[Şekil` sızıntısı yoktur. Hicrî 1170 “(1756–1757)” ve Cürcânî’nin “(ö. 816/1413)” tarihi doğru okunuyor.
+
+### Uygulanan kararlar
+
+- Yeni terimler ilk geçişte ayraçta ya da Türkçe karşılığıyla: rîh-i âsıf, hamîm, gassâk, zebani, derk-i esfel, Ebü’l-Cin, Ebü’l-Beşer, Batn-ı Na‘mân, şecere-i hınta, Hâtemü’l-enbiyâ, nefha-i ûlâ, Arasat, mizan, merfûu’l-kalem; denizlerin, yer katlarının, sâkinlerin ve cehennem tabakalarının adları. Sözlükte açıklanmış terimler (Kâf, Siccîn, Dâbbetülarz, Kerûbiyyûn, hâffûn ve sâffûn, hamele-i Arş, Sûr, Kirâmen Kâtibîn, burak, huri, gılman, mukarreb, ahsen-i takvîm, ilm-i hey’et, teşrih, marifetullah) yeniden açıklanmadı; “hey’et” ve “teşrih” sözlük karşılığıyla “astronomi” ve “anatomi” oldu.
+- Seyyid Şerîf Cürcânî’ye ilk geçişte ölüm tarihi verildi (ö. 816/1413); Gazzâlî’nin tarihi önceki bölümlerde verildiği için tekrarlanmadı.
+- Sözlüğe 23 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 32 (Tenbîh başlığı, tam sayfa levhanın yazımı).
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 16–17 denizlerin, yer katlarının ve sâkinlerinin adları; öküzün adı “Leyûnân”.
+- s. 17 “hışmından”, “ahaff ve edakk”; s. 18 “Sûr-ı İsrâfîliñ”, “reng ü dûd u harâretsiz”; s. 21 “hey’et-i hükemâyı tuyurdugıçün”.
+- s. 22–23 levhalarının kenar yazıları silik; dipnotta yalnız okunabilen başlıca yazılar anıldı.
