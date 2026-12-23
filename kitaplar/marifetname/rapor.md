@@ -4216,3 +4216,79 @@ Dosya: `sadelestirilmis/33-fenn-i-evvel-bab-1-fasl-1-2.md`.
 - Columbia s. 7 “meselâ bitdikde”, s. 8 “mahabbet-i asliyye-i hükmiyye”, s. 9 “cevher-i mütekattıra”.
 - s. 30 gazelde “atıla yüñler gibi” ve “sanki”; şiirin Niyâzî-i Mısrî’ye nispeti divandan doğrulanmalı.
 - Şeklin sol yarısındaki silik yazılar okunamadı.
+
+## 34 · Fenn-i Evvel, Bâb-ı Evvel, Fasl-ı Sâlis (s. 30–38)
+
+Dosya: `aktarim/34-fenn-i-evvel-bab-1-fasl-3.md`. Kaynak: PDF s. 45–53 (matbu s. 30–38, sayfa + 15). Eşleme s. 30 ve s. 38’in süslü sayfa numaralarında doğrulandı; aradaki sayfalar metnin akışıyla kesintisizdir.
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 30, varlık dairesi şeklinin altındaki «﴿فصل ثالث﴾» başlığı. Öncesi (gazel, kapanış paragrafı, şekil) 33. bölüme aittir (33, dn. 17 ve 19).
+- **Bitiş:** s. 38’in son satırı, “… hendeseye nevbet gelmişdir”. Aynı satırda «﴿فصل رابع﴾» başlar; o kısım 35. bölüme aittir (dn. 22).
+- **Manzûme:** Faslın içinde ve bitiş sınırında manzûme yoktur. s. 30’un başındaki gazel Fasl-ı Sânî’nindir.
+- Yapı: tanıtım cümlesi ve on nev‘: 1. sayı ve kesir (s. 30–31), 2. basamaklar ve işlem tanımları (s. 31), 3. toplama (s. 31–32), 4. çıkarma (s. 32), 5. iki katını alma (s. 32–33), 6. yarıya bölme (s. 33), 7. çarpma (s. 33–34), 8. bölme (s. 34–35), 9. kök ve kesirler (s. 35–37), 10. bilinmeyenler (s. 37–38).
+- PDF s. 45–53 200 dpi görüntüye çevrildi (`scratchpad/s34/`), her metin sayfası üç örtüşen şeritle 1,3 kat okundu; tablolar, kesir şekilleri ve şüpheli yerler 1,7–3 kat büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri baskıdaki yerindedir; hepsi (s. 31–38) cümle ortasına düşer, aktarımda paragraf orada bölünür.
+
+### Tablolar ve örnekler
+
+- On tablo vardır: basamak adları (s. 31); üç sayının toplamı, kitap fiyatlarının toplamı, çıkarma (s. 32); iki katını alma, yarıya bölme, çarpım cetveli (s. 33); 63043 × 5 ve 63043 × 500 (s. 34); 9789 ÷ 14 (s. 35). Her biri aktarımda ilgili cümlenin ardında `[Tablo: …]` paragrafıdır, bütün rakamları dipnottadır (dn. 2–4, 6–9, 12, 13, 15). Baskıda tablolar metnin yanındaki kutulardadır; iki katını alma tablosu, sözünü eden cümleden sonraki sayfadadır.
+- Metindeki bütün işlemler yeniden hesaplandı. Hatalı ya da eksik çıkan yerler:
+  - s. 32 çıkarma anlatımında, komşu basamaktan bir alma kuralının bir parçası düşmüştür (dn. 5).
+  - s. 33 yarıya bölme tablosunda sonuç 43651562 dizilmiştir; doğrusu 4365156½ (dn. 8).
+  - s. 33 birler çarpımının üçüncü kısmının tanımı düşmüş, “sâniyesi mi’ât mertebesidir” sözünde iki örnek birbirine karışmıştır (dn. 10).
+  - s. 33 “üç yüz yigirmi dört” ve “biñ iki yüz seksen” sonuçlarının örnekleri yoktur (dn. 11).
+  - s. 35 bölme şeklinde üçüncü hane 056 yerine 065 dizilmiştir; 140 sayısının neyi gösterdiği belli değildir (dn. 15).
+  - s. 36 kesir şekillerinde tam sayılar ve sıfırlar eksiktir, 5/6 ve 3/4 yanlış dizilmiştir (dn. 17).
+  - s. 37 “beş ve südüs”, “beş seb‘a” (dn. 18); s. 38 “erba‘adır”, “nesneyi” (dn. 19), “ol sahîh” (dn. 20).
+- Aktarımda bu yerler baskıdaki gibi kaldı, dipnotta belirtildi.
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri (s. 30 «واحد», s. 32 «ايدوب», s. 34 «اولنه», s. 36 «بر», s. 38 «اولان»), s. 33’ün altındaki forma işareti («ـ ٥ ـ تعبيرنامه», “Ma‘rifetnâme” olmalı), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~5.420, sadeleştirme ~4.750.
+- Dipnot: 22. Başlık: 11. Düz paragraf: 48 (10 tablo paragrafı dahil). Sayfa imi: 9. Blok alıntı: yok. Metindeki ✱: 54; «…»: 1.
+- `[?]` yoktur. Tahmini okuma: 20 satır (7’si zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 30 | «منطق» | muntak | “mantık” değil; esammın karşıtı olan hesap terimi. |
+| 31 | «اعداد نجه» | a‘dâdınca | Ayrı dizilmiş; “sayıları kadar”. |
+| 32 | «هرتبهٔ ثانيه» | mertebe-i sâniye | Baş harf bozuk dizilmiş. |
+| 32 | «سابقى جنبنده» | sâbıkı cenbinde | **Zayıf.** “cinsinde”. |
+| 32 | «ديللى دفتر» | dilli defter | **Zayıf.** “dîlli”; adın kökeni doğrulanmadı. |
+| 32 | «واحد باقى برله» | vâhid-i bâkî birle | “vâhid bâkî”. |
+| 32 | tablo | mîzânın alt rakamı | “9” ya da “6” görünür; hesaba göre 5. |
+| 33 | «منصف مجتمع» | munassaf-ı müctemi‘ | **Zayıf.** Yarıya bölünen sayının toplamı. |
+| 33 | «ضعف وميزانى» | zı‘f-ı mîzânı | Fazladan «و» dizilmiş sayıldı. |
+| 33 | «بو شكل ميزانى متكفلدر» | bu şekl mîzânı mütekeffildir | **Zayıf.** “bu şekl-i mîzânî”; sonucu tablo üstlenir. |
+| 33 | «سمتنه» | semtine | **Zayıf.** “semiyyine” (adaşına) kastedilmiş olabilir; ikisinde de anlam “birlerdeki karşılığı”. |
+| 34 | «اكوب» | egüb | Çizgiyi eğip. |
+| 35 | «عدوافنا» | ‘add ü ifnâ | Bitişik dizilmiş. |
+| 35 | «قچن» | kaçan | Ne zaman ki. |
+| 36 | «آنسزين» | ansızın | **Zayıf.** “anıñsızın” (onsuz) anlamında; sadeleştirmede “bulunmasa da”. |
+| 36 | «نيه» | niye | Neye. |
+| 37 | «مضبوط ومحفوظ ومبارك» | mazbût ve mahfûz ve mübârek | Noktalar silik. |
+| 38 | «مجمولاتك» | mechûlâtıñ | Mîm, he yerine dizilmiş. |
+| 38 | «ظرفك» | tarafıñ | Fazla nokta. |
+| 38 | «متناسبة الفروع» | mütenâsibetü’l-fürû‘ | **Zayıf.** “mütenâsibetü’l-ferd” gibi bir ad da olabilir. |
+
+## 34 · Sadeleştirme
+
+Dosya: `sadelestirilmis/34-fenn-i-evvel-bab-1-fasl-3.md`.
+
+- Başlıklar `### Üçüncü Fasıl`, `#### Birinci Tür` … `#### Onuncu Tür`. Tablolar “Burada … vardır.” cümlesiyle, rakamları dipnotta. Okunacak metinde rakam yoktur; sayılar ve kesirler yazıyladır.
+- Arapça sayı adları (isneyn, hums, süb‘ …) Türkçe sayıya çevrildi. “Ulûf-ı ulûf” basamakları “milyonlar, on milyonlar, yüz milyonlar” diye yazıldı, yazarın adlandırması dipnottadır.
+- Hesabın açıkça gösterdiği dizgi hataları düzeltildi ve `[Sadeleştiren notu]` ile belirtildi (dn. 8, 10, 18, 19, 20). Düşmüş parçalar tamamlanmadı (dn. 5, 10, 11).
+- s. 34’te bölmenin tanımı “maksûmun ‘aleyhden ekall ve nâkıs gele” sözü, aynı paragraftaki 13 ÷ 4 örneğine göre “bölünenden, bölenden az bir farkla eksik kalsın” diye açıldı.
+- s. 36’nın kesir şekilleri tek cümleyle, sözle anlatıldı (dn. 17). Bu cümledeki “Baskıda bunun ardından” sözü sadeleştirenindir.
+- Metindeki ✱ (54), «…» (1), başlık (11), düz paragraf (48), sayfa imi (9) ve dipnot (22) aktarımla aynı sıradadır. Rıtl’a yaklaşık karşılık verildi.
+- `hazirla.py` 490 parça, 4.753 kelime (~37 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» ve `[Tablo` sızıntısı yoktur.
+- Sözlüğe 32 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 34 (sayı tabloları ve işlem örnekleri).
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 32 çıkarma anlatımı ve s. 33’teki örneksiz iki çarpma: düşen parçalar başka bir nüshadan (ör. Columbia) tamamlanabilir.
+- s. 33 “semtine”, “munassaf-ı müctemi‘”; s. 36 “ansızın”; s. 38 “mütenâsibetü’l-fürû‘”.
