@@ -32,6 +32,8 @@ NEON, SR = KOK / "iterasyonlar/neon", 48000
 GUNCEL = {"seslendir.py": "colab/seslendir.py", "olcum.py": "metin/olcum.py"}  # eski paketten alınmaz
 # Tek kelimelik cümle tek başına bozuk üretiliyor ("Önsöz" -> "bensöz"); bir cümlenin sonunda üretilip duraktan kesilir
 TASIYICI = ["Erzurumlu İbrahim Hakkı, Marifetname. {}", "Birinci bölüm. {}"]
+# Kusur cümlenin ilk kelimesindeyse ("Onlar" -> "on onlar") cümle bir taşıyıcının ardından üretilir, baş kısmı kesilir
+BAS_TASIYICI = "Birinci bölüm. {}"
 DEFTER = KOK / "deneyler/neon-onarim.tsv"
 
 
@@ -96,6 +98,11 @@ def paket(a):
                     okunus = okunus.replace(eski, yeni)
                 for t in range(a.tohum, a.tohum + a.adet):
                     parcalar.append({**p, "id": f"{no}_{pid}_v{v}_t{t}", "okunus": okunus, "tohum_bas": t})
+            if len(p["okunus"].split()) > 1 and sade(p["okunus"].split()[0]) in kusurlular(no)[pid]:
+                def basla(c):
+                    return BAS_TASIYICI.format(c[0].replace("i", "İ").upper() + c[1:])
+                parcalar += [{**p, "id": f"{no}_{pid}_b0_t{t}", "metin": basla(p["hedef"]), "hedef": basla(p["hedef"]),
+                              "okunus": basla(okunus), "tohum_bas": t} for t in range(a.tohum, a.tohum + a.adet)]
             if len(p["okunus"].split()) == 1:
                 for v, kalip in enumerate(TASIYICI):
                     c = kalip.format(p["okunus"][0].replace("i", "İ").upper() + p["okunus"][1:])
@@ -139,14 +146,18 @@ def kur(no):
     print(f"ornek{no}: yeniden kuruldu, {simdi:.0f} sn")
 
 
-def son_kelimeyi_kes(yol, cikti):
-    """Taşıyıcı cümlenin son durağından sonrasını ayırır; durak ya da ardında kelime yoksa False."""
+def tasiyiciyi_kes(yol, cikti, bastan=False):
+    """Taşıyıcının son (bastan: ilk) durağından sonrasını ayırır; durak ya da ardında kelime yoksa False."""
     x = coz(yol)
     n = SR // 100
     ses = np.sqrt(np.mean(x[:len(x) // n * n].reshape(-1, n) ** 2, axis=1)) > 0.0126  # 10 ms, -38 dB
     dolu = np.flatnonzero(ses)
     ara = [k for k in range(1, len(dolu)) if dolu[k] - dolu[k - 1] > 12] if len(dolu) else []
     ara = [k for k in ara if dolu[-1] - dolu[k] >= 25]  # kelimenin içindeki kısa kapanış durak sayılmaz
+    if bastan:  # "Birinci bölüm." en az 0,6 sn sürer ve ardında belirgin bir durak vardır
+        ara = [k for k in ara if dolu[k] - dolu[k - 1] > 18 and dolu[k - 1] - dolu[0] >= 60][:1]
+        if ara and dolu[ara[0] - 1] - dolu[0] > 200:
+            return False
     if not ara:
         return False
     y = x[max(0, dolu[ara[-1]] - 5) * n:min(len(x), (dolu[-1] + 8) * n)].copy()
@@ -191,9 +202,10 @@ def duyuldu_mu(kayitlar):
 def sec(a):
     d, cikti = KOK / f"iterasyonlar/{a.konu}", NEON / f"{a.konu}.jsonl"
     adaylar = {p["id"]: p for p in oku(d / "sonuc.json")["parcalar"]}
-    tasiyan = {i for i in adaylar if i.split("_")[2].startswith("k")}
+    tasiyan = {i for i in adaylar if i.split("_")[2][0] in "kb"}
     adaylar = {i: p for i, p in adaylar.items()
-               if i not in tasiyan or son_kelimeyi_kes(d / "secilen" / f"{i}.opus", d / "kesik" / f"{i}.opus")}
+               if i not in tasiyan or tasiyiciyi_kes(d / "secilen" / f"{i}.opus", d / "kesik" / f"{i}.opus",
+                                                    i.split("_")[2][0] == "b")}
 
     def ses(i):
         return d / ("kesik" if i in tasiyan else "secilen") / f"{i}.opus"
