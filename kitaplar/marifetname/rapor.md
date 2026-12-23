@@ -4292,3 +4292,65 @@ Dosya: `sadelestirilmis/34-fenn-i-evvel-bab-1-fasl-3.md`.
 
 - s. 32 çıkarma anlatımı ve s. 33’teki örneksiz iki çarpma: düşen parçalar başka bir nüshadan (ör. Columbia) tamamlanabilir.
 - s. 33 “semtine”, “munassaf-ı müctemi‘”; s. 36 “ansızın”; s. 38 “mütenâsibetü’l-fürû‘”.
+
+## 35 · Fenn-i Evvel, Bâb-ı Evvel, Fasl-ı Râbi‘ (s. 38–44)
+
+Dosya: `aktarim/35-fenn-i-evvel-bab-1-fasl-4.md`. Kaynak: PDF s. 53–59 (matbu s. 38–44, sayfa + 15). Eşleme s. 39, 42, 43, 44 ve 45’in süslü sayfa numaralarında doğrulandı.
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 38’in son satırının ortasındaki «﴿فصل رابع﴾» başlığı. Aynı satırın başı 34. bölüme aittir (dn. 1).
+- **Bitiş:** metin s. 42’nin üst yarısında, “… ma‘rifet-i Mevlâya mu‘în ola” sözüyle biter; sayfanın altı boştur. s. 43–44 tam sayfa levhadır. Bâb-ı Evvel’de beşinci fasıl yoktur: s. 45 (PDF s. 60) «باب ثانى» başlığıyla başlar, orası 36. bölüme aittir (dn. 14).
+- **Manzûme:** Faslın içinde ve sınırlarında manzûme yoktur.
+- Yapı: tanıtım cümlesi ve dört nev‘: 1. nokta, çizgi, yüzey, cisim (s. 39); 2. üçgen, dörtgen, açı, daire (s. 39–40); 3. küp, silindir, koni, küre ve hareket (s. 40–41); 4. alan, hacim ve yükseklik ölçme (s. 41–42).
+- Sayfalar 200 dpi görüntüye çevrildi (`scratchpad/s35/`), metin sayfaları dört örtüşen şeritle 1,4 kat okundu; levhalar 1,6 kat, şüpheli yerler 2,4–4 kat büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- s. 39–42 imleri cümle ortasına düşer, aktarımda paragraf orada bölünür.
+
+### Şekiller ve ölçü kuralları
+
+- Metnin içinde şekil ve harfli ispat (“elif-be hattı” gibi) yoktur. Şekiller iki levhadadır.
+- **s. 43:** “el-Eşkâlü’l-hendesiyye” levhası. Tek `[Şekil: …]` paragrafı; üzerindeki adlar dn. 15’te sıralandı.
+- **s. 44:** Dünya’nın gölgesi, gölge türleri ve minare–kuyu şekli. `[Şekil: …]` paragrafının ardından açıklayıcı yazılar altı ayrı paragrafta aktarıldı (dn. 16–18). Levhanın tutulma şekilleri, sonraki bâbın (âlemin küreliği) konusuna hazırlıktır.
+- Kurallar yeniden hesaplandı. Üçgen, kare, dikdörtgen, eşkenar dörtgen, çokgen, daire (π ≈ 22/7), silindir, koni, küre yüzeyi ve hacmi ile yükseklik ölçme yolları tutarlıdır. Not edilen yerler:
+  - s. 41 şibh-i mu‘ayyen (paralelkenar) için verilen kural, köşegenlerin dik kesişmediği durumda tam sonuç vermez. İçerik şüphesi sayıldı, metin değiştirilmedi.
+  - s. 42 küre hacminin ikinci yolu birinciyle uyuşmaz: çap 1 alınırsa ilk yol yaklaşık 0,524, ikinci yol yaklaşık 0,480 verir (dn. 10).
+- Dizgi hataları: s. 39 «جسيم» (dn. 2), «خط مستويده» (dn. 3), «منفرج الزوايه»; s. 40 «بوسطح» (dn. 6); s. 42 «مثلثنه» (dn. 9), «نصف ايدوب» (dn. 11), fazladan «اول مرتفعك» (dn. 12).
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri (s. 38 «اولان», s. 40 «ابطأدر»), s. 41’in altındaki forma işareti («ـ ٦ ـ معرفتنامه»), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~2.510, sadeleştirme ~2.250.
+- Dipnot: 18. Başlık: 5. Düz paragraf: 21 (2 şekil paragrafı dahil). Sayfa imi: 7. Blok alıntı: yok. Metindeki ✱: 13; «…»: 1.
+- `[?]` yoktur. Tahmini okuma: 11 satır (5’i zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 39 | «محدبيدر» | muhaddebidir | **Zayıf.** “Bükülme” anlamında “tahaddüb” olabilir. |
+| 39 | «غاياتيله» | gâyâtıyla | Sınırlarıyla; ardından “bir gâyetinden öbür gâyetine” gelir. |
+| 40 | «محيطه اولور» | muhît olur | **Zayıf.** Fazla “he” dizilmiş sayıldı. |
+| 40 | «بر جسمنده» | bir cisminde | “bir cismde” beklenir. |
+| 41 | «حركتن» | hareketin | **Zayıf.** “hareketi” olabilir; anlam değişmez. |
+| 41 | «معين» | mu‘ayyen | Eşkenar dörtgenin geometri terimi; “mu‘în” değil. |
+| 41 | «نصف قطرلرين نصف مجموعى» | nısf-ı kutrların nısf-ı mecmû‘-ı | Hesaba göre. |
+| 42 | «مثلثنه» | sülüsine | Hesaba göre (dn. 9). |
+| 42 | «وتسعين» | ve tüs‘ayn | **Zayıf.** “tis‘în” (doksan) anlam vermez (dn. 10). |
+| 42 | «نصف ايدوب» | nasb idüb | İşleme göre (dn. 11). |
+| 44 | «بويله» / «بويتله» | böyle | **Zayıf.** İkinci şeklin altında kelime bozuktur; “bu şekille” olabilir. |
+
+## 35 · Sadeleştirme
+
+Dosya: `sadelestirilmis/35-fenn-i-evvel-bab-1-fasl-4.md`.
+
+- Başlıklar `### Dördüncü Fasıl`, `#### Birinci Tür` … `#### Dördüncü Tür`. Geometri terimlerinin bugünkü karşılığı kullanıldı, Osmanlıcası ilk geçişte ayraçta verildi. Okunacak metinde rakam ve şekil harfi yoktur.
+- “Kutr” dairede “çap”, dörtgende “köşegen”; “veter” dairede “kiriş”, üçgende “karşı kenar”; “sehm” dairede “ok”, silindir ve konide “eksen” oldu. Mütesâviyü’l-adlâ‘ çokgenler “düzgün” diye karşılandı.
+- Cümlenin ya da hesabın açıkça gösterdiği dizgi hataları düzeltildi ve `[Sadeleştiren notu]` ile belirtildi (dn. 3, 6, 9, 11, 12). İçerikle ilgili yerler değiştirilmedi.
+- s. 44’ün açıklamalarına “Levhanın birinci şekli şunu söyler” gibi kısa girişler eklendi; gölgenin üç biçimini anlatan ikinci cümle çizimlerin anlatımıdır (dn. 17).
+- Metindeki ✱ (13), «…» (1), başlık (5), düz paragraf (21), sayfa imi (7) ve dipnot (18) aktarımla aynı sıradadır.
+- `hazirla.py` 216 parça, 2.247 kelime (~17 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 41 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 35 (açıklamalı levhalar ve geometri terimleri).
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 42 küre hacminin ikinci yolu (“tüs‘ayn”) ve s. 39 açı tanımındaki “muhaddebidir”: başka bir nüshayla karşılaştırılabilir.

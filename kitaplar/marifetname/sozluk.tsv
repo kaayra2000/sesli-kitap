@@ -945,3 +945,44 @@ me’haz / vâsıta (hisâb)	kaynak sayı (mehaz) / ara sayı (vasıta)	38
 rıtl	rıtl: yaklaşık dört yüz gramlık ağırlık ölçüsü	38
 müsa‘‘ar / si‘r / müsemmen / semen	fiyatı bilinen mal / fiyat / bedeli istenen mal / bedel	38
 mütenâsibetü’l-fürû‘	ortası tekrarlanan orantı (mütenasibetü’l-füru)	38
+hendese	geometri (hendese)	38
+nokta / hatt / sath (hendese)	nokta / çizgi (hat) / yüzey (satıh)	39
+hatt-ı müstakîm / hatt-ı münhanî	doğru çizgi (hatt-ı müstakim) / eğri çizgi (hatt-ı münhani)	39
+mütevâzî / gayr-ı mütevâzî	paralel (mütevazi) / paralel olmayan	39
+sath-ı müstevî	düz yüzey (düzlem)	39
+sath-ı müstedîr	yuvarlak (müstedir) yüzey	39
+küre-i musmete / küre-i mücevvefe	içi dolu küre / içi boş küre	39
+sath-ı muhaddeb / sath-ı muka‘‘ar	dış bükey yüzey / iç bükey yüzey	39
+şekl-i musattah / şekl-i mücessem	düzlem şekil / üç boyutlu şekil	39
+müselles	üçgen (müselles)	39
+mütesâviyü’l-adlâ‘ / mütesâviyü’s-sâkayn / muhtelifü’l-adlâ‘	eşkenar / ikizkenar / çeşitkenar (üçgen); çokgende: düzgün	39
+kâ’imü’z-zâviye / münfericü’z-zâviye / hâddü’z-zevâyâ	dik açılı / geniş açılı / dar açılı (üçgen)	39
+zü’l-erba‘a / kesîrü’l-adlâ‘	dörtgen / çokgen	39
+murabba‘ (hendese)	kare (murabba)	39
+müstatîl	dikdörtgen (müstatil)	39
+mu‘ayyen / şibh-i mu‘ayyen	eşkenar dörtgen (muayyen) / paralelkenar (şibh-i muayyen)	39
+münharif	yamuk (münharif)	39
+zâviye / zâviye-i musattaha / zâviye-i mücesseme	açı (zaviye) / düzlem açı / cisim açısı	39
+zâviye-i kâ’ime / hâdde / münferice	dik açı (zaviye-i kaime) / dar açı (zaviye-i hadde) / geniş açı (zaviye-i münferice)	40
+‘amûd (hendese)	dikme (amut)	40
+dâ’ire / muhît / merkez	daire / çevre (muhit; kürede: yüzey) / merkez	40
+kutr / nısf-ı kutr	çap (kutur) / yarıçap; çokgende: karşılıklı kenar ortalarını birleştiren çizgi, dörtgende: köşegen	40
+veter	kiriş (veter); üçgende: karşı kenar	40
+kıt‘a (hendese) / kavs	daire parçası (kıta) / yay (kavis)	40
+ceyb-i müstevî / ceyb-i ma‘kûs, sehm / ceyb-i mutlak	düz sinüs (ceyb-i müstevi) / ters sinüs (ceyb-i makûs), ok (sehim) / tam sinüs (ceyb-i mutlak: yarıçap)	40
+muka‘‘ab	küp (mikâp)	40
+üstüvâne / mahrût	silindir (üstüvane) / koni (mahrut)	40
+sehm (üstüvâne, mahrût)	eksen	40
+dâ’ire-i ‘azîme / dâ’ire-i sagîre	büyük daire / küçük daire	40
+mihver	eksen (mihver)	40
+mıntıka	kürenin kuşağı (mıntıka): iki kutbun arasını ortadan bölen büyük daire	40
+medâr	yörünge (medar)	40
+hareket-i vaz‘iyye	yerinden ayrılmadan dönme	40
+hareket-i basîta, müteşâbihe / hareket-i muhtelife	basit (basita), düzgün (müteşabihe) hareket / değişken (muhtelife) hareket	41
+hareket-i müfrede / hareket-i mürekkebe	tek (müfrede) hareket / bileşik (mürekkebe) hareket	41
+sâ‘at-i nücûmiyye	yıldız saati	41
+misâha	alan (mesaha)	41
+maskat-ı hacer	yüksek bir şeyin tepesinden bırakılan taşın düşeceği yer, dibi	42
+rumh	mızrak	42
+zıll-i üstüvânî / zıll-i mahrûtî / ‘aks-i mahrûtî	silindir biçiminde gölge / koni biçiminde gölge / ters koni biçiminde gölge	44
+inhidâb-ı mâ	suyun kabarıklığı (yüzeyinin bükeyliği)	44
