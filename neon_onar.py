@@ -86,6 +86,7 @@ def paket(a):
             if len(p["okunus"].split()) == 1:
                 for v, kalip in enumerate(TASIYICI):
                     c = kalip.format(p["okunus"][0].replace("i", "İ").upper() + p["okunus"][1:])
+                    c += "." if c[-1].isalpha() else ""
                     parcalar += [{**p, "id": f"{no}_{pid}_k{v}_t{t}", "metin": c, "hedef": c, "okunus": c, "tohum_bas": t}
                                  for t in range(a.tohum, a.tohum + a.adet)]
     # Yan yana aynı cümle gelmesin: Neon komşu kesitleri karıştırmasın
