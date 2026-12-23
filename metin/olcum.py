@@ -80,7 +80,14 @@ def _sade_kelime(w: str) -> str:
     w = re.sub(r"(.)\1", r"\1", w)
     w = re.sub(r"(?<=[aeıioöuü])[gy](?=[aeıioöuü])", "", w)                                          # oldugına/olduğuna
     w = re.sub(r"(.)\1", r"\1", w.replace("u", "ı").replace("ü", "i"))                              # bilür/bilir
+    w = re.sub(r"ı(?=[^aeıioöuü]*$)", "i", w)                                                         # nurı/nuri
     return w[:-1] + w[-1:].translate(str.maketrans("bdcg", "ptçk"))
+
+
+def _ayni(s: str, x: str) -> bool:
+    """Aynı kelime mi? Sondaki çift ünsüzün arasına giren ünlü Türkçede olağan söyleyiştir (cism/cisim, fehm/fehem)."""
+    return s == x or s == re.sub(r"(?<=[^aeıioöuü])[ie](?=[^aeıioöuü]$)", "", x) or x == re.sub(
+        r"(?<=[^aeıioöuü])i(?=[^aeıioöuü]$)", "", s)                                                  # beyit/beyt
 
 
 def _karsilik(ref: str, hyp: str) -> list[tuple[str, str]]:
@@ -117,6 +124,6 @@ def yanlis_kelimeler(ref: str, whisper: str, ctc: str) -> list[list[str]]:
     c = []
     for (w, x), (_, y) in zip(_karsilik(ref, whisper), _karsilik(ref, ctc)):
         s, a, b = _sade_kelime(w), _sade_kelime(x), _sade_kelime(y)
-        if len(s) >= 3 and w != "ile" and s != a and s != b and distance(a, b) <= min(distance(s, a), distance(s, b)):
+        if len(s) >= 3 and w != "ile" and not _ayni(s, a) and not _ayni(s, b) and distance(a, b) <= min(distance(s, a), distance(s, b)):
             c.append([w, x, y])
     return c

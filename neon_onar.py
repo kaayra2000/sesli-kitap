@@ -138,9 +138,17 @@ def sec(a):
     def agir(k):  # rahatsız edici kusur toplamı; duyulmadıysa elenir
         return sum(b["onem"] for b in k["kusurlar"] if b["onem"] >= 2) if k.get("duydum") else 99
 
+    def hafif(k):
+        return sum(b["onem"] for b in k["kusurlar"])
+
     kume = {}
-    for i in adaylar:
-        kume.setdefault("_".join(i.split("_")[:2]), []).append(i)
+    for i, p in adaylar.items():
+        no, pid = i.split("_")[:2]
+        if pid in kusurlular(no):  # önceki turda onarılan cümleye dokunulmaz
+            kume.setdefault(f"{no}_{pid}", []).append(i)
+        # Kelime kuralı üretimden sonra güncellenmiş olabilir: güncel hâliyle yeniden hesaplanır
+        p["yanlis_kelime"] = yanlis_kelimeler(p.get("hedef", p["okunus"]), p["whisper"]["duyulan"] if isinstance(
+            p.get("whisper"), dict) and "duyulan" in p["whisper"] else p["duyulan"], p.get("ctc_duyulan") or "")
 
     def kaba(i):
         p = adaylar[i]
@@ -152,14 +160,12 @@ def sec(a):
     ilk = {k["id"]: k for k in tur_kos([bul[v[n]] for n in range(3) for v in kume.values() if n < len(v)], cikti, 0, 45,
                                        a.model, a.kosut)}
     duyuldu_mu(ilk.values())
-    sira = {c: sorted((i for i in v if i in ilk), key=lambda i: (agir(ilk[i]), kaba(i)[:4], -ilk[i].get("dogallik", 0)))
+    sira = {c: sorted((i for i in v if i in ilk), key=lambda i: (agir(ilk[i]), kaba(i)[:4], hafif(ilk[i]), -ilk[i].get("dogallik", 0)))
             for c, v in kume.items()}
 
     def gecti(i):
-        no, pid = i.split("_")[:2]
         ks = [ilk[i]] + ([son[i]] if i in son else [])
-        return all(agir(k) == 0 for k in ks) and not adaylar[i].get("yanlis_kelime") and not (
-            {sade(w) for k in ks for b in k["kusurlar"] for w in b["kelime"].split()} & set(kusurlular(no).get(pid, [])))
+        return all(agir(k) == 0 for k in ks) and not adaylar[i].get("yanlis_kelime")
     # En iyi aday tek başına bir daha dinletilir; kalırsa sıradaki
     son = {}
     for n in range(2):
@@ -195,7 +201,9 @@ def sec(a):
     with DEFTER.open("a", encoding="utf-8") as f:
         f.write("\n".join(satirlar) + "\n")
     for no in asil:
-        yaz(NEON / f"{no}.acik.json", acik.get(no, {}))
+        # Bu turda bulunmayan açık cümleler listede kalır
+        onceki = {pid: w for pid, w in kusurlular(no).items() if f"{no}_{pid}" not in sira}
+        yaz(NEON / f"{no}.acik.json", onceki | acik.get(no, {}))
         kur(no)
     print("açık kalan:", sum(len(v) for v in acik.values()))
 
