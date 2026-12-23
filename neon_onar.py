@@ -29,6 +29,8 @@ from olcum import yanlis_kelimeler  # noqa: E402
 
 NEON, SR = KOK / "iterasyonlar/neon", 48000
 GUNCEL = {"seslendir.py": "colab/seslendir.py", "olcum.py": "metin/olcum.py"}  # eski paketten alınmaz
+# Tek kelimelik cümle tek başına bozuk üretiliyor ("Önsöz" -> "bensöz"); bir cümlenin sonunda üretilip duraktan kesilir
+TASIYICI = ["Erzurumlu İbrahim Hakkı, Marifetname. {}", "Birinci bölüm. {}"]
 DEFTER = KOK / "deneyler/neon-onarim.tsv"
 
 
@@ -81,6 +83,11 @@ def paket(a):
                     okunus = okunus.replace(eski, yeni)
                 for t in range(a.tohum, a.tohum + a.adet):
                     parcalar.append({**p, "id": f"{no}_{pid}_v{v}_t{t}", "okunus": okunus, "tohum_bas": t})
+            if len(p["okunus"].split()) == 1:
+                for v, kalip in enumerate(TASIYICI):
+                    c = kalip.format(p["okunus"][0].replace("i", "İ").upper() + p["okunus"][1:])
+                    parcalar += [{**p, "id": f"{no}_{pid}_k{v}_t{t}", "metin": c, "hedef": c, "okunus": c, "tohum_bas": t}
+                                 for t in range(a.tohum, a.tohum + a.adet)]
     # Yan yana aynı cümle gelmesin: Neon komşu kesitleri karıştırmasın
     parcalar.sort(key=lambda p: p["id"].split("_")[::-1])
     is_ = {**temel, "konu": a.konu, "parcalar": parcalar}
@@ -118,6 +125,26 @@ def kur(no):
     print(f"ornek{no}: yeniden kuruldu, {simdi:.0f} sn")
 
 
+def son_kelimeyi_kes(yol, cikti):
+    """Taşıyıcı cümlenin son durağından sonrasını ayırır; durak ya da ardında kelime yoksa False."""
+    x = coz(yol)
+    n = SR // 100
+    ses = np.sqrt(np.mean(x[:len(x) // n * n].reshape(-1, n) ** 2, axis=1)) > 0.0126  # 10 ms, -38 dB
+    dolu = np.flatnonzero(ses)
+    ara = [k for k in range(1, len(dolu)) if dolu[k] - dolu[k - 1] > 12] if len(dolu) else []
+    ara = [k for k in ara if dolu[-1] - dolu[k] >= 25]  # kelimenin içindeki kısa kapanış durak sayılmaz
+    if not ara:
+        return False
+    y = x[max(0, dolu[ara[-1]] - 5) * n:min(len(x), (dolu[-1] + 8) * n)].copy()
+    k = int(0.03 * SR)
+    y[:k] *= np.linspace(0, 1, k)
+    y[-k:] *= np.linspace(1, 0, k)
+    cikti.parent.mkdir(exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "libopus",
+                    "-b:a", "96k", str(cikti)], input=y.tobytes(), check=True)
+    return True
+
+
 def duyuldu_mu(kayitlar):
     """Kota biterse ya da Neon sesi alamazsa yarım sonuç yazılmaz; yeniden çalıştırınca biten dinlemeler atlanır."""
     n = sum(bool(k.get("duydum")) for k in kayitlar)
@@ -128,8 +155,13 @@ def duyuldu_mu(kayitlar):
 def sec(a):
     d, cikti = KOK / f"iterasyonlar/{a.konu}", NEON / f"{a.konu}.jsonl"
     adaylar = {p["id"]: p for p in oku(d / "sonuc.json")["parcalar"]}
-    isler = [{"id": i, "ses": str(d / "secilen" / f"{i}.opus")}
-             for i in adaylar]
+    tasiyan = {i for i in adaylar if i.split("_")[2].startswith("k")}
+    adaylar = {i: p for i, p in adaylar.items()
+               if i not in tasiyan or son_kelimeyi_kes(d / "secilen" / f"{i}.opus", d / "kesik" / f"{i}.opus")}
+
+    def ses(i):
+        return d / ("kesik" if i in tasiyan else "secilen") / f"{i}.opus"
+    isler = [{"id": i, "ses": str(ses(i))} for i in adaylar]
     asil = {no: {p["id"]: p for p in is_json(no)["parcalar"]} for no in {i.split("_")[0] for i in adaylar}}
     for x in isler:  # Neon'a varyant yazımı değil kitabın okunuşu verilir
         no, pid = x["id"].split("_")[:2]
@@ -186,7 +218,7 @@ def sec(a):
             yedek.mkdir(exist_ok=True)
             if not (yedek / y.name).exists():
                 shutil.copy(y, yedek / y.name)
-            shutil.copy(d / "secilen" / f"{i}.opus", y)
+            shutil.copy(ses(i), y)
         else:
             acik.setdefault(no, {})[pid] = kelimeler
         varyantlar = {}
