@@ -4354,3 +4354,69 @@ Dosya: `sadelestirilmis/35-fenn-i-evvel-bab-1-fasl-4.md`.
 ### Zor yerler (gözden geçirilmeli)
 
 - s. 42 küre hacminin ikinci yolu (“tüs‘ayn”) ve s. 39 açı tanımındaki “muhaddebidir”: başka bir nüshayla karşılaştırılabilir.
+
+## 36 · Fenn-i Evvel, Bâb-ı Sânî, Fasl-ı Evvel (s. 45–51)
+
+Dosya: `aktarim/36-fenn-i-evvel-bab-2-fasl-1.md`. Kaynak: PDF s. 60–66 (matbu s. 45–51, sayfa + 15). Eşleme süslü sayfa numaralarında doğrulandı.
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 45’in başındaki süslü «باب ثانى» başlığı, bâbın tek cümlelik girişi ve «﴿فصل اول﴾» (dn. 1).
+- **Bitiş:** s. 51’in sondan üçüncü satırında, «… وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ» duası. Aynı satırda «﴿فصل ثانى﴾» başlığı gelir; orası 37. bölüme aittir (dn. 25).
+- **Manzûme:** Faslın içinde ve sınırlarında manzûme yoktur.
+- Yapı: altı nev‘: 1. küreliğin kabulü ve Gazzâlî iktibası (s. 45); 2. kürelik delilleri (s. 45–46); 3. yuvarlaklıktan çıkan meseleler (s. 46–47); 4. on büyük daire (s. 47–49); 5. feleklerin katları (s. 49–50); 6. felek-i atlas (s. 51).
+- Sayfalar 200 dpi görüntüye çevrildi (`scratchpad/s36/`), dört örtüşen şeritle 1,5 kat okundu; şüpheli yerler ve şekil 2,2–4 kat büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Sayfa imleri s. 46–50’de cümle ortasına düşer, paragraf orada bölünür. s. 47–48 arasında bölünen “mu‘addilü’n-nehâr” kelimesi s. 48’e alındı (dn. 12).
+
+### Şekil
+
+- s. 50’nin alt yarısında iç içe daireler hâlinde felekler şekli vardır. Metinde tek `[Şekil: …]` paragrafı, sadeleştirmede iki düz cümle; üzerindeki adlar dn. 17’de. Başka şekil yoktur.
+
+### Baskı hataları ve notlar
+
+- s. 45 «عد و عاقل» (dn. 3); s. 46 «انجداب» (dn. 6), «اشكالله»; s. 47 «اولمسيد», «بعصيسى», «وارضه» (dn. 11); s. 48 «مدارت» (üç yerde); s. 49 «دوزيه», «رأس قدمدن» (dn. 14), «وماده» (dn. 16), “dâ’ire-i sâbi‘a”dan sonra yersiz ✱; s. 51 «اياغك» (dn. 19), «وصلم» (dn. 20), «المتكفرين» (dn. 25).
+- s. 51’deki “mu‘addilü’n-nehâr … dâ’ire-i meyl” cümlesi eksik görünür, tamamlanmadı (dn. 18).
+- s. 47’deki üç fıkhî soruyu yazar cevapsız bırakır; not eklenmedi.
+- s. 51’deki Cebrâil haberinin kaynağı tespit edilemedi. Âyet meşhur kırâatle basılmıştır; yazar “nefy ile” okunan şâz kırâate dayanır (dn. 21).
+- Yer merkezli anlatım değiştirilmedi.
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri (s. 46 «هم», s. 48 «دائرهٔ», s. 50 «نوع»), s. 49’un altındaki forma işareti («ـ ٧ ـ معرفتنامه»), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~4.470, sadeleştirme ~4.200.
+- Dipnot: 25. Başlık: 8. Düz paragraf: 20 (şekil paragrafı dahil). Sayfa imi: 7. Blok alıntı: yok. Metindeki ✱: 31; «…»: 6.
+- `[?]` yoktur. Tahmini okuma: 13 satır (5’i zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 45 | «موضعنده دكلدر» | mevzi‘de degildir | Felsefede “mevzû‘da” (bir konuda) kastedilir; sadeleştirmede öyle karşılandı. |
+| 46 | «كواكب ثوابته» | kevâkib-i sevâbite | **Zayıf.** Fazla “he”; “sevâbit” ya da “sâbite” olabilir. |
+| 46 | «ايديجك» | idicek | “Ettiği zaman” anlamında; “idiceginiñ” değil. |
+| 46 | «انجداب» | inhidâb | s. 44 levhasına göre (dn. 6). |
+| 47 | «سبع دورانك غروبى» | süb‘-ı deverânıñ gurûbı | **Zayıf.** “süb‘-ı deverân gurûbı” beklenir; anlam değişmez. |
+| 47 | «قوسه‌لر» | kosalar | “Koysalar”; cümleye göre. |
+| 47 | «وارضه» | ve arz | Sonraki cümleye göre (dn. 11). |
+| 49 | «كلم مثال» | kelem-misâl | Lahana; “gül-misâl” olsa mîm bulunmazdı (dn. 15). |
+| 49 | «حال كرات عديده» | hâll kürât-ı ‘adîde | **Zayıf.** “Yerleşmiş” anlamında; “hâl-i kürât” da okunabilir. |
+| 49 | «وماده قائم» | ve mâ’da kâ’im | “Suda”; “mâdde” anlam vermez (dn. 16). |
+| 50 | «كندينه كلوب ربكى» | kendiñe gelüb Rabbiñi | “kendine … Rabbiñi” yazılıdır; şahıs birliği için. |
+| 51 | «منتصفنده دائرهٔ ميل» | muntasafında dâ’ire-i meyl | **Zayıf.** Arada “ve” düşmüş olabilir (dn. 18). |
+| 51 | «حدود ركض شديد» | hudûd-ı rakz-ı şedîd | **Zayıf.** “Şiddetli koşunun son sınırı” diye anlaşıldı (dn. 19). |
+
+## 36 · Sadeleştirme
+
+Dosya: `sadelestirilmis/36-fenn-i-evvel-bab-2-fasl-1.md`.
+
+- Başlıklar `## İkinci Bâb`, `### Birinci Fasıl`, `#### Birinci Tür` … `#### Altıncı Tür`. Astronomi terimlerinin bugünkü karşılığı kullanıldı, başlıcalarının Osmanlıcası ayraçta verildi: gök ekvatoru, tutulum dairesi, meridyen, başucu ve ayakucu noktaları, ılım, gün dönümü. 33 ve 35’teki karşılıklara (en büyük felek, atlas feleği, kuşak, yörünge) uyuldu.
+- Gazzâlî iktibasının bittiği yere “Gazzâlî’nin sözü burada biter” cümlesi eklendi (aktarımdaki “dimişdir”in karşılığı).
+- s. 47’deki üç kişi örneğinde Güneş’in *her gün* yedide bir geç ya da erken battığı açıkça söylendi.
+- Okunacak metinde rakam yoktur. Baskı hataları `[Sadeleştiren notu]` ile belirtildi (dn. 6, 11, 14, 16, 18, 19, 25).
+- Metindeki ✱ (31), «…» (6), başlık (8), düz paragraf (20), sayfa imi (7) ve dipnot (25) aktarımla aynı sıradadır.
+- `hazirla.py` 367 parça, 4.198 kelime (~32 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 48 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 36.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 51 atın koşusu ve eğim dairesi cümleleri: başka bir nüshayla karşılaştırılabilir.
