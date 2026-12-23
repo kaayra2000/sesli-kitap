@@ -13,6 +13,7 @@ varyant metin/okunus.tsv'ye kural olarak alınır.
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -74,6 +75,18 @@ def paket(a):
                 continue
             p = {k: v for k, v in asil[pid].items() if k in ("tur", "sayfa", "metin", "hedef", "okunus", "ara")}
             p.setdefault("hedef", p["okunus"])
+            bolum = [c for c in re.split(r"(?<=[.;!?]) (?=[A-ZÇĞİÖŞÜÂÎÛ])", p["okunus"]) if c.strip()] if a.bol else []
+            if len(bolum) > 1:  # benzer adlar art arda gelince model öncekini yineliyor: cümleler ayrı üretilir, sec birleştirir
+                for k, c in enumerate(bolum):
+                    for v, degis in enumerate([[]] + varyant.get(f"{no}:{pid}", [])):
+                        okunus = c
+                        for eski, yeni in degis:
+                            okunus = okunus.replace(eski, yeni)
+                        if v and okunus == c:
+                            continue
+                        parcalar += [{**p, "id": f"{no}_{pid}~{k}_v{v}_t{t}", "metin": c, "hedef": c, "okunus": okunus,
+                                      "tohum_bas": t} for t in range(a.tohum, a.tohum + a.adet)]
+                continue
             for v, degis in enumerate([[]] + varyant.get(f"{no}:{pid}", [])):
                 if a.yalniz_varyant and not degis:
                     continue
@@ -146,6 +159,28 @@ def son_kelimeyi_kes(yol, cikti):
     return True
 
 
+def birlestir(yollar, cikti, ara=0.38):
+    """Ayrı üretilen cümleleri baş ve sondaki sessizliği kırpıp eşit arayla birleştirir."""
+    x = []
+    for y in yollar:
+        s = coz(y)
+        dolu = np.flatnonzero(np.abs(s) > 0.0126)
+        x += [s[max(0, dolu[0] - SR // 20):dolu[-1] + SR // 12], np.zeros(int(ara * SR), np.float32)]
+    cikti.parent.mkdir(exist_ok=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "libopus",
+                    "-b:a", "96k", str(cikti)], input=np.concatenate(x[:-1]).tobytes(), check=True)
+
+
+def yerlestir(no, pid, kaynak):
+    """Temiz adayı paketteki cümlenin yerine koyar; ilk üretim secilen_ilk/ altında kalır."""
+    y = KOK / f"iterasyonlar/ornek{no}/secilen/{pid}.opus"
+    yedek = y.parent.parent / "secilen_ilk"
+    yedek.mkdir(exist_ok=True)
+    if not (yedek / y.name).exists():
+        shutil.copy(y, yedek / y.name)
+    shutil.copy(kaynak, y)
+
+
 def duyuldu_mu(kayitlar):
     """Kota biterse ya da Neon sesi alamazsa yarım sonuç yazılmaz; yeniden çalıştırınca biten dinlemeler atlanır."""
     n = sum(bool(k.get("duydum")) for k in kayitlar)
@@ -166,7 +201,7 @@ def sec(a):
     asil = {no: {p["id"]: p for p in is_json(no)["parcalar"]} for no in {i.split("_")[0] for i in adaylar}}
     for x in isler:  # Neon'a varyant yazımı değil kitabın okunuşu verilir
         no, pid = x["id"].split("_")[:2]
-        x["okunus"] = asil[no][pid]["okunus"]
+        x["okunus"] = adaylar[x["id"]]["metin"] if "~" in pid else asil[no][pid]["okunus"]
 
     def agir(k):  # rahatsız edici kusur toplamı; duyulmadıysa elenir
         return sum(b["onem"] for b in k["kusurlar"] if b["onem"] >= 2) if k.get("duydum") else 99
@@ -177,11 +212,11 @@ def sec(a):
     kume = {}
     for i, p in adaylar.items():
         no, pid = i.split("_")[:2]
-        if pid in kusurlular(no):  # önceki turda onarılan cümleye dokunulmaz
+        if pid.split("~")[0] in kusurlular(no):  # önceki turda onarılan cümleye dokunulmaz
             kume.setdefault(f"{no}_{pid}", []).append(i)
         # Kelime kuralı üretimden sonra güncellenmiş olabilir: güncel hâliyle yeniden hesaplanır
-        p["yanlis_kelime"] = yanlis_kelimeler(p.get("hedef", p["okunus"]), p["whisper"]["duyulan"] if isinstance(
-            p.get("whisper"), dict) and "duyulan" in p["whisper"] else p["duyulan"], p.get("ctc_duyulan") or "")
+        hedef = p["metin"] if "~" in pid or i in tasiyan else asil[no][pid].get("hedef", asil[no][pid]["okunus"])
+        p["yanlis_kelime"] = yanlis_kelimeler(hedef, p["duyulan"], p.get("ctc_duyulan") or "")
 
     def kaba(i):
         p = adaylar[i]
@@ -208,19 +243,32 @@ def sec(a):
             duyuldu_mu(yeni)
             son.update({k["id"]: k for k in yeni})
     acik, satirlar = {}, []
+    # Bölünen cümle: her parçası temizse birleştirilir, bütünü bir kez daha dinletilir
+    butun = {}
+    for c, v in sira.items():
+        if "~" in c:
+            butun.setdefault(c.split("~")[0], {})[int(c.split("~")[1])] = next((i for i in v if i in son and gecti(i)), None)
+    birlesik = []
+    for c, parca in butun.items():
+        no, pid = c.split("_")
+        if all(parca.values()):
+            birlestir([ses(parca[k]) for k in sorted(parca)], d / "birlesik" / f"{c}.opus")
+            birlesik.append({"id": c, "ses": str(d / "birlesik" / f"{c}.opus"), "okunus": asil[no][pid]["okunus"]})
+    dinlenen = {k["id"]: k for k in tur_kos(birlesik, cikti, 2, 0, a.model, a.kosut)} if birlesik else {}
+    for c in butun:
+        no, pid = c.split("_")
+        if c in dinlenen and agir(dinlenen[c]) == 0:
+            yerlestir(no, pid, d / "birlesik" / f"{c}.opus")
+        else:
+            acik.setdefault(no, {})[pid] = kusurlular(no).get(pid, [])
     for c, v in sira.items():
         no, pid = c.split("_")
-        kelimeler = kusurlular(no).get(pid, [])
+        kelimeler = kusurlular(no).get(pid.split("~")[0], [])
         temiz = [i for i in v if i in son and gecti(i)]
         if temiz:
-            i = temiz[0]
-            y = KOK / f"iterasyonlar/ornek{no}/secilen/{pid}.opus"
-            yedek = y.parent.parent / "secilen_ilk"
-            yedek.mkdir(exist_ok=True)
-            if not (yedek / y.name).exists():
-                shutil.copy(y, yedek / y.name)
-            shutil.copy(ses(i), y)
-        else:
+            if "~" not in pid:
+                yerlestir(no, pid, ses(temiz[0]))
+        elif "~" not in pid:
             acik.setdefault(no, {})[pid] = kelimeler
         varyantlar = {}
         for i in v:
@@ -235,7 +283,7 @@ def sec(a):
         f.write("\n".join(satirlar) + "\n")
     for no in asil:
         # Bu turda bulunmayan açık cümleler listede kalır
-        onceki = {pid: w for pid, w in kusurlular(no).items() if f"{no}_{pid}" not in sira}
+        onceki = {pid: w for pid, w in kusurlular(no).items() if f"{no}_{pid}" not in sira and f"{no}_{pid}" not in butun}
         yaz(NEON / f"{no}.acik.json", onceki | acik.get(no, {}))
         kur(no)
     print("açık kalan:", sum(len(v) for v in acik.values()))
@@ -250,6 +298,7 @@ if __name__ == "__main__":
     p.add_argument("--varyant")
     p.add_argument("--yalniz-varyant", action="store_true",
                    help="sistemli hata turu: yalnız varyantı yazılan cümleler, asıl yazım olmadan")
+    p.add_argument("--bol", action="store_true", help="cümleleri ayrı ayrı üret; sec temiz olanları birleştirir")
     p.add_argument("--tohum", type=int, default=10)
     p.add_argument("--adet", type=int, default=3)
     s = alt.add_parser("sec")
