@@ -4420,3 +4420,83 @@ Dosya: `sadelestirilmis/36-fenn-i-evvel-bab-2-fasl-1.md`.
 ### Zor yerler (gözden geçirilmeli)
 
 - s. 51 atın koşusu ve eğim dairesi cümleleri: başka bir nüshayla karşılaştırılabilir.
+
+## 37 · Fenn-i Evvel, Bâb-ı Sânî, Fasl-ı Sânî (s. 51–58)
+
+Dosya: `aktarim/37-fenn-i-evvel-bab-2-fasl-2.md`. Kaynak: PDF s. 66–73 (matbu s. 51–58, sayfa + 15). Eşleme süslü sayfa numaralarında doğrulandı.
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 51’in sondan üçüncü satırındaki «﴿فصل ثانى﴾» başlığı (dn. 1). Öncesi 36’ya aittir.
+- **Bitiş:** s. 58’in ortasında, «… عَنْ اِدْرَاكِ عُقُولِ الْفُحُولِ» tesbîhi. Aynı satırda «﴿فصل ثالث﴾» başlığı gelir; orası 38. bölüme aittir (dn. 36).
+- **Manzûme:** Sınırlarda manzûme yoktur. s. 54–58’deki tek uzun manzûme (yazarın *Menâzil-i Kamer*’i) faslın içindedir, Nev‘-i Sâlis’e aittir ve s. 58’in üst kısmında biter (dn. 31).
+- Yapı: dört nev‘: 1. sekizinci felek (s. 51–52); 2. burç şekilleri, Tezyîl, burç türleri ve üçlüler (s. 52–54); 3. Ay’ın menzilleri ve manzûme (s. 54–58); 4. uzaklıklar ve büyüklükler (s. 58).
+- Sayfalar 200 dpi görüntüye çevrildi (`scratchpad/s37/`), örtüşen şeritlerle 1,5–1,7 kat okundu; şüpheli yerler 2–3 kat büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+
+### Manzûme, tablo ve şekiller
+
+- Plânda “sütunlu menzil listesi” denen s. 54–58, liste değil üç sütunlu mesnevîdir. Satır satır sağdan sola okundu; kâfiye bütün beyitlerde bu sırayı doğrular. 386 mısra, 193 beyittir; yazar “yüz toksan” der (dn. 16). Beş blok: s. 54’te 14, s. 55’te 58, s. 56’da 59, s. 57’de 58, s. 58’de 4 beyit.
+- s. 54–55 ve 56–57 sınırında beyit bölünür; ikinci mısralar önceki sayfaya alındı (dn. 17, 27).
+- Ayraçla önceki sütunun sonuna sıkıştırılmış beş kelime kendi mısraına konuldu (dn. 15).
+- s. 53’teki küçük tablo tek `[Tablo: …]` paragrafı, bütün değerleri dn. 10’da. s. 54’teki iki burç dairesi tek `[Şekil: …]` paragrafı, yazıları dn. 12’de.
+- Üç ad listesindeki sıra rakamları kaldırıldı, adlar virgülle ayrıldı (dn. 6).
+
+### Baskı hataları ve notlar
+
+- **Tezyîl (s. 52–53)** yazara ait değildir; “musannif-i merhûm” diye başlar, “temme’t-tezyîl” ile biter. s. 52’nin sağ kenarındaki basılı açıklama notu taramada kesiktir, aktarılmadı (dn. 4).
+- Sayı hataları: s. 52 «اوچيوز التمش التى» (360 olmalı, dn. 3); s. 53 «سكسان» (altmış olmalı, dn. 5); s. 58’de düşmüş “biñ” (dn. 33). Hesaplar denetlendi: 346 + 360 + 316 = 1022; 346 + 360 + 406 = 1112; 12 + 21 + 27 = 60; 33.525.881 − 33.510.450 = 15.431; menzil arası 12° 52′.
+- Dizgi hataları: s. 52 «ثوانى» (dn. 2), «بروابحرك», «متغين», «بربدلرينه»; s. 53 «نهاره» (dn. 9), «محال قليلندن», «مرآت مسلسله», «سلبك», «جائى» (dn. 7); s. 54 «خاكى هوائى» (dn. 11), «عربيه‌سيله» (dn. 14); s. 55 «حقعه», «احيا» (dn. 21); s. 56 «باطخدر» (dn. 22), «هجوم», «شمالى» (dn. 23), «دررجه», «فرق» (dn. 25), “bak” yanında fazla «روشنى» (dn. 27); s. 57 «شويله» (dn. 28), «جز خدركه» (dn. 29), «قرغى», «اقدام».
+- s. 56’da yedinci menzilin saati (beş) sıraya uymaz; değiştirilmedi (dn. 24).
+- Yer merkezli anlatım ve yıldız büyüklükleri değiştirilmedi; iki kısa not eklendi (dn. 2, 34).
+- «لا ساكن فى الافلاك» sözünün kaynağı tespit edilemedi.
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri (s. 52 «بيننده», s. 54 «برج», s. 56 «روشنى»), s. 57’nin altındaki forma işareti («ـ ١٥ ـ معرفتنامه»), s. 52’nin kenar notu, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~4.360, sadeleştirme ~5.830 (manzûmenin aslı ve anlam paragrafları birlikte).
+- Dipnot: 36. Başlık: 6. Düz paragraf: 18 (tablo ve şekil dahil). Sayfa imi: 8. Blok alıntı: 5. Metindeki ✱: 6; «…»: 3.
+- `[?]` yoktur. Tahmini okuma: 22 satır (8’i zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 51 | «قمره خروجى» | kamere hurûcı | **Zayıf.** “Menzillerin çıkışı” diye anlaşıldı. |
+| 52 | «باشكه دونوب وجودكه» | başıña dönüb vücûduña | “Başka” değil; sonraki “zarfıñ”, “kışrıñ” hitabına uyar. |
+| 52 | «مذكوردر» | mezkûrdur | “merkûzdur” (çakılı) olabilir. |
+| 52 | «بروابحرك» | berr ve ebhurıñ | “berr ü bahrıñ” beklenir; anlam aynı. |
+| 52 | «متغين» | müte‘ayyin | Anlam gereği. |
+| 53 | «سلبك» | Silyâk | Çalgı takımyıldızının eski adı (dn. 7). |
+| 53 | «نخل» | Nahl | “Nahl” (hurma) da okunur; Avrupa adı Apis’e göre “arı” anlaşıldı (dn. 8). |
+| 53 | «برابرنده» | berâberinde | “birer birinde” olabilir. |
+| 54 | «كندى فلكئ منطقه‌سنده» | kendi felekî mıntıkasında | “kendi felekiniñ mıntıkasında” beklenir. |
+| 54 | «مزوجه» | müzevvece | “mezdûce” olabilir; anlam aynı. |
+| 55 | «اوتوز پاى كچمش» | otuz payı geçmiş | Altı burcun otuz günü aşması. |
+| 55 | «زمين مرصعدر» | zemîn murassa‘dır | **Zayıf.** “nigîn” (yüzük taşı) olabilir (dn. 18). |
+| 55 | «بيست هشت او ايچر» | bîst heşt ev içer | **Zayıf.** “o biçer” de okunabilir (dn. 20). |
+| 55 | «شاع» | şâ‘ | “Tanındı” anlamında, “Zirâ‘” kâfiyesiyle. |
+| 56 | «خلالندن» | hilâlinden | “Arasından”; yeni ay değil. |
+| 56 | «باطخدر» / «بر اه» | Nâtıhdır / bir râh | **Zayıf** (ikincisi). Kâfiyeye göre (dn. 22). |
+| 56 | «سرطاندن بريدر», «اسددن برى» | yiridir, yiri | “biridir” dizilmiş; yer bildirir. |
+| 56 | «نقطه‌دن صرفه فرق شمال عوا» | Noktadan Sarfe kırk şimâl ‘Avvâ | **Zayıf.** Sarfe ile ‘Avvâ’nın paylaşımı açık değil (dn. 25). |
+| 56 | «چارحدر» | cârihdir | **Zayıf.** “Râmihdir” kâfiyesine göre. |
+| 56 | «يرواربى خط» | bir virâbî hat | **Zayıf.** “Çapraz” anlamında (dn. 27). |
+| 57 | «جز خدركه» | çarhdır ki | Belde’nin yıldızsız gök parçası olmasına göre (dn. 29). |
+| 57 | «كيجه بر برجى» | geçe bir burcı | **Zayıf.** “gice” de okunur; hesap bir burcun iki saat etmesini gösterir. |
+
+## 37 · Sadeleştirme
+
+Dosya: `sadelestirilmis/37-fenn-i-evvel-bab-2-fasl-2.md`.
+
+- Başlıklar `### İkinci Fasıl`, `#### Birinci Tür` … `#### Dördüncü Tür`, `##### Ek`. 36’daki astronomi karşılıklarına uyuldu; burçlar bugünkü adlarıyla (Koç, Boğa …), Osmanlıcası ilk geçişte ayraçta verildi. Menzil adları korundu.
+- Manzûmenin aslı beş blokta durur; her bloğun altında tek italik anlam paragrafı vardır. Her menzilin saati, yönü, yıldızları ve yeri kısa cümlelerle anlatıldı. “Cüz’” burada “derece” diye karşılandı.
+- Baskıdaki sayı hataları (366, seksen, düşmüş “bin”) düzeltildi ve `[Sadeleştiren notu]` ile belirtildi. “Otuz üç bin kere bin” milyonla söylendi.
+- Tablo ve şekil için birer kısa düz anlatım yazıldı.
+- Başlık (6), düz paragraf (18), sayfa imi (8), blok (5), dipnot (36), ✱ (6) ve «…» (3) aktarımla aynı sıradadır; italik anlam paragrafı 5’tir.
+- `hazirla.py` 605 parça, 5.702 kelime (~44 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 30 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 37.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 56 Sarfe ve ‘Avvâ beyti, Zirâ‘ın saati; s. 55 dördüncü felek beyti: başka bir nüshayla karşılaştırılabilir.
+- s. 52’nin kesik kenar notu başka bir taramada tamamlanabilir; Tezyîl’i kimin eklediği oradan anlaşılabilir.
