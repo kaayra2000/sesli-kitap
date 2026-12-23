@@ -68,9 +68,13 @@ def paket(a):
         temel = is_json(no)
         asil = {p["id"]: p for p in temel["parcalar"]}
         for pid in kusurlular(no):
+            if a.yalniz_varyant and f"{no}:{pid}" not in varyant:
+                continue
             p = {k: v for k, v in asil[pid].items() if k in ("tur", "sayfa", "metin", "hedef", "okunus", "ara")}
             p.setdefault("hedef", p["okunus"])
             for v, degis in enumerate([[]] + varyant.get(f"{no}:{pid}", [])):
+                if a.yalniz_varyant and not degis:
+                    continue
                 okunus = p["okunus"]
                 for eski, yeni in degis:
                     assert eski in okunus, (pid, eski)
@@ -114,6 +118,13 @@ def kur(no):
     print(f"ornek{no}: yeniden kuruldu, {simdi:.0f} sn")
 
 
+def duyuldu_mu(kayitlar):
+    """Kota biterse ya da Neon sesi alamazsa yarım sonuç yazılmaz; yeniden çalıştırınca biten dinlemeler atlanır."""
+    n = sum(bool(k.get("duydum")) for k in kayitlar)
+    if n < 0.9 * len(kayitlar):
+        sys.exit(f"Neon {len(kayitlar)} kesitin yalnız {n} tanesini duydu (kota?); hiçbir dosya değiştirilmedi, sonra yeniden çalıştır")
+
+
 def sec(a):
     d, cikti = KOK / f"iterasyonlar/{a.konu}", NEON / f"{a.konu}.jsonl"
     adaylar = {p["id"]: p for p in oku(d / "sonuc.json")["parcalar"]}
@@ -140,6 +151,7 @@ def sec(a):
     bul = {x["id"]: x for x in isler}
     ilk = {k["id"]: k for k in tur_kos([bul[v[n]] for n in range(3) for v in kume.values() if n < len(v)], cikti, 0, 45,
                                        a.model, a.kosut)}
+    duyuldu_mu(ilk.values())
     sira = {c: sorted((i for i in v if i in ilk), key=lambda i: (agir(ilk[i]), kaba(i)[:4], -ilk[i].get("dogallik", 0)))
             for c, v in kume.items()}
 
@@ -153,7 +165,9 @@ def sec(a):
     for n in range(2):
         aday = [bul[v[n]] for v in sira.values() if n < len(v) and gecti(v[n]) and not any(i in son and gecti(i) for i in v[:n])]
         if aday:
-            son.update({k["id"]: k for k in tur_kos(aday, cikti, 1, 0, a.model, a.kosut)})
+            yeni = tur_kos(aday, cikti, 1, 0, a.model, a.kosut)
+            duyuldu_mu(yeni)
+            son.update({k["id"]: k for k in yeni})
     acik, satirlar = {}, []
     for c, v in sira.items():
         no, pid = c.split("_")
@@ -193,6 +207,8 @@ if __name__ == "__main__":
     p.add_argument("konu")
     p.add_argument("no", nargs="+")
     p.add_argument("--varyant")
+    p.add_argument("--yalniz-varyant", action="store_true",
+                   help="sistemli hata turu: yalnız varyantı yazılan cümleler, asıl yazım olmadan")
     p.add_argument("--tohum", type=int, default=10)
     p.add_argument("--adet", type=int, default=3)
     s = alt.add_parser("sec")

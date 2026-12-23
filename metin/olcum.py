@@ -74,6 +74,8 @@ def _sade_kelime(w: str) -> str:
     """Kelimeyi imlâ farklarından arındırır; gerçek ses hatası kalır (zilleti/zilledi, önsöz/ünsöz ayrı; oldı/oldu aynı)."""
     w = re.sub(r"[^a-zçğıöşü]", "", w.replace("I", "ı").replace("İ", "i").lower().translate(str.maketrans("âîûñ", "aiun")))
     w = w.replace("ğ", "")
+    w = re.sub(r"(?<=[aeıioöuü])y(?![aeıioöuü])", "i", w)                                           # harkail/harkayl
+    w = re.sub(r"[bdcg](?=l[ae]r)", lambda m: {"b": "p", "d": "t", "c": "ç", "g": "k"}[m.group(0)], w)  # virdler/virtler
     w = re.sub(r"[bcçdfgkpstşhz]{2,}", lambda m: m.group(0).translate(str.maketrans("bdcgz", "ptçks")), w)  # şirkden/şirkten
     w = re.sub(r"(.)\1", r"\1", w)
     w = re.sub(r"(?<=[aeıioöuü])[gy](?=[aeıioöuü])", "", w)                                          # oldugına/olduğuna

@@ -846,7 +846,10 @@ def main() -> None:
             if sum(temiz(a[0], ayar) for a in adaylar) >= ayar["erken_dur"]:
                 break
         en_iyi = min(adaylar, key=lambda a: anahtar(a[0], ayar))
-        if yanlis(en_iyi[0], ayar) or en_iyi[0]["kuyruk"] > ayar["kuyruk_sinir"] or en_iyi[0].get("yanlis_kelime"):
+        # Aynı kelime bütün tohumlarda yanlışsa hata sistemlidir: yeni tohum düzeltmez, farklı yazım ister (neon_onar.py)
+        ortak = set.intersection(*({k[0] for k in a[0].get("yanlis_kelime") or []} for a in adaylar))
+        sistemli = len(adaylar) >= 3 and bool(ortak) and {k[0] for k in en_iyi[0]["yanlis_kelime"]} <= ortak
+        if yanlis(en_iyi[0], ayar) or en_iyi[0]["kuyruk"] > ayar["kuyruk_sinir"] or (en_iyi[0].get("yanlis_kelime") and not sistemli):
             ses.model.temp = ayar["kurtarma_sicaklik"]
             for tohum in range(100, 100 + ayar["kurtarma_aday"]):
                 t1 = time.time()
