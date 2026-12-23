@@ -1,0 +1,84 @@
+{"id": "02", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.4, "duydum": true, "kusurlar": []}
+{"id": "01", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.4, "duydum": true, "kusurlar": []}
+{"id": "08", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "06", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": [{"duyulan": "masivadan", "kelime": "mâsivadan", "onem": 1, "saniye": 4.2, "tur": "yanlis_uzatma"}]}
+{"id": "05", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 3.8, "duydum": true, "kusurlar": [{"duyulan": "Anya", "kelime": "Aña", "onem": 2, "saniye": 3.4, "tur": "yanlis_kelime"}, {"duyulan": "zer, üsimi", "kelime": "zer ü sîmi", "onem": 1, "saniye": 8.9, "tur": "yanlis_durak"}]}
+{"id": "04", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.2, "duydum": true, "kusurlar": []}
+{"id": "03", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.2, "duydum": true, "kusurlar": [{"duyulan": "anya", "kelime": "aña", "onem": 3, "saniye": 3.8, "tur": "yanlis_kelime"}]}
+{"id": "07", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 3.8, "duydum": true, "kusurlar": [{"duyulan": "ruşeni, Hakbin", "kelime": "rûşeni Hakbîn", "onem": 1, "saniye": 1.4, "tur": "yanlis_durak"}, {"duyulan": "nuru", "kelime": "nûrı", "onem": 1, "saniye": 3.5, "tur": "yanlis_kelime"}]}
+{"id": "10", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "09", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "11", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.1, "duydum": true, "kusurlar": []}
+{"id": "12", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 3.8, "duydum": true, "kusurlar": [{"duyulan": "Hırt", "kelime": "Hurt", "onem": 2, "saniye": 2.2, "tur": "yanlis_kelime"}]}
+{"id": "15", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": [{"duyulan": "toğmuş", "kelime": "toğmış", "onem": 1, "saniye": 5.4, "tur": "yanlis_kelime"}]}
+{"id": "16", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "14", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 3.8, "duydum": true, "kusurlar": [{"duyulan": "anya", "kelime": "aña", "onem": 2, "saniye": 4.3, "tur": "yanlis_kelime"}, {"duyulan": "fikridir", "kelime": "fikrdir", "onem": 1, "saniye": 4.9, "tur": "yanlis_kelime"}]}
+{"id": "17", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "13", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.2, "duydum": true, "kusurlar": [{"duyulan": "Adı (gereksiz duraklama) benim", "kelime": "Adı", "onem": 1, "saniye": 5.6, "tur": "yanlis_durak"}]}
+{"id": "18", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "20", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "21", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "19", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": []}
+{"id": "23", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "24", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.7, "duydum": true, "kusurlar": []}
+{"id": "22", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "29", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "27", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": [{"duyulan": "berabe (son hece kesilmiş)", "kelime": "beraberim", "onem": 2, "saniye": 13.3, "tur": "teknik"}]}
+{"id": "30", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "25", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "31", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.4, "duydum": true, "kusurlar": []}
+{"id": "28", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 3.5, "duydum": true, "kusurlar": [{"duyulan": "cüz istü", "kelime": "cüz-îst", "onem": 1, "saniye": 1, "tur": "yanlis_durak"}, {"duyulan": "züt", "kelime": "zûd", "onem": 2, "saniye": 8.6, "tur": "yanlis_kelime"}]}
+{"id": "32", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "34", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "33", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4, "duydum": true, "kusurlar": [{"duyulan": "Fakrı", "kelime": "Fakr", "onem": 1, "saniye": 0.3, "tur": "yanlis_kelime"}, {"duyulan": "fakardır", "kelime": "fakrdır", "onem": 2, "saniye": 12.2, "tur": "yanlis_kelime"}]}
+{"id": "35", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": []}
+{"id": "26", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "36", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "38", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "37", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": [{"duyulan": "aşığı", "kelime": "âşığı", "onem": 1, "saniye": 1.7, "tur": "yanlis_uzatma"}]}
+{"id": "39", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "tuzak_metin", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": [{"duyulan": "alçaklığını", "kelime": "yüceliğini", "onem": 3, "saniye": 5.2, "tur": "yanlis_kelime"}]}
+{"id": "tuzak_sessiz", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "02", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.8, "duydum": true, "kusurlar": []}
+{"id": "01", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "40", "tekrar": 0, "model": "gemini-4-neon-medium", "dogallik": 3.8, "duydum": true, "kusurlar": [{"duyulan": "nef", "kelime": "nefh", "onem": 1, "saniye": 3.3, "tur": "yutma"}, {"duyulan": "tuttu", "kelime": "tutdı", "onem": 1, "saniye": 6.3, "tur": "yanlis_kelime"}, {"duyulan": "oldu", "kelime": "oldı", "onem": 1, "saniye": 10, "tur": "yanlis_kelime"}, {"duyulan": "oldu [gereksiz duraklama] hoş nabut", "kelime": "oldı", "onem": 2, "saniye": 10.2, "tur": "yanlis_durak"}]}
+{"id": "03", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": [{"duyulan": "anya", "kelime": "aña", "onem": 2, "saniye": 4, "tur": "yanlis_kelime"}]}
+{"id": "06", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "05", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.2, "duydum": true, "kusurlar": [{"duyulan": "Anya", "kelime": "Aña", "onem": 2, "saniye": 3.2, "tur": "yanlis_kelime"}, {"duyulan": "zer (durak) ü simi", "kelime": "zer ü sîmi", "onem": 1, "saniye": 8.7, "tur": "yanlis_durak"}]}
+{"id": "07", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "09", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": [{"duyulan": "burda", "kelime": "burada", "onem": 1, "saniye": 2.1, "tur": "yutma"}]}
+{"id": "04", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "10", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "08", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": []}
+{"id": "13", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": [{"duyulan": "Adı (kısa duraklama) benim adım gibi", "kelime": "Adı", "onem": 1, "saniye": 5.5, "tur": "yanlis_durak"}]}
+{"id": "11", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.4, "duydum": true, "kusurlar": []}
+{"id": "17", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "12", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.1, "duydum": true, "kusurlar": [{"duyulan": "Hırt", "kelime": "Hurt", "onem": 2, "saniye": 2.2, "tur": "yanlis_kelime"}]}
+{"id": "16", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "18", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "19", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "20", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "21", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "14", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 0, "duydum": false, "kusurlar": []}
+{"id": "23", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": []}
+{"id": "24", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.7, "duydum": true, "kusurlar": []}
+{"id": "22", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": [{"duyulan": "nerde", "kelime": "Nerede", "onem": 1, "saniye": 4.1, "tur": "yutma"}, {"duyulan": "beraberdir. [uzun cümle sonu durağı] buyurmuştur", "kelime": "beraberdir.", "onem": 2, "saniye": 6.7, "tur": "yanlis_durak"}]}
+{"id": "25", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "15", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": [{"duyulan": "toğmuş", "kelime": "toğmış", "onem": 1, "saniye": 5, "tur": "yanlis_kelime"}]}
+{"id": "27", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.2, "duydum": true, "kusurlar": [{"duyulan": "berabe", "kelime": "beraberim", "onem": 2, "saniye": 13.5, "tur": "teknik"}]}
+{"id": "30", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "29", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "26", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 0, "duydum": false, "kusurlar": []}
+{"id": "28", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 3, "duydum": true, "kusurlar": [{"duyulan": "cüz ist", "kelime": "cüz-îst", "onem": 1, "saniye": 1, "tur": "yanlis_durak"}, {"duyulan": "tistent", "kelime": "tîztent", "onem": 1, "saniye": 8.1, "tur": "yanlis_kelime"}, {"duyulan": "züt", "kelime": "zûd", "onem": 2, "saniye": 8.7, "tur": "yanlis_kelime"}]}
+{"id": "31", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.3, "duydum": true, "kusurlar": []}
+{"id": "32", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.7, "duydum": true, "kusurlar": []}
+{"id": "34", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": []}
+{"id": "35", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "33", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4, "duydum": true, "kusurlar": [{"duyulan": "Fakrı", "kelime": "Fakr", "onem": 1, "saniye": 0.3, "tur": "yanlis_kelime"}, {"duyulan": "fakardır", "kelime": "fakrdır", "onem": 2, "saniye": 12.2, "tur": "yanlis_kelime"}]}
+{"id": "39", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "37", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": [{"duyulan": "aşığı", "kelime": "âşığı", "onem": 1, "saniye": 1.8, "tur": "yanlis_uzatma"}]}
+{"id": "38", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "tuzak_sessiz", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.5, "duydum": true, "kusurlar": []}
+{"id": "tuzak_metin", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.6, "duydum": true, "kusurlar": [{"duyulan": "alçaklığını", "kelime": "yüceliğini", "onem": 3, "saniye": 5.2, "tur": "yanlis_kelime"}]}
+{"id": "40", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.2, "duydum": true, "kusurlar": []}
+{"id": "36", "tekrar": 1, "model": "gemini-4-neon-medium", "dogallik": 4.7, "duydum": true, "kusurlar": []}

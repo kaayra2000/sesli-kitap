@@ -36,7 +36,7 @@ except Exception:  # noqa: BLE001
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from olcum import hata, normalize  # noqa: E402
+from olcum import hata, normalize, yanlis_kelimeler  # noqa: E402
 import tonlama  # noqa: E402
 import uzatma  # noqa: E402
 from ara_olc import yersiz_aralar  # noqa: E402
@@ -398,6 +398,7 @@ class Hakem:
             sonuc["ctc_duyulan"] = ctc_metin
             sonuc["ctc"] = hata(hedef, ctc_metin)
             sonuc["ctc_esit"] = hata(hedef, ctc_metin, esit=True)
+            sonuc["yanlis_kelime"] = yanlis_kelimeler(hedef, sonuc["duyulan"], ctc_metin)
         sonuc["mos"] = round(self.utmos(torch.from_numpy(x16).unsqueeze(0).to(DEV)).item(), 3)
         if self.pq is not None:
             try:
@@ -472,19 +473,19 @@ def yanlis(p: dict, ayar: dict) -> bool:
 
 def temiz(p: dict, ayar: dict) -> bool:
     return (p["whisper"]["cer"] <= 0.01 and p["kuyruk"] <= ayar["kuyruk_sinir"]
-            and p["bosluk"] <= ayar["sessizlik_sinir"] and not p.get("yersiz_ara")
+            and p["bosluk"] <= ayar["sessizlik_sinir"] and not p.get("yersiz_ara") and not p.get("yanlis_kelime")
             and p.get("pq", p.get("mos", 10)) >= ayar.get("pq_sinir", 0) and not p.get("yanlis_uzama"))
 
 
 def anahtar(p: dict, ayar: dict) -> tuple:
-    """Yanlış kelime > kuyruk > takılma > hata kovası (%1'lik) > tamlama içi yersiz durak > tonlama sapması >
+    """Yanlış cümle > kuyruk > takılma > yanlış kelime (iki hakemin ortak duyduğu) > hata kovası (%1'lik) > tamlama içi yersiz durak > tonlama sapması >
     (Whisper + 0.5 CTC) > doğallık.
 
     Hata kovası: hatası aynı yüzdelik dilimde olan adaylar arasında tonlaması insana yakın olan seçilir."""
     ctc = p.get("ctc_esit", p.get("ctc", {})).get("cer", 0)
     hata_top = p["whisper"]["cer"] + 0.5 * ctc
     return (yanlis(p, ayar), p["kuyruk"] > ayar["kuyruk_sinir"], p["bosluk"] > ayar["sessizlik_sinir"],
-            int(p["whisper"]["cer"] * 100), len(p.get("yersiz_ara", [])) + len(p.get("yanlis_uzama", [])),
+            len(p.get("yanlis_kelime") or []), int(p["whisper"]["cer"] * 100), len(p.get("yersiz_ara", [])) + len(p.get("yanlis_uzama", [])),
             -round(p.get("qwen", 0), 1), p.get("tonlama_sapma", 0), round(hata_top, 4), -p.get("pq", p["mos"]))
 
 
@@ -812,7 +813,8 @@ def main() -> None:
             rapor.append(eski[parca["id"]])
             continue
         adaylar, t_ses, t_hakem = [], 0.0, 0.0
-        for tohum in range(ayar["aday"]):
+        tb = int(parca.get("tohum_bas", 0))  # Neon onarım turlarında her aday ayrı tohumla gelir (neon_onar.py)
+        for tohum in range(tb, tb + ayar["aday"]):
             t1 = time.time()
             try:
                 x = ses.soyle(parca["okunus"], tohum, parca.get("vox_referans"), parca.get("vox_mod"), parca.get("vox_stil"),
@@ -844,7 +846,7 @@ def main() -> None:
             if sum(temiz(a[0], ayar) for a in adaylar) >= ayar["erken_dur"]:
                 break
         en_iyi = min(adaylar, key=lambda a: anahtar(a[0], ayar))
-        if yanlis(en_iyi[0], ayar) or en_iyi[0]["kuyruk"] > ayar["kuyruk_sinir"]:
+        if yanlis(en_iyi[0], ayar) or en_iyi[0]["kuyruk"] > ayar["kuyruk_sinir"] or en_iyi[0].get("yanlis_kelime"):
             ses.model.temp = ayar["kurtarma_sicaklik"]
             for tohum in range(100, 100 + ayar["kurtarma_aday"]):
                 t1 = time.time()
@@ -906,6 +908,7 @@ def main() -> None:
         "ctc_cer_ort": round(float(np.mean([r.get("ctc", {}).get("cer", 0) for r in rapor])), 4),
         "mos_ort": round(float(np.mean([r["mos"] for r in rapor])), 3),
         "yanlis": int(sum(yanlis(r, ayar) for r in rapor)),
+        "yanlis_kelime": sum(bool(r.get("yanlis_kelime")) for r in rapor),
         "kuyruk": sum(r["kuyruk"] > ayar["kuyruk_sinir"] for r in rapor),
         "takilma": sum(r["bosluk"] > ayar["sessizlik_sinir"] for r in rapor),
         "kirpilma": sum(r["tepe"] >= 0.999 for r in rapor),

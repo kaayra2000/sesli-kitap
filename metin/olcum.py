@@ -68,3 +68,53 @@ IZAFET = r"[\wâîûÂÎÛ‘’']+-(?:[ıiuü]|yı|yi)\s+[\wâîûÂÎÛ‘’'
 def tamlamalar(metin: str) -> list[str]:
     import re as _re
     return _re.findall(IZAFET, metin)
+
+
+def _sade_kelime(w: str) -> str:
+    """Kelimeyi imlâ farklarından arındırır; gerçek ses hatası kalır (zilleti/zilledi, önsöz/ünsöz ayrı; oldı/oldu aynı)."""
+    w = re.sub(r"[^a-zçğıöşü]", "", w.replace("I", "ı").replace("İ", "i").lower().translate(str.maketrans("âîûñ", "aiun")))
+    w = w.replace("ğ", "")
+    w = re.sub(r"[bcçdfgkpstşhz]{2,}", lambda m: m.group(0).translate(str.maketrans("bdcgz", "ptçks")), w)  # şirkden/şirkten
+    w = re.sub(r"(.)\1", r"\1", w)
+    w = re.sub(r"(?<=[aeıioöuü])[gy](?=[aeıioöuü])", "", w)                                          # oldugına/olduğuna
+    w = re.sub(r"(.)\1", r"\1", w.replace("u", "ı").replace("ü", "i"))                              # bilür/bilir
+    return w[:-1] + w[-1:].translate(str.maketrans("bdcg", "ptçk"))
+
+
+def _karsilik(ref: str, hyp: str) -> list[tuple[str, str]]:
+    """Her hedef kelimenin duyulan metindeki karşılığı; harf düzeyinde hizalanır, bitişik/ayrı yazım fark sayılmaz."""
+    import difflib
+
+    def h(s):
+        return re.sub(r"[^a-zçğıöşü]", "", s.replace("I", "ı").replace("İ", "i").lower().translate(str.maketrans("âîûñ", "aiun")))
+    kelimeler = [w for w in (h(x) for x in ref.split()) if w]
+    d = h(hyp)
+    islem = difflib.SequenceMatcher(None, "".join(kelimeler), d, autojunk=False).get_opcodes()
+    cikti, bas = [], 0
+    for w in kelimeler:
+        a, b, t = bas, bas + len(w), ""
+        bas = b
+        for tur, i1, i2, j1, j2 in islem:
+            if tur == "insert":
+                t += d[j1:j2] if a < i1 < b else ""
+                continue
+            s, e = max(a, i1), min(b, i2)
+            if s < e:
+                t += d[j1:j2] if tur != "equal" and i1 >= a and i2 <= b else d[min(j2, j1 + s - i1):min(j2, j1 + e - i1)]
+        cikti.append((w, t))
+    return cikti
+
+
+def yanlis_kelimeler(ref: str, whisper: str, ctc: str) -> list[list[str]]:
+    """İki hakemin de hedeften farklı VE birbirine yakın duyduğu kelimeler: [hedef, whisper, ctc].
+
+    Cümle ortalaması (cer) uzun cümlede tek yanlış kelimeyi gizliyor: 250 harfte "zilleti -> zilledi" %0,4 eder ve cümle
+    temiz sayılır. 2026-12-23'te Gemini Neon'un iki dinlemede doğruladığı kusurlarla sınandı (deneyler/2026-12-23-neon.md)."""
+    if not ctc:
+        return []
+    c = []
+    for (w, x), (_, y) in zip(_karsilik(ref, whisper), _karsilik(ref, ctc)):
+        s, a, b = _sade_kelime(w), _sade_kelime(x), _sade_kelime(y)
+        if len(s) >= 3 and w != "ile" and s != a and s != b and distance(a, b) <= min(distance(s, a), distance(s, b)):
+            c.append([w, x, y])
+    return c

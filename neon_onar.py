@@ -1,0 +1,203 @@
+"""Neon'un doğruladığı kusurlu cümleleri yeniden ürettirir ve en iyi adayı yine Neon'a seçtirir (tur tur, temizlenene dek).
+
+  python3 neon_onar.py paket <konu> <paket no>... [--varyant v.json] [--tohum 10] [--adet 3]
+      iterasyonlar/neon/<no>.kesin.json içindeki kusurlardan (ya da önceki turda açık kalanlardan) dist/is-<konu>.zip
+  python3 neon_onar.py sec <konu>
+      iterasyonlar/<konu>/ (sonuc.json, secilen/) adaylarını dinletir; temiz olanı paketteki cümlenin yerine koyar,
+      paketin ornek.mp3 ve altyazi.srt dosyalarını yeniden kurar, açık kalanları <no>.acik.json'a yazar
+
+v.json: {"<no>:<parça id>": [[["eski", "yeni"], ...], ...]}  her öğe bir okunuş varyantı (değiştirme çiftleri).
+Yalnız yayınlanmamış bölümlerde kullanılır. Sonuçlar deneyler/neon-onarim.tsv'ye eklenir; aynı kelimede tekrar tekrar kazanan
+varyant metin/okunus.tsv'ye kural olarak alınır.
+"""
+import argparse
+import hashlib
+import json
+import shutil
+import subprocess
+import sys
+import zipfile
+from pathlib import Path
+
+import numpy as np
+
+from neon_hakem import sade, tur_kos
+
+KOK = Path(__file__).resolve().parent
+sys.path.insert(0, str(KOK / "metin"))
+from olcum import yanlis_kelimeler  # noqa: E402
+
+NEON, SR = KOK / "iterasyonlar/neon", 48000
+GUNCEL = {"seslendir.py": "colab/seslendir.py", "olcum.py": "metin/olcum.py"}  # eski paketten alınmaz
+DEFTER = KOK / "deneyler/neon-onarim.tsv"
+
+
+def oku(yol):
+    return json.loads(Path(yol).read_text(encoding="utf-8"))
+
+
+def yaz(yol, veri):
+    Path(yol).write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def is_json(no):
+    with zipfile.ZipFile(KOK / f"dist/is-ornek{no}.zip") as z:
+        return json.loads(z.read("is.json"))
+
+
+def kusurlular(no) -> dict[str, list[str]]:
+    """parça id -> kusurlu kelimeler. Önceki turdan açık kalan varsa yalnız onlar; önemsizler (iki dinlemede de 1) atlanır."""
+    if (NEON / f"{no}.acik.json").exists():
+        return oku(NEON / f"{no}.acik.json")
+    s = {}
+    for b in oku(NEON / f"{no}.kesin.json"):
+        if max(x["onem"] for x in b["bulgular"]) >= 2:
+            s.setdefault(b["id"], []).append(b["kelime"])
+    # Neon'un kaçırdığı, iki ASR hakeminin aynı duyduğu yanlış kelimeler
+    for p in oku(KOK / f"iterasyonlar/ornek{no}/sonuc.json")["parcalar"]:
+        for w, *_ in yanlis_kelimeler(p.get("hedef", p["okunus"]), p["duyulan"], p.get("ctc_duyulan") or ""):
+            if sade(w) not in s.setdefault(p["id"], []):
+                s[p["id"]].append(sade(w))
+    return s
+
+
+def paket(a):
+    varyant = oku(a.varyant) if a.varyant else {}
+    parcalar, temel = [], None
+    for no in a.no:
+        temel = is_json(no)
+        asil = {p["id"]: p for p in temel["parcalar"]}
+        for pid in kusurlular(no):
+            p = {k: v for k, v in asil[pid].items() if k in ("tur", "sayfa", "metin", "hedef", "okunus", "ara")}
+            p.setdefault("hedef", p["okunus"])
+            for v, degis in enumerate([[]] + varyant.get(f"{no}:{pid}", [])):
+                okunus = p["okunus"]
+                for eski, yeni in degis:
+                    assert eski in okunus, (pid, eski)
+                    okunus = okunus.replace(eski, yeni)
+                for t in range(a.tohum, a.tohum + a.adet):
+                    parcalar.append({**p, "id": f"{no}_{pid}_v{v}_t{t}", "okunus": okunus, "tohum_bas": t})
+    # Yan yana aynı cümle gelmesin: Neon komşu kesitleri karıştırmasın
+    parcalar.sort(key=lambda p: p["id"].split("_")[::-1])
+    is_ = {**temel, "konu": a.konu, "parcalar": parcalar}
+    is_["ayar"] = {**temel["ayar"], "aday": 1, "kurtarma_aday": 0, "qwen_hakem": False, "ifade": False, "mfa": False}
+    hedef = KOK / f"dist/is-{a.konu}.zip"
+    with zipfile.ZipFile(KOK / f"dist/is-ornek{a.no[-1]}.zip") as g, zipfile.ZipFile(hedef, "w", zipfile.ZIP_DEFLATED) as z:
+        for n in g.namelist():
+            z.writestr(n, json.dumps(is_, ensure_ascii=False) if n == "is.json"
+                       else (KOK / GUNCEL[n]).read_bytes() if n in GUNCEL else g.read(n))
+    print(hedef, len(parcalar), "aday,", len({p['id'].rsplit('_', 2)[0] for p in parcalar}), "cümle",
+          hashlib.md5(hedef.read_bytes()).hexdigest())
+
+
+def coz(yol) -> np.ndarray:
+    c = subprocess.run(["ffmpeg", "-v", "error", "-i", str(yol), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
+                       capture_output=True, check=True)
+    return np.frombuffer(c.stdout, np.float32)
+
+
+def kur(no):
+    """Paketin sesini ve altyazısını secilen/ klasöründen yeniden birleştirir (seslendir.py sonuyla aynı düzen)."""
+    sys.path.insert(0, str(KOK / "video"))
+    from uret import zaman
+    d, sesler, srt, simdi = KOK / f"iterasyonlar/ornek{no}", [], [], 0.0
+    for n, p in enumerate(is_json(no)["parcalar"], 1):
+        x = coz(d / "secilen" / f"{p['id']}.opus")
+        srt.append(f"{n}\n{zaman(simdi)} --> {zaman(simdi + len(x) / SR)}\n{p['metin']}\n")
+        ara = np.zeros(int(p.get("ara", 0.5) * SR), np.float32)
+        sesler += [x, ara]
+        simdi += (len(x) + len(ara)) / SR
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af",
+                    "loudnorm=I=-16:TP=-1:LRA=11", "-ar", str(SR), "-c:a", "libmp3lame", "-b:a", "128k",
+                    str(d / "ornek.mp3")], input=np.concatenate(sesler).tobytes(), check=True)
+    (d / "altyazi.srt").write_text("\n".join(srt), encoding="utf-8")
+    print(f"ornek{no}: yeniden kuruldu, {simdi:.0f} sn")
+
+
+def sec(a):
+    d, cikti = KOK / f"iterasyonlar/{a.konu}", NEON / f"{a.konu}.jsonl"
+    adaylar = {p["id"]: p for p in oku(d / "sonuc.json")["parcalar"]}
+    isler = [{"id": i, "ses": str(d / "secilen" / f"{i}.opus")}
+             for i in adaylar]
+    asil = {no: {p["id"]: p for p in is_json(no)["parcalar"]} for no in {i.split("_")[0] for i in adaylar}}
+    for x in isler:  # Neon'a varyant yazımı değil kitabın okunuşu verilir
+        no, pid = x["id"].split("_")[:2]
+        x["okunus"] = asil[no][pid]["okunus"]
+
+    def agir(k):  # rahatsız edici kusur toplamı; duyulmadıysa elenir
+        return sum(b["onem"] for b in k["kusurlar"] if b["onem"] >= 2) if k.get("duydum") else 99
+
+    kume = {}
+    for i in adaylar:
+        kume.setdefault("_".join(i.split("_")[:2]), []).append(i)
+
+    def kaba(i):
+        p = adaylar[i]
+        return len(p.get("yanlis_kelime") or []), p["kuyruk"] > 0.35, p["bosluk"] > 0.9, round(p["whisper"]["cer"], 2), -p.get("pq", 0)
+
+    # Kota: ASR kuralı eler, Neon'a cümle başına en iyi üç aday gider (komşu kesitler farklı cümle olsun diye sırayla)
+    kume = {c: sorted(v, key=kaba) for c, v in kume.items()}
+    bul = {x["id"]: x for x in isler}
+    ilk = {k["id"]: k for k in tur_kos([bul[v[n]] for n in range(3) for v in kume.values() if n < len(v)], cikti, 0, 45,
+                                       a.model, a.kosut)}
+    sira = {c: sorted((i for i in v if i in ilk), key=lambda i: (agir(ilk[i]), kaba(i)[:4], -ilk[i].get("dogallik", 0)))
+            for c, v in kume.items()}
+
+    def gecti(i):
+        no, pid = i.split("_")[:2]
+        ks = [ilk[i]] + ([son[i]] if i in son else [])
+        return all(agir(k) == 0 for k in ks) and not adaylar[i].get("yanlis_kelime") and not (
+            {sade(w) for k in ks for b in k["kusurlar"] for w in b["kelime"].split()} & set(kusurlular(no).get(pid, [])))
+    # En iyi aday tek başına bir daha dinletilir; kalırsa sıradaki
+    son = {}
+    for n in range(2):
+        aday = [bul[v[n]] for v in sira.values() if n < len(v) and gecti(v[n]) and not any(i in son and gecti(i) for i in v[:n])]
+        if aday:
+            son.update({k["id"]: k for k in tur_kos(aday, cikti, 1, 0, a.model, a.kosut)})
+    acik, satirlar = {}, []
+    for c, v in sira.items():
+        no, pid = c.split("_")
+        kelimeler = kusurlular(no).get(pid, [])
+        temiz = [i for i in v if i in son and gecti(i)]
+        if temiz:
+            i = temiz[0]
+            y = KOK / f"iterasyonlar/ornek{no}/secilen/{pid}.opus"
+            yedek = y.parent.parent / "secilen_ilk"
+            yedek.mkdir(exist_ok=True)
+            if not (yedek / y.name).exists():
+                shutil.copy(y, yedek / y.name)
+            shutil.copy(d / "secilen" / f"{i}.opus", y)
+        else:
+            acik.setdefault(no, {})[pid] = kelimeler
+        varyantlar = {}
+        for i in v:
+            varyantlar.setdefault(i.split("_")[2], []).append(gecti(i))
+        satirlar.append("\t".join([a.konu, no, pid, ",".join(kelimeler), temiz[0].split("_", 2)[2] if temiz else "AÇIK",
+                                   " ".join(f"{k}:{sum(t)}/{len(t)}" for k, t in sorted(varyantlar.items())),
+                                   adaylar[(temiz or v)[0]]["okunus"]]))
+        print(satirlar[-1][:200])
+    if not DEFTER.exists():
+        DEFTER.write_text("tur\tpaket\tparça\tkusurlu kelime\tseçilen\ttemiz aday (varyant)\tokunuş\n", encoding="utf-8")
+    with DEFTER.open("a", encoding="utf-8") as f:
+        f.write("\n".join(satirlar) + "\n")
+    for no in asil:
+        yaz(NEON / f"{no}.acik.json", acik.get(no, {}))
+        kur(no)
+    print("açık kalan:", sum(len(v) for v in acik.values()))
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    alt = ap.add_subparsers(dest="komut", required=True)
+    p = alt.add_parser("paket")
+    p.add_argument("konu")
+    p.add_argument("no", nargs="+")
+    p.add_argument("--varyant")
+    p.add_argument("--tohum", type=int, default=10)
+    p.add_argument("--adet", type=int, default=3)
+    s = alt.add_parser("sec")
+    s.add_argument("konu")
+    s.add_argument("--model", default="gemini-4-neon-medium")
+    s.add_argument("--kosut", type=int, default=16)
+    a = ap.parse_args()
+    {"paket": paket, "sec": sec}[a.komut](a)
