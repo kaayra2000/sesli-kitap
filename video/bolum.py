@@ -10,6 +10,7 @@ Bölüm bilgisi kitaplar/<kitap>/kitap.json içindeki "video" alanından okunur:
 Tarz: video/TARZ.md.
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -29,11 +30,20 @@ def ayar(kitap):
     return json.loads((KOK / "kitaplar" / kitap / "kitap.json").read_text(encoding="utf-8"))
 
 
+def kitap_yeri(sira):
+    """Bölümler üretim sırasıyla numaralı; kitapta Mukaddime başta, fenler sırayla, Hâtime sondadır."""
+    if sira.startswith("Mukaddime"):
+        return 0
+    if sira.startswith("Hâtime"):
+        return 100
+    return int(m.group(1)) if (m := re.match(r"(\d+)\. Fen", sira)) else 50
+
+
 def aciklamalar(kitap):
     """Kitabın bütün bölümleri için başlık ve açıklamayı yukleme-bilgileri.md'ye yazar."""
     v = ayar(kitap)["video"]
     bolumler = v["bolumler"]
-    liste = "\n".join(f"• {b['sira']}: {b['ad']}" for b in bolumler.values())
+    liste = "\n".join(f"• {b['sira']}: {b['ad']}" for b in sorted(bolumler.values(), key=lambda b: kitap_yeri(b["sira"])))
     out = []
     for no, b in bolumler.items():
         baslik = f"{v['baslik']} {b['sira']}: {b['ad']} | Sesli Kitap"

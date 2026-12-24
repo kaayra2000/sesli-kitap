@@ -1,6 +1,8 @@
 async (page) => {
   // Videoları verilen anahtar sırasıyla "En alta taşı" yaparak dizer; listenin sonu kitabın son bölümü olur.
   const sira = globalThis.__SIRA;
+  await page.locator('ytd-playlist-video-renderer').first().waitFor();
+  await page.waitForTimeout(5000);  // liste dolmadan başlanırsa ilk videolar atlanır
   const log = [];
   for (const anahtar of sira) {
     const v = page.locator('ytd-playlist-video-renderer').filter({ hasText: anahtar });

@@ -13,6 +13,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -37,22 +45,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -73,6 +73,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -97,22 +105,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -133,6 +133,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -157,22 +165,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -193,6 +193,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -217,22 +225,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -253,6 +253,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -277,22 +285,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -313,6 +313,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -337,22 +345,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -373,6 +373,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -397,22 +405,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -433,6 +433,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -457,22 +465,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -493,6 +493,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -517,22 +525,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -553,6 +553,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -577,22 +585,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -613,6 +613,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -637,22 +645,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -673,6 +673,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -697,22 +705,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -733,6 +733,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -757,22 +765,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -793,6 +793,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -817,22 +825,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -853,6 +853,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -877,22 +885,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -913,6 +913,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -937,22 +945,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -973,6 +973,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -997,22 +1005,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1033,6 +1033,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1057,22 +1065,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1093,6 +1093,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1117,22 +1125,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1153,6 +1153,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1177,22 +1185,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1213,6 +1213,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1237,22 +1245,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1273,6 +1273,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1297,22 +1305,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1333,6 +1333,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1357,22 +1365,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1393,6 +1393,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1417,22 +1425,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1440,11 +1440,11 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 
 ## Marifetname-23-Huzura-Eren-Nefis
 
-**Başlık:** Mârifetnâme 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis | Sesli Kitap
+**Başlık:** Mârifetnâme 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis | Sesli Kitap
 
 **Açıklama:**
 
-Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis.
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis.
 
 Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
 
@@ -1453,6 +1453,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1477,22 +1485,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1513,6 +1513,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1537,22 +1545,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1573,6 +1573,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1597,22 +1605,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1633,6 +1633,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1657,22 +1665,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1680,11 +1680,11 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 
 ## Marifetname-26-Guzel-Ahlak-ve-Insanlarla-Muamele
 
-**Başlık:** Mârifetnâme Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele | Sesli Kitap
+**Başlık:** Mârifetnâme Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele | Sesli Kitap
 
 **Açıklama:**
 
-Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele.
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele.
 
 Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
 
@@ -1693,6 +1693,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1717,22 +1725,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1753,6 +1753,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1777,22 +1785,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1813,6 +1813,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1837,22 +1845,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1873,6 +1873,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1897,22 +1905,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1933,6 +1933,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1957,22 +1965,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -1980,11 +1980,11 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 
 ## Marifetname-31-Cennet-ve-Gokler
 
-**Başlık:** Mârifetnâme Mukaddime 2.–3. Fasıl: Cennet ve Gökler | Sesli Kitap
+**Başlık:** Mârifetnâme Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler | Sesli Kitap
 
 **Açıklama:**
 
-Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden Mukaddime 2.–3. Fasıl: Cennet ve Gökler.
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler.
 
 Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
 
@@ -1993,6 +1993,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2017,22 +2025,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -2053,6 +2053,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2077,22 +2085,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -2100,11 +2100,11 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 
 ## Marifetname-33-Varligin-Duzeni
 
-**Başlık:** Mârifetnâme 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni | Sesli Kitap
+**Başlık:** Mârifetnâme 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni | Sesli Kitap
 
 **Açıklama:**
 
-Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni.
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni.
 
 Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
 
@@ -2113,6 +2113,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2137,22 +2145,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -2173,6 +2173,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2197,22 +2205,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -2233,6 +2233,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2257,22 +2265,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -2293,6 +2293,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2317,22 +2325,14 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
 
@@ -2353,6 +2353,14 @@ Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın mü
 ⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
 
 Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2377,21 +2385,13 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
 • 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
 • 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
-• 3. Fen 5. Bâb 4.–6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
 • 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
 • 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
 • 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
-• Hâtime 1.–2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
 • Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
 • Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
 • Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
-• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
-• Mukaddime 2.–3. Fasıl: Cennet ve Gökler
-• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
-• 1. Fen 1. Bâb 1.–2. Fasıl: Varlığın Düzeni
-• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
-• 1. Fen 1. Bâb 4. Fasıl: Geometri
-• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
-• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
 
 #SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
