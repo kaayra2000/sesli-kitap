@@ -1,5 +1,7 @@
 """Neon'un doğruladığı kusurlu cümleleri yeniden ürettirir ve en iyi adayı yine Neon'a seçtirir (tur tur, temizlenene dek).
 
+  python3 neon_onar.py yargi <paket no>
+      yalnız konuşma tanımanın işaretlediği cümleleri Neon'a üçer kez tek başına dinletir; üçünde de temizse listeden düşer
   python3 neon_onar.py paket <konu> <paket no>... [--varyant v.json] [--tohum 10] [--adet 3]
       iterasyonlar/neon/<no>.kesin.json içindeki kusurlardan (ya da önceki turda açık kalanlardan) dist/is-<konu>.zip
   python3 neon_onar.py sec <konu>
@@ -18,6 +20,7 @@ import shutil
 import subprocess
 import sys
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -301,6 +304,23 @@ def sec(a):
     print("açık kalan:", sum(len(v) for v in acik.values()))
 
 
+def yargi(a):
+    """Yalnız ASR kuralının işaretlediği cümle GPU'ya gitmeden Neon'a sorulur. Üç ayrı dinlemenin hepsinde o cümlede
+    hiç kusur duyulmazsa (önem 1 bile) işaret kalkar; tek bir dinleme bile kusur duyarsa ya da duyamazsa cümle listede kalır."""
+    no, d = a.no, KOK / f"iterasyonlar/ornek{a.no}"
+    liste = kusurlular(no)
+    neon = {b["id"] for b in oku(NEON / f"{no}.kesin.json") if max(x["onem"] for x in b["bulgular"]) >= 2}
+    okunus = {p["id"]: p["okunus"] for p in oku(d / "sonuc.json")["parcalar"]}
+    isler = [{"id": i, "ses": str(next((d / "secilen").glob(i + ".*"))), "okunus": okunus[i]} for i in liste if i not in neon]
+    temiz = {x["id"] for x in isler}
+    with ThreadPoolExecutor(3) as h:
+        for ks in h.map(lambda t: tur_kos(isler, NEON / f"{no}.yargi{t}.jsonl", t, 0, a.model, 6), range(3)):
+            temiz &= {k["id"] for k in ks if k.get("duydum") and not k["kusurlar"]}
+    for x in isler:
+        print(x["id"], ",".join(liste[x["id"]]), "TEMİZ, listeden düştü" if x["id"] in temiz else "kusurlu kalıyor")
+    yaz(NEON / f"{no}.acik.json", {i: w for i, w in liste.items() if i not in temiz})
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     alt = ap.add_subparsers(dest="komut", required=True)
@@ -317,5 +337,8 @@ if __name__ == "__main__":
     s.add_argument("konu")
     s.add_argument("--model", default="gemini-4-neon-medium")
     s.add_argument("--kosut", type=int, default=16)
+    y = alt.add_parser("yargi")
+    y.add_argument("no")
+    y.add_argument("--model", default="gemini-4-neon-medium")
     a = ap.parse_args()
-    {"paket": paket, "sec": sec}[a.komut](a)
+    {"paket": paket, "sec": sec, "yargi": yargi}[a.komut](a)
