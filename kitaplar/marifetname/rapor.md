@@ -4500,3 +4500,75 @@ Dosya: `sadelestirilmis/37-fenn-i-evvel-bab-2-fasl-2.md`.
 
 - s. 56 Sarfe ve ‘Avvâ beyti, Zirâ‘ın saati; s. 55 dördüncü felek beyti: başka bir nüshayla karşılaştırılabilir.
 - s. 52’nin kesik kenar notu başka bir taramada tamamlanabilir; Tezyîl’i kimin eklediği oradan anlaşılabilir.
+
+
+## 38 · Fenn-i Evvel, Bâb-ı Sânî, Fasl-ı Sâlis, Râbi‘ ve Hâmis (s. 58–66)
+
+Dosya: `aktarim/38-fenn-i-evvel-bab-2-fasl-3-5.md`. Kaynak: PDF s. 73–81 (matbu s. 58–66, sayfa + 15). Eşleme süslü sayfa numaralarında doğrulandı.
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 58’in ortasındaki «﴿فصل ثالث﴾» başlığı (dn. 1). Aynı satırın başı 37’yi bitiren tesbîhtir.
+- **İç sınırlar:** Fasl-ı Râbi‘ s. 61’in, Fasl-ı Hâmis s. 64’ün içinde, satır ortasında başlar (dn. 19, 26).
+- **Bitiş:** s. 66’nın alt kısmında, “ma‘rifet-i Hakka vâsıl olalar” sözü. Sonraki satır «﴿فصل سادس﴾» başlığıyla açılır; orası 39. bölüme aittir (dn. 33).
+- **Manzûme, tablo, şekil:** Üç fasılda ve sınırlarında yoktur.
+- Yapı: Zuhal altı nev‘ (s. 58–61), Müşterî beş nev‘ (s. 61–64), Merrîh beş nev‘ (s. 64–66). Plânda Merrîh faslı için “Nev‘-i Evvel fihristte yok” notu vardır; başlık baskıda s. 64’tedir.
+- Sayfalar 200 dpi görüntüye çevrildi (`scratchpad/s38/`), örtüşen şeritlerle 1,5–1,6 kat okundu; şüpheli on sekiz yer 2 kat büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Üç fasıl aynı kalıp cümlelerle kuruludur. Dizgi hataları, eş cümleler karşılaştırılarak çözüldü.
+
+### Baskı hataları ve notlar
+
+- s. 58 «حاكمه» (hâkimi, dn. 2), «تحتنده» (sihanında, dn. 3), «اولان» (evvelâ, dn. 4); s. 59 «كواكبى» (dn. 6); s. 60 «ارطباط», «ارتباتلرى», «اهتراق» ve s. 62 «اتبارط» (dn. 8), «كوب» (dn. 9), «دورۀ» (dn. 11), «سياردن», «حضيضيلر»; s. 62 «ثانى‌يه مائل» (dn. 20), düşmüş “ider” ve «سطح احد» (dn. 21); s. 63 «مساعد» (dn. 23); s. 65 «دورسنى», «ايسه», «ير» (dn. 27), fazla “vav” (dn. 28); s. 66 «وسطيسنده … بعيد مقدارى» (dn. 29), «نقطه‌لره» (dn. 31), fazla «مركزى» (dn. 32).
+- **Hesaplar denetlendi:** kalınlıklar tutar (dn. 15, 26, 32). 2069 − 1517 = 552 yıl, yetmişe bölününce yaklaşık sekiz derece eder; evc ve düğüm yerleri de birbirini tutar.
+- **Şüpheli sayı:** s. 63’te Müşterî’nin ileri gidişi “sekiz ay ve dokuz gün”; 398 günlük süreye göre dokuz ay dokuz gün beklenir. Değiştirilmedi (dn. 24).
+- s. 65’te Merrîh’in tedvîrinin yılda bir döndüğü yazar; iki ihtirâk arası için verilen iki yıl kırk dokuz günle uyuşmaz. İçerik sorunudur, değiştirilmedi.
+- Yıl, üç yerde harfle yazılıdır: «غثيز» = 1517 (dn. 14).
+- s. 63–64 sınırında bölünen hadîs ibaresi s. 64’e bütün olarak alındı (dn. 25).
+- Yer merkezli anlatım ve yıldız falı bilgileri değiştirilmedi; üç kısa not eklendi (dn. 5, 10, 16).
+- Kaynağı kesin gösterilemeyenler: «لا ساكن فى الافلاك» (dn. 22); hadîsin baskıdaki lafzı (dn. 25, yalnız Müslim’deki yakın söz verildi).
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri (s. 58 «آهسته», s. 60 «ايكى», s. 62 «اولور»), s. 65’in altındaki forma işareti («ـ ٩ ـ معرفتنامه»), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~5.640, sadeleştirme ~5.440.
+- Dipnot: 33. Başlık: 19. Düz paragraf: 43. Sayfa imi: 9. Blok alıntı: 0. Metindeki ✱: 14; «…»: 4.
+- `[?]` yoktur. Tahmini okuma: 16 satır (4’ü zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 58 | «تحتنده» | sihanında | “Tahtında” da okunur; s. 59, 61, 64’teki eş cümleler sihanı gösterir. |
+| 58 | «كبى اولان» | gibi evvelâ | s. 62 ve 64’teki «اولا»ya göre. |
+| 59 | «هيأت مقادير حركاتن» | hey’ât-ı mekâdîr-i harekâtın | **Zayıf.** “hey’ât ve mekâdîr-i harekâtın” beklenir. |
+| 59 | «ثخون ودرونلرنده» | sühûn ve derûnlarında | “sihan”ın çoğulu sayıldı. |
+| 60 | «جانب تدويره» | cânib-i tedvîre | “cânib-i esfel-i tedvîre” beklenir; s. 65’te de böyledir. |
+| 60 | «وسطيسندن» | vasatîsinden | “vustâsından” da okunur; “ortalama” anlamı ve «مقارنۀ وسطيه» gereği. |
+| 60 | «دورۀ» | zirve | s. 63 ve 65’teki «ذروۀ»ye göre. |
+| 61 | «واول ليل ايله» | ve ol leyl ile | “evvel leyl ile” olabilir. |
+| 61 | «اراديغمزدن» | aradıgımızdan | **Zayıf.** “îrâd itdigimizden” olabilir (dn. 17). |
+| 61 | «سيرانله» | seyrân ile | “seyr ile”, “seyr eyle” olabilir. |
+| 61 | «غثيز» | gasyez | Harfler ebcedle 1517; okunuş ünlüleri aktarana aittir. |
+| 62 | «فلك ثانى‌يه مائل منطقه‌سنه» | felek-i sânî-i mâ’il mıntıkasına | **Zayıf.** “felek-i sânîye mâ’il” olabilir. |
+| 63 | «مساعد» | musâ‘id | “Yükselen”; s. 65 «صاعد». |
+| 64 | «انلر اول سعادتله» | anlar ol sa‘âdetle | “evvel sa‘âdetle” olabilir. |
+| 65 | «توسط ايسه» | tavassut itse | “eylese” olabilir; anlam aynı. |
+| 65 | «ير حركت مركز تدوير» | bir hareket-i merkez-i tedvîr | **Zayıf.** Eş cümlede (s. 63) “ancak” vardır. |
+
+## 38 · Sadeleştirme
+
+Dosya: `sadelestirilmis/38-fenn-i-evvel-bab-2-fasl-3-5.md`.
+
+- Başlıklar `### Üçüncü Fasıl`, `### Dördüncü Fasıl`, `### Beşinci Fasıl`; altlarında `#### Birinci Tür` …. Her faslın giriş paragrafı ve dipnotu ayrıdır.
+- Gezegen adları Zuhal, Müşteri, Merih olarak korundu; bugünkü adı fasıl tanıtımında bir kez söylendi (“yani Satürn’ü”).
+- 36 ve 37’deki astronomi karşılıklarına uyuldu. Yeni karşılıklar: evc “yeröte”, hadîd “yerberi”, hâmil “taşıyıcı felek”, hâricü’l-merkez “merkezi kaymış felek”, kırân “kavuşum”, ihtirâk “Güneş ışığında kaybolma”.
+- Üç fasılda tekrar eden kalıp cümleler aynı karşılıkla yazıldı; farklar (sayılar, küçük ekler) korundu.
+- “Bin kere bin”li uzaklıklar milyonla, harfle yazılmış yıl sayıyla söylendi. Hicrî 1170’in Milâdî karşılığı ilk geçişte verildi.
+- Başlık (19), düz paragraf (43), sayfa imi (9), dipnot (33), ✱ (14) ve «…» (4) aktarımla aynı sıradadır. Manzûme olmadığı için italik anlam paragrafı yoktur.
+- `hazirla.py` 461 parça, 5.445 kelime (~42 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 32 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 38.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 63 Müşterî’nin ileri gidiş süresi başka bir nüshayla karşılaştırılabilir.
+- s. 61 “aradıgımızdan” sözü ile s. 66 “îrâdımızdan” sözü aynı kelime olabilir.
