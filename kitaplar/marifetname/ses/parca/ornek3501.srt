@@ -1,0 +1,319 @@
+1
+00:00:00,000 --> 00:00:00,790
+Dördüncü Fasıl
+
+2
+00:00:02,390 --> 00:00:11,290
+Bu fasıl, âlemdeki uzaklıkların ve cisimlerin büyüklüklerini açıklayan geometri ilminin (hendese), astronomi için en önemli ve en gerekli[^1]
+
+3
+00:00:12,290 --> 00:00:15,760
+şekillerini, en kolay yollarla, dört tür içinde anlatır.
+
+4
+00:00:16,760 --> 00:00:17,420
+Birinci Tür
+
+5
+00:00:19,020 --> 00:00:25,870
+Bu tür, noktanın, çizginin, yüzeyin ve cismin tanımlarını, çizgi ile yüzeyin çeşitlerini kısaca bildirir.
+
+6
+00:00:26,870 --> 00:00:41,610
+Ey aziz dost! Bilinsin ki geometri ehli şöyle demiştir: Arazlardan, duyuyla gösterilebilen ama hiçbir yönde bölünemeyen şeye nokta derler. Nokta gerçekte bir konumu olan, parçası bulunmayan şeydir; çizginin iki yanında son bulduğu uçtur.
+
+7
+00:00:42,160 --> 00:00:59,890
+Duyuyla gösterilebilen ve yalnız bir yönde bölünebilen şeye çizgi (hat) derler. Çizgi noktada son bulur; uzunluğu vardır, eni ve derinliği yoktur. Duyuyla gösterilebilen ve iki yönde bölünebilen, yani uzunluğuna ve enine bölünüp derinliğine bölünemeyen şeye yüzey (satıh) derler.
+
+8
+00:01:00,440 --> 00:01:09,710
+Yüzey yalnız uzunluk ile enden ibarettir, çizgide son bulur. Üç yönde, yani uzunluğuna, enine ve derinliğine bölünebilen şeye de cisim derler;
+
+9
+00:01:10,260 --> 00:01:26,870
+matematik ilminde söz konusu edilen matematik cisim budur.[^2] Çizgi de doğru ve eğri diye ikiye ayrılır ✱ Doğru çizgi (hatt-ı müstakim) şudur: Uzandığı mesafe üzerinde var sayılan bütün noktalar birbiriyle aynı hizadadır. Yani bazı parçaları yüksek, bazıları alçak değildir.
+
+10
+00:01:27,420 --> 00:01:45,130
+Bir ucundan göz ışınıyla bakılınca ortasının ve öbür ucunun görülmesine hiçbir şey engel olmaz. Eğri çizgi (hatt-ı münhani) bunun tersidir. Uzandığı mesafedeki parçaları eğri büğrüdür. Bir ucundan bakılınca eğri parçalar, ortasının ve öbür ucunun görülmesine engel olur.
+
+11
+00:01:45,680 --> 00:02:01,820
+Doğru çizgiler de ya paraleldir (mütevazi) ya da paralel değildir. Paralel çizgiler, düz bir yüzeyde bulunan iki ya da daha çok çizgidir;[^3] birbirlerine uzaklıkları her yerde eşittir. İki yandan dosdoğru, sonsuza kadar uzatılsalar bile birbirleriyle buluşmazlar.
+
+12
+00:02:02,370 --> 00:02:13,150
+Paralel olmayan çizgiler bunun tersidir ✱ Yüzey de ya düzdür ya da düz değildir. Düz yüzey (düzlem) şudur: Sınırları arasında uzanan parçalarının hepsi aynı hizadadır.
+
+13
+00:02:13,700 --> 00:02:29,730
+Yani uzunluğuna ve enine, bir sınırından öbür sınırına varıncaya kadar, üzerinde var sayılan çizgilerin parçaları birbirinin karşısında ve hizasındadır. Düz olmayan yüzey bunun tersidir. Düz olmayan yüzeylerin bazısına yuvarlak (müstedir) yüzey derler.
+
+14
+00:02:30,280 --> 00:02:40,350
+İçi dolu kürenin dış bükey yüzeyi, içi boş kürenin de dış bükey ve iç bükey yüzeyleri böyledir. Bunların yarılarına dış bükey yarım yuvarlak ve iç bükey yarım yuvarlak derler.
+
+15
+00:02:40,900 --> 00:02:48,650
+Düz yüzeylerin paralel olanları ve olmayanları, doğru çizgilerin paralel olanlarına ve olmayanlarına benzetilerek anlaşılır.
+
+16
+00:02:49,650 --> 00:02:50,340
+İkinci Tür
+
+17
+00:02:51,940 --> 00:03:01,500
+Bu tür, üçgenlerin, dörtgenlerin, çokgenlerin ve açıların çeşitlerini; daireyi, merkezini, çevresini, çapını, kirişini, yayını, okunu ve sinüsünü kısaca bildirir.
+
+18
+00:03:02,500 --> 00:03:18,970
+Ey aziz dost! Bilinsin ki geometri ehli şöyle demiştir: Bir ya da daha çok çizginin kuşattığı her yüzeye düzlem şekil derler. Yüzeyi üç çizgi kuşatırsa o, üçgendir (müselles). Üçgen de üç çeşittir. Birine eşkenar derler; üç kenarı da eşittir.
+
+19
+00:03:19,520 --> 00:03:36,050
+Birine ikizkenar derler; yalnız iki kenarı eşittir. Birine de çeşitkenar derler; kenarlarının üçü de birbirinden farklıdır. Yüzeyi dört çizgi kuşatırsa ona dörtgen, beş çizgi kuşatırsa beşgen derler; böylece on çizgiye varıncaya kadar gider, ona da ongen derler.
+
+20
+00:03:36,600 --> 00:03:51,760
+Kenarlar eşit olursa bunlara kare, düzgün beşgen, düzgün altıgen, düzgün yedigen, düzgün sekizgen, düzgün dokuzgen ve düzgün ongen denir. Anlatılan üçgen ile dörtgen bir başka yolla da ayrılır. Üçgende dik açı bulunursa ona dik açılı üçgen derler.
+
+21
+00:03:52,310 --> 00:04:04,740
+Geniş açı bulunursa ona geniş açılı üçgen derler. Dik ya da geniş açısı bulunmayan üçgen, dar açılı üçgendir. Dört kenarlı şeklin de dört kenarı eşit ve dört açısı dik olursa ona kare (murabba) derler.
+
+22
+00:04:05,290 --> 00:04:15,170
+Açıları dik olup kenarları eşit olmayana dikdörtgen (müstatil) derler. Bunun tersine, kenarları eşit olup açıları dik olmayana eşkenar dörtgen (muayyen) derler.
+
+23
+00:04:15,720 --> 00:04:32,130
+Kenarları eşit, açıları da dik olmayıp yalnız karşılıklı kenarları ve karşılıklı açıları birbirine eşit olursa ona paralelkenar (şibh-i muayyen) derler. Bunların dışındakilere yamuk (münharif) derler. Dörtten çok kenarı olan şekillere çokgen de derler.
+
+24
+00:04:32,680 --> 00:04:42,900
+Açı (zaviye) ise iki çizginin kuşattığı bir yüzeydir. Bu iki çizgi bir noktada buluşur, ama birleşip tek çizgi olmaz. Açı iki çeşittir. Birine düzlem açı derler;
+
+25
+00:04:43,450 --> 00:04:58,510
+tek çizgi olmadan bir noktada birleşen iki çizginin arasındaki bükülmedir.[^4] Birine de cisim açısı derler; bir ya da daha çok yüzeyin kuşatmasıyla bir cisimde ortaya çıkar. Koninin tepesindeki açı ve evin köşeleri böyledir. Düzlem açı da üç çeşittir.
+
+26
+00:04:59,060 --> 00:05:13,040
+Birine dik açı (zaviye-i kaime) derler. Bir doğru çizginin üzerine kendisi gibi bir doğru çizgi dikilince iki yanında birbirine eşit iki açı oluşur; dik açı bunlardan biridir. Dikilen doğru çizgiye de dikme (amut) derler.
+
+27
+00:05:13,590 --> 00:05:30,400
+Bir çeşidine dar açı (zaviye-i hadde) derler; dik açıdan küçüktür. Bir çeşidine de geniş açı (zaviye-i münferice) derler; dik açıdan büyüktür. Bu iki çeşidin çizgilerinin doğru olması gerekmez ✱ Şekil, bir ya da birkaç sınırın kuşattığı bir uzanımdır;
+
+28
+00:05:30,950 --> 00:05:45,730
+sınır ise bir şeyin son bulduğu yerdir ✱ Daire öyle bir düzlem şekildir ki eğri bir çizgi, düz bir yüzeyi kuşatır ve o yüzeyin içinde alınan bir noktadan çevreye çekilen çizgilerin hepsi eşit gelir. İşte kuşatılan bu yüzeye daire derler.
+
+29
+00:05:46,280 --> 00:05:57,030
+Kuşatan eğri çizgiye dairenin çevresi (muhit) ve yuvarlak çizgi, o noktaya da dairenin merkezi derler. Merkezden çevreye çekilen doğru çizgilerin her birine yarıçap derler.
+
+30
+00:05:57,580 --> 00:06:09,170
+Merkezden geçip iki yandan çevrede son bulan, yani anılan yarıçapların ikisinden oluşan doğru çizgiye dairenin çapı (kutur) derler. Çap, daireyi iki eşit parçaya böler;
+
+31
+00:06:09,720 --> 00:06:24,350
+çap ile çevrenin yarıları, dairenin yarılarını kuşatır.[^5] Daireyi iki parçaya ayırıp merkezden geçmeyen doğru çizgiye kiriş (veter) derler. Kiriş daireyi iki eşit parçaya bölmez, biri büyük biri küçük iki parçaya ayırır.
+
+32
+00:06:24,900 --> 00:06:38,440
+Bu iki parçanın her biri, kiriş ile çevrenin bir parçası tarafından kuşatılır. Bunların her birine daire parçası (kıta), çevrenin her parçasına yay (kavis) derler. Kirişin yarısına düz sinüs (ceyb-i müstevi) derler.
+
+33
+00:06:38,990 --> 00:06:52,160
+Kirişin ortasından çıkıp yayın ortasına ulaşan dikmeye ok (sehim) ve ters sinüs (ceyb-i makûs) derler. Dairenin yarıçapına da tam sinüs (ceyb-i mutlak) derler. Bunlar gözden kaçırılmasın.
+
+34
+00:06:53,160 --> 00:06:53,900
+Üçüncü Tür
+
+35
+00:06:55,500 --> 00:07:09,500
+Bu tür, üç boyutlu şekillerden küpü, silindiri, koniyi ve küreyi; kürenin merkezini, yüzeyini, kuşağını, kutbunu, eksenini, hareketini, dairelerini, yörüngelerini, hareketinin hızını ve yavaşlığını kısaca bildirir.
+
+36
+00:07:10,500 --> 00:07:23,160
+Ey aziz dost! Bilinsin ki geometri ehli şöyle demiştir: Bir ya da daha çok yüzeyin kuşattığı her cisme üç boyutlu şekil derler. Bir cismi altı eşit kare kuşatırsa ona küp (mikâp) derler.
+
+37
+00:07:23,710 --> 00:07:43,080
+Paralel ve eşit iki daire, çevrelerini birleştiren düzgün yüzeyle birlikte bir cismi kuşatırsa ona silindir (üstüvane) derler. O iki daire silindirin tabanlarıdır; merkezlerini birleştiren çizgi de silindirin eksenidir. Bu eksen tabanlara dikse silindir dik silindirdir, değilse eğik silindirdir.
+
+38
+00:07:43,630 --> 00:07:59,300
+Bir dairenin çevresinden çam kozalağı biçiminde bir yüzey, gitgide daralarak bir noktaya yükselir ve bir cismi kuşatırsa ona koni (mahrut) derler. O daire koninin tabanıdır; tabanın merkezinden o noktaya çıkan çizgi de koninin eksenidir.
+
+39
+00:07:59,850 --> 00:08:11,770
+Bu eksen tabana dikse koni dik konidir, değilse eğik konidir. Üç boyutlu bir şeklin ortasında bir nokta alınıp o noktadan cismin yüzeyine çekilen çizgilerin hepsi eşit gelirse o şekle küre derler.
+
+40
+00:08:12,320 --> 00:08:28,380
+Yüzeyine kürenin çevresi ve yuvarlak yüzey, o noktaya kürenin merkezi, o çizgilere de kürenin yarıçapları derler. Düz bir yüzey bir küreyi ikiye kesince bir daire ortaya çıkar.[^6] O yüzey kürenin merkezinden geçerse daireye büyük daire, geçmezse küçük daire derler.
+
+41
+00:08:28,930 --> 00:08:45,890
+Küre dönerken, yüzeyinde alınan her nokta bir dönüşünü tamamlayınca bir daire çizer. Yalnız karşılıklı iki nokta böyle değildir; onlar yerinde durur. Bunlara kürenin kutupları ve hareketin kutupları derler. İki kutbun arasını birleştiren çapa eksen (mihver) derler.
+
+42
+00:08:46,440 --> 00:09:03,370
+Anılan dairelerden, kutbu kürenin kutbu, merkezi de kürenin merkezi olan daireye kürenin kuşağı (mıntıka) derler. Bu daire iki kutbun arasını ortadan böldüğü için kendisine paralel bütün dairelerin en büyüğüdür. Öbür daireler ise birbirinden küçük olarak dizilir;
+
+43
+00:09:03,920 --> 00:09:21,680
+bunlara var sayılan noktaların yörüngeleri (medar) derler. İki tarafta bulunup kuşağa uzaklıkları eşit olan her iki daire birbirine eşittir. Kürenin iki kutbu bu yörüngelerin de kutuplarıdır. Şüphe yoktur ki bir küre yerinden ayrılmadan merkezi üzerinde dönse, kuşağındaki hareketi hızlı olur.
+
+44
+00:09:22,230 --> 00:09:41,050
+Kuşağa paralel küçük dairelerdeki hareketi, kuşaktaki hareketine göre yavaştır. Kutuplarına yakın yerlerin hareketi de kuşağına yakın yerlerin hareketinden daha yavaştır. Küre bütünüyle kendi yerinde kalıp böyle dönerken parçalarının hareketlerinin hız ve yavaşlık bakımından son derece farklı olduğu kesindir.
+
+45
+00:09:41,600 --> 00:09:56,500
+Gerçeğe uygun olan bu farklılık, feleklerde ve hareketlerinde de vardır ve geçerlidir. Feleğin hareketi ya basittir (basita) ya da değişkendir (muhtelife). Basit harekete düzgün hareket (hareket-i müteşabihe) de derler; şöyle olur:
+
+46
+00:09:57,050 --> 00:10:08,000
+Feleğin yüzeyinde ya da altında var sayılan her nokta o hareketle dönerken, feleğin çevresinde eşit zamanlarda eşit yaylar alır; feleğin merkezinde de eşit zamanlarda eşit açılar oluşturur.
+
+47
+00:10:08,550 --> 00:10:22,220
+Mesela en büyük felek olan dokuzuncu felek, âlemin merkezi çevresinde doğudan batıya dönerek yaklaşık bir gün bir gecede bir dönüşünü tamamlar ✱ Bu feleğin yüzeyinde var sayılan nokta o hareketle eşit zamanlarda eşit yaylar alır,
+
+48
+00:10:22,520 --> 00:10:39,010
+âlemin merkezi çevresinde de eşit zamanlarda eşit açılar oluşturur. Yani bu feleğin çevresinde kuşak gibi düşünülen daire üç yüz altmış eşit dereceye bölünür. Bu kuşağın üzerinde var sayılan nokta, feleğin hareketiyle dönerken her yıldız saatinde on beş derecelik yol alır.
+
+49
+00:10:39,560 --> 00:10:54,430
+İlk saatte aldığı on beş derecelik yay, ikinci saatte aldığı on beş derecelik yaya eşittir. Yine bu dönüşle âlemin merkezi çevresinde ilk saatte oluşturduğu açı, ikinci saatte oluşturduğu açıya eşittir. Kalan saatler de buna benzetilerek bilinir.
+
+50
+00:10:54,980 --> 00:11:12,020
+Bu harekete merkez çevresinde düzgün hareket derler; böyle olmazsa düzgün demezler. Değişken hareket ise bunun tersidir. Feleğin hareketi ayrıca ya tektir (müfrede) ya da bileşiktir (mürekkebe). Tek hareket bir felekten çıkan harekettir. Bileşik hareket ise birden çok felekten çıkan harekettir.
+
+51
+00:11:12,570 --> 00:11:20,780
+Her basit hareket tektir, ama her tek hareket basit değildir. Her değişken hareket bileşiktir, ama her bileşik hareket değişken değildir.
+
+52
+00:11:21,780 --> 00:11:22,640
+Dördüncü Tür
+
+53
+00:11:24,240 --> 00:11:31,630
+Bu tür, düzlem şekillerin alanlarını, üç boyutlu şekillerin büyüklüklerini ve yüksek şeylerin yüksekliklerini bildirir.
+
+54
+00:11:32,630 --> 00:11:49,140
+Ey aziz dost! Bilinsin ki geometri ehli şöyle demiştir: Bir yüzeyin büyüklüğü onun alanıdır (mesaha). Yani bir şeklin alanını bilmek, yüzeyinin büyüklüğünü bilmektir ✱ Dik açılı üçgenin alanı, dik açıyı kuşatan iki kenardan biri öbürünün yarısıyla çarpılarak bulunur.
+
+55
+00:11:49,690 --> 00:12:05,580
+Geniş açılı üçgende, geniş açıdan karşı kenara inen dikme o kenarın yarısıyla çarpılır; ya da tersi yapılır, kenar dikmenin yarısıyla çarpılır. Dar açılı üçgende hangi açıdan olursa olsun, karşı kenara inen dikme o kenarın yarısıyla çarpılır ya da tersi yapılır.
+
+56
+00:12:06,130 --> 00:12:22,970
+Eşkenar üçgenin alanı şöyle bulunur: Bir kenarın karesinin dörtte biri alınır, bunun karesi her zaman üçle çarpılır, çıkanın kökü alınır.[^7] Karenin alanı, bir kenarı kendisiyle çarpılarak bulunur. Dikdörtgenin alanı, bir kenarı yanındaki kenarla çarpılarak bulunur.
+
+57
+00:12:23,520 --> 00:12:35,910
+Eşkenar dörtgenin alanı, iki köşegeninden birinin yarısı öbürünün tamamıyla çarpılarak bulunur. Paralelkenarın alanı da aynı biçimde, bir köşegeninin yarısı öbür köşegeninin tamamıyla çarpılarak bulunur.
+
+58
+00:12:36,460 --> 00:12:51,980
+Altıgen, sekizgen ve daha çok, çift sayıda kenarı olan şekillerin alanı, çaplarının yarısı kenarları toplamının yarısıyla çarpılarak bulunur.[^8] Çift sayıda kenarı olan bütün şekillerin çapı, karşılıklı iki kenarın orta noktalarının birleştirilmesiyle elde edilir.
+
+59
+00:12:52,530 --> 00:13:06,110
+Dairenin alanını bulmak için çevresine bir ip dolanır, bu ipin yarısı yarıçapla çarpılır. Dairenin çapı üç tam yedide birle çarpılırsa çevresi çıkar, ipe gerek kalmaz. Çevresi üç tam yedide bire bölünürse çapı çıkar.
+
+60
+00:13:06,660 --> 00:13:16,770
+Çünkü her dairenin çevresi, çapının üç tam yedide bir katıdır. Bunun için bir dairenin çapı yirmi ikiyle çarpılıp sonuç yediye bölünse bölüm o dairenin çevresi olur.
+
+61
+00:13:17,320 --> 00:13:32,970
+Bir dairenin çevresi yediyle çarpılıp sonuç yirmi ikiye bölünse bölüm o dairenin çapı olur ✱ Küpün alanı, anlatılan karenin alanından bilinir. Dik silindirin yan yüzünün alanı, ekseni çevresiyle, yani bir tabanının çevresiyle çarpılarak bulunur.
+
+62
+00:13:33,520 --> 00:13:49,550
+Dik koninin yan yüzünün alanı, tepesini taban çevresine birleştiren doğru çizgi, taban çevresinin yarısıyla çarpılarak bulunur. Tabanlarının alanı ise anlatılan dairenin alanı gibi bulunur. Kürenin yüzey alanı, çapı büyük dairesinin çevresiyle çarpılarak bulunur.
+
+63
+00:13:50,100 --> 00:14:03,310
+Kürenin hacmi ise yarıçapı, yüzey alanının üçte biriyle çarpılarak ortaya çıkar.[^9] Ya da çapının küpünden yedide birini ve yedide birinin yarısını atarsın; kalandan yine aynı oranda atarsın, bir de iki dokuzda bir atarsın;
+
+64
+00:14:03,860 --> 00:14:14,560
+böylece bütün büyüklüğü bulunur.[^10] Uzaklıkların, feleklerin ve yıldızların büyüklükleri de bunlara benzetilerek ortaya çıkar ve bilinir ✱ Yüksek şeylerin yüksekliğini bilmenin en kolay yolu şudur:
+
+65
+00:14:15,110 --> 00:14:30,200
+Düz bir yerde duran yüksek şeyin tepesinden bırakılan taşın düşeceği yere, yani dibine varmak mümkünse, o düz yere boyundan uzun bir mızrak dikersin.[^11] Sonra ondan o kadar uzaklaşırsın ki bakışın mızrağın ucundan geçip o yüksek şeyin tepesine varsın.
+
+66
+00:14:30,750 --> 00:14:46,140
+Sonra durduğun yerden o yüksek şeyin dibine kadar olan uzaklığı adımla ya da başka bir şeyle ölçersin. Bu uzaklığı, mızrağın senin boyunu aşan kısmıyla çarparsın. Çıkanı, durduğun yer ile mızrağın dibi arasındaki uzaklığa bölersin.[^12] Bölüme boyunu eklersin;
+
+67
+00:14:46,690 --> 00:15:02,590
+ne kadar ederse o şeyin yüksekliği odur ✱ Bir başka yol şudur: Yüksek şeyin yakınında, o düz yerin üzerine bir ayna koyarsın. Sonra aynada o şeyin tepesini görünceye kadar uzaklaşırsın. Ayna ile o şeyin dibi arasındaki uzaklığı boyunla çarparsın.
+
+68
+00:15:03,140 --> 00:15:18,470
+Çıkanı, durduğun yer ile ayna arasındaki uzaklığa bölersin; bölüm o şeyin yüksekliğidir. Çünkü boyunun, durduğun yer ile ayna arasındaki uzaklığa oranı, o yüksek şeyin ayna ile kendi dibi arasındaki uzaklığa oranı gibidir ✱ Burada bilinmeyen, iki orta sayıdan biridir.
+
+69
+00:15:19,020 --> 00:15:35,570
+Çünkü orantılı dört sayıdan birincisi boyunun yüksekliği, ikincisi ayna ile durduğun yerin arası, üçüncüsü o şeyin yüksekliği, dördüncüsü de ayna ile o şeyin dibinin arasıdır ✱ Demek ki bilinmeyen üçüncüsüdür. İki dış sayının çarpımını bilinen orta sayıya bölersin;
+
+70
+00:15:36,120 --> 00:15:47,420
+bölümle o bilinmeyen bilinir ✱ Bir yol da şudur: Bir değnek dikip gölgesinin kendisine oranını bilirsin. Sonra aynı vakitte yüksek şeyin gölgesinden, yüksekliğinin ne kadar olduğunu bulursun.
+
+71
+00:15:47,970 --> 00:15:55,720
+Güneş ufuktan kırk beş derece yükselince her şeyin gölgesi kendi boyu kadar olur ✱ Şimdi, geometri ilminden bu kadarı yazıldıktan sonra,
+
+72
+00:15:56,020 --> 00:16:08,960
+yüce Allah’ın “Göklerin ve yerin hükümranlığına bakmadılar mı?” sözündeki işaret, âlemin yapısını anlatan astronomi ilminden de bir miktar yazmaya sebep olmuştur. Ta ki en yüce amaç olan Mevla’yı tanımaya yardımcı olsun.[^14]
+
+73
+00:16:09,960 --> 00:16:19,880
+Bu sayfada çizgileri, açıları, üçgenleri, dörtgenleri, küreleri, daireyi, Güneş tutulmasını ve Ay tutulmasını gösteren, “Geometri Şekilleri” başlıklı bir levha vardır.[^15]
+
+74
+00:16:20,880 --> 00:16:30,990
+Bu sayfada Dünya’nın Ay üzerine düşen gölgesini, gölgenin üç biçimini, minarenin tepesinde ve kuyunun dibinde suyun kabarıklığını gösteren bir levha vardır.[^16]
+
+75
+00:16:31,990 --> 00:16:40,170
+Levhanın birinci şekli şunu söyler: Dünya altıgen sayılsa, Ay tutulduğu zaman Dünya’nın gölgesi Ay’ın yüzünde altıgen görünür.
+
+76
+00:16:41,170 --> 00:16:48,680
+İkinci şekil şunu söyler: Dünya dörtgen sayılsa, Ay tutulduğu zaman Dünya’nın gölgesi Ay’ın yüzünde dörtgen görünürdü.
+
+77
+00:16:49,680 --> 00:16:57,160
+Üçüncü şekil şunu söyler: Dünya üçgen sayılsa, Ay tutulduğu zaman Dünya’nın gölgesi Ay’ın yüzünde üçgen görünürdü.
+
+78
+00:16:58,160 --> 00:17:02,680
+Dördüncü şekilde gölge yuvarlaktır. Bu şekil Dünya’nın küre oluşunu gösterir.
+
+79
+00:17:03,680 --> 00:17:22,300
+Ardından gölgenin üç biçimi gelir: silindir biçiminde gölge, ters koni biçiminde gölge ve koni biçiminde gölge. Işık veren cisim, önündeki cisimle aynı büyüklükteyse gölge silindir gibi uzar; ondan küçükse gölge gitgide genişler; ondan büyükse gölge gitgide daralıp bir noktada biter.[^17]
+
+80
+00:17:23,300 --> 00:17:31,530
+Levhanın yanındaki son şekil, bir kâse suyun yüzündeki kabarıklığı iki yerde gösterir: biri minarenin tepesinde, biri kuyunun dibinde.[^18]

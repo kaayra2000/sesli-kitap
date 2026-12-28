@@ -121,3 +121,4 @@ onar11	3401	b0038-c08	bir	AÇIK	v1:0/2	Onlar için de, kaç on varsa o kadar bir
 onar11	3401	b0058-c06	rıtl	v1_t111	v1:1/2	Beş rıtlın fiyatı üç dirhemse iki rıtlın bedeli kaç dirhemdir?, Rıtl, yaklaşık dört yüz gramlık bir ağırlık ölçüsüdür., Burada beş rıtıl fiyatı bilinen mal, üç dirhem onun fiyatıdır. İki rıtıl bedeli istenen mal, sorulan ise bedeldir.
 onar12	3401	b0033-c00	yarının	v3_t122	v1:2/2 v3:1/1	Yarıya bölmenin sağlaması şöyledir: Yarı’nın mizanının iki katını alırsın, yarıya bölünen sayının da mizanını alırsın. Birincisi ikincisine uyuyorsa yarıya bölme doğrudur, uymuyorsa yanlıştır.
 onar12	3401	b0038-c08	bir	v2_t122	v1:1/1 v2:1/1 v4:1/1	Onlar için de, kaç on varsa o kadar birr tutarsın.
+onar13	3501	b0008-c15	ok	v4_t130	v0:0/1 v1:0/1 v4:1/1	Kirişin ortasından çıkıp yayın ortasına ulaşan dikmeye ohk, sehim, ve ters sinüs, ceybi makûs, derler. Dairenin yarıçapına da tam sinüs, ceybi mutlak, derler. Bunlar gözden kaçırılmasın.
