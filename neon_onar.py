@@ -257,6 +257,18 @@ def sec(a):
             yeni = tur_kos(aday, cikti, 1, 0, a.model, a.kosut)
             duyuldu_mu(yeni)
             son.update({k["id"]: k for k in yeni})
+    # Temizi çıkmayan cümlede adayı yalnız ASR kuralı elediyse ("rıtıl" söyleyişi) son sözü yargi'deki gibi Neon söyler:
+    # tek başına üç dinlemenin üçünde de hiç kusur duyulmazsa aday temiz sayılır
+    sorulan = [bul[i] for v in sira.values() if not any(i in son and gecti(i) for i in v)
+               for i in [i for i in v if adaylar[i].get("yanlis_kelime") and ilk[i].get("duydum") and not ilk[i]["kusurlar"]][:1]]
+    if sorulan:
+        with ThreadPoolExecutor(3) as h:
+            turlar = list(h.map(lambda t: tur_kos(sorulan, NEON / f"{a.konu}.yargi{t}.jsonl", t, 0, a.model, 6), range(3)))
+        for x in sorulan:
+            ks = [k for t in turlar for k in t if k["id"] == x["id"]]
+            if len(ks) == 3 and all(k.get("duydum") and not k["kusurlar"] for k in ks):
+                adaylar[x["id"]]["yanlis_kelime"], son[x["id"]] = [], ks[0]
+                print("ASR işareti Neon'la kalktı:", x["id"])
     acik, satirlar = {}, []
     # Bölünen cümle: her parçası temizse birleştirilir, bütünü bir kez daha dinletilir
     butun = {}
