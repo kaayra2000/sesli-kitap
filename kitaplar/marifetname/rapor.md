@@ -4572,3 +4572,72 @@ Dosya: `sadelestirilmis/38-fenn-i-evvel-bab-2-fasl-3-5.md`.
 
 - s. 63 Müşterî’nin ileri gidiş süresi başka bir nüshayla karşılaştırılabilir.
 - s. 61 “aradıgımızdan” sözü ile s. 66 “îrâdımızdan” sözü aynı kelime olabilir.
+
+## 39 · Fenn-i Evvel, Bâb-ı Sânî, Fasl-ı Sâdis, Sâbi‘ ve Sâmin (s. 66–74)
+
+Dosya: `aktarim/39-fenn-i-evvel-bab-2-fasl-6-8.md`. Kaynak: PDF s. 81–89 (matbu s. 66–74, sayfa + 15). Eşleme süslü sayfa numaralarında doğrulandı.
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 66’nın alt kısmında, satır başındaki «﴿فصل سادس﴾» başlığı (dn. 1). Önceki satır 38’i bitiren “ma‘rifet-i Hakka vâsıl olalar” sözüdür.
+- **İç sınırlar:** Fasl-ı Sâbi‘ s. 69’un ortasında, Fasl-ı Sâmin s. 71’in sondan ikinci satırında, satır içinde başlar (dn. 15, 24).
+- **Bitiş:** s. 74’ün alt kısmında, “celle şânuhû” sözü. Aynı satırda «﴿فصل تاسع﴾» başlığı gelir; orası 40. bölüme aittir (dn. 34).
+- **Manzûme, tablo, şekil:** Üç fasılda ve sınırlarında yoktur.
+- Yapı: Şems dört nev‘ (s. 66–69), Zühre beş nev‘ (s. 69–71), ‘Utârid beş nev‘ (s. 71–74). ‘Utâridiñ “Nev‘-i Evvel” başlığı s. 71’in son sözüdür, metni s. 72’de başlar; `[s. 72]` imi başlıktan sonra gelir. Plânda Zühre için “Semâ-i sânî” yazılıdır; baskı «سماء ثالثى» der.
+- Sayfalar 200 dpi görüntüye çevrildi (`scratchpad/s39/`), örtüşen şeritlerle 1,5 kat okundu; şüpheli on beş kadar yer 2,5 kat büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+- Dizgi hataları 38’deki ve bu bölümdeki eş cümleler karşılaştırılarak çözüldü.
+
+### Baskı hataları ve notlar
+
+- s. 66 «اعوان» (dn. 2); s. 67 «اولان» (evvelâ), «الرباب», «ممتلى تحتنده», «خارج اكلرز» (dn. 3), «ثخننده» (dn. 4); s. 68 «بيانمشدر» (dn. 6), fazla «بر نصفنى» (dn. 7), «نقطه‌لرده», «سفليه‌دن» (dn. 10), «جراتى»; s. 69 «ايله وابتر», «مالك» (dn. 12), «ممثننك», «مقرينك» (dn. 14), «سفلين», «مجورده» (dn. 16); s. 70 «تدورينك», «وسطين» (dn. 17), «(ريدر» (kürîdir); s. 71 «رجوعنده» (dn. 20), «باورد», «اوليله‌نك» (dn. 21), «جرؤندن»; s. 72 «متواضى» (dn. 25), «حارج», «ثانثيدر» (dn. 26), «مزكور», «حزؤ»; s. 73 «فرص» (dn. 28), «مساعد» (dn. 29), «مبانده» (miyânında); s. 74 «ذورۀ» (dn. 30), «غثير» (dn. 31), «بلاعت».
+- **Hesaplar denetlendi:** Şems ve Zühre feleklerinin kalınlıkları tutar (dn. 14, 22). ‘Utâridinki tutmaz: baskıda 189.628, fark 189.128’dir. s. 78’de Ay feleği için de 87.524 yazıldığından hata kalınlıktadır (dn. 32).
+- **Şüpheli sayı:** s. 71’de Zühre’nin ileri gidişi “sekiz buçuk ay”; yazarın öbür sayılarına göre yaklaşık on sekiz ay beklenir. Değiştirilmedi (dn. 19).
+- Güneş’in evci yirmi yedinci dereceden sekiz derece ilerleyince Yengeç’in beşinci derecesine yakın olur; metin “dördünci” der. Yazar “takrîben” dediği için not düşülmedi.
+- s. 70’te Zühre’nin Güneş’ten en çok kırk derece, s. 73’te ‘Utâridiñ yirmi derece uzaklaştığı yazar; orta uzaklık değerleridir, değiştirilmedi.
+- **Dikkat:** s. 68–69’da birinci ve yedinci iklim halkları için ırk ve iklim üzerine aşağılayıcı genellemeler vardır. Kural gereği eksiltilmeden aktarıldı; tarihî bir görüş olduğu ve bilimsel değeri bulunmadığı dipnotta belirtildi (dn. 12). Dipnotlar seslendirilmez; istenirse video açıklamasına da kısa bir not konabilir.
+- Yer merkezli anlatım ve yıldız falı bilgileri değiştirilmedi. Üç büyüklük için bugünkü değer dipnotta verildi (dn. 14, 22, 32).
+- Âyet: Yâsîn 36:38 (dn. 8). Öbür üç Arapça ibâre yazarın tesbîh cümlesidir (dn. 9, 23, 33). “Celle şânuhû” ve “va’llâhu a‘lem” kalıpları Latin harfle yazıldı.
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri (s. 66 «وخارج», s. 68 «وتأثيرى», s. 72 «ذاتيه»), s. 73’ün altındaki forma işareti («ـ ١٠ ـ معرفتنامه»), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~5.445, sadeleştirme ~5.240.
+- Dipnot: 34. Başlık: 17. Düz paragraf: 38. Sayfa imi: 9. Blok alıntı: 0. Metindeki ✱: 16; «…»: 4.
+- `[?]` yoktur. Tahmini okuma: 15 satır (4’ü zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 66 | «وشهور اعوان» | şühûr [ve] a‘vâm | “A‘vân” (yardımcılar) anlam vermez. |
+| 67 | «ممتلى تحتنده خارج اكلرز بر فلك» | mümesseli sihanında hâricü’l-merkez bir felek | Sonraki cümle ve öbür fasıllar gereği. |
+| 67 | «ثخننده مساوى» | sihanına müsâvî | s. 73 «ثخن حامله مساوى». |
+| 68 | «بر نصفنى اوج اولان نصفنده» | bir nısfını evc olan nısfında | **Zayıf.** Kelime düşmüş ya da fazladan dizilmiş olabilir. |
+| 68 | «نقطه‌لرده» (s. 71, 74’te de) | nutfelerde | s. 61, 63 ve 78’deki «نطفه». |
+| 68 | «سحاب امطار» | sehâb [ve] emtâr | “Sehâb-ı emtâr” (yağmur bulutu) olabilir. |
+| 68 | «فحول وجماع» | fuhûl ve cemmâ‘ | **Zayıf.** “Cimâ‘” da okunur. |
+| 68 | «خويلرى ضيق» | hûyları zıyk | “Zayyık” olabilir; anlam aynı (dar). |
+| 69 | «ايله وابتر» | ebleh ve ebter | “İyle” anlam vermez; sığır ve koyun benzetmesi gereği. |
+| 70 | «بعدين وسطين اوسطيننده» | bu‘deyn-i vasateyn-i evsateyninde | **Zayıf.** s. 71 ve 74’te yalnız “evsateyn” geçer. |
+| 71 | «نصف رجوعنده» (birincisi) | nısf-ı rücû‘ında | s. 74’te «نصف سرعتنده»; sadeleştirmede düzeltildi. |
+| 71 | «وتهنى» | tehennî | “Hoşnutluk, afiyet bulma”; “tenehhî” anlamca uymaz. |
+| 72 | «وضع وهيئتى اجزا جهتيله» | vaz‘ ve hey’et-i eczâ cihetiyle | “Hey’eti eczâ cihetiyle” de okunur. |
+| 72 | «ترتيب وتجربه» | tertîb ve tecribe | **Zayıf.** “Tecziye” (bölme) beklenir. |
+| 73 | «مساعد» | musâ‘id | s. 71 «صاعد»; 38’deki kararla aynı. |
+
+## 39 · Sadeleştirme
+
+Dosya: `sadelestirilmis/39-fenn-i-evvel-bab-2-fasl-6-8.md`.
+
+- Başlıklar `### Altıncı Fasıl`, `### Yedinci Fasıl`, `### Sekizinci Fasıl`; altlarında `#### Birinci Tür` …. Her faslın giriş paragrafı ve dipnotu ayrıdır.
+- Gezegen adları Zühre ve Utarit olarak korundu; bugünkü adları fasıl tanıtımında bir kez söylendi (“yani Venüs’ün”, “yani Merkür’ün”).
+- 38’deki kalıp cümleler aynı karşılıkla yazıldı. Yeni başlıca karşılıklar: felek-i müdîr “çeviren felek (müdir)”, bu‘d-ı evsat “orta uzaklık”, sa‘d-ı evsat “orta uğur”, kurs-ı şems “Güneş yuvarlağı”.
+- Düzeltilen iki yer: s. 71’de birinci “nısf-ı rücû‘” (“hızlı gidişinin ortasında”, dn. 20) ve s. 74’te Utarit feleğinin kalınlığı (dn. 32). Aktarımda ikisi de baskıdaki gibidir.
+- Başlık (17), düz paragraf (38), sayfa imi (9), dipnot (34), ✱ (16) ve «…» (4) aktarımla aynı sıradadır. Manzûme olmadığı için italik anlam paragrafı yoktur.
+- `hazirla.py` 447 parça, 5.250 kelime (~40 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 25 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 39.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 71 Zühre’nin ileri gidiş süresi ve s. 72 “tecribe” sözü başka bir nüshayla karşılaştırılabilir.
+- s. 68–69’daki iklim ve ırk cümleleri yayından önce bir kez okunmalıdır.
