@@ -4641,3 +4641,85 @@ Dosya: `sadelestirilmis/39-fenn-i-evvel-bab-2-fasl-6-8.md`.
 
 - s. 71 Zühre’nin ileri gidiş süresi ve s. 72 “tecribe” sözü başka bir nüshayla karşılaştırılabilir.
 - s. 68–69’daki iklim ve ırk cümleleri yayından önce bir kez okunmalıdır.
+
+## 40 · Fenn-i Evvel, Bâb-ı Sânî, Fasl-ı Tâsi‘ ve ‘Âşir (s. 74–90)
+
+Dosya: `aktarim/40-fenn-i-evvel-bab-2-fasl-9-10.md`. Kaynak: PDF s. 89–105 (matbu s. 74–90, sayfa + 15).
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 74’ün alt kısmında, satır içindeki «﴿فصل تاسع﴾» başlığı (dn. 1). Önceki söz 39’u bitiren “celle şânuhû”dur.
+- **İç sınır:** Fasl-ı ‘Âşir s. 78’de satır ortasında başlar (dn. 14). Fasl-ı Tâsi‘ “va’llâhu a‘lemu bi-mâ fî mülkihi” sözüyle biter; sonunda manzûme yoktur.
+- **Bitiş:** metin s. 86’da “celle celâluhü ve ‘amme nevâluhü” sözüyle biter. s. 87–88 şekil, s. 89–90 cetveldir. s. 91 «﴿باب ثالث﴾» başlığıyla açılır; 41. bölüme aittir.
+- Yapı: Fasl-ı Tâsi‘ altı nev‘ (s. 74–78), Fasl-ı ‘Âşir beş nev‘ (s. 78–86).
+- **Manzûmeler:** s. 79 sonunda nesir içinde altı mısra; s. 79–81’de üç sütunlu 105 beyitlik ihtiyârât takvimi; s. 81–82’de otuz beyitlik saatler manzûmesi; s. 83’te nesir içinde yirmi dört mısralık mûsikî manzûmesi.
+- **Şekil ve tablo:** s. 84 (dokuz felek şekli), s. 87 (üç şekil), s. 88 (beş şekil), s. 89 (Ay’ın burcu cetveli, 144 hane), s. 90 (Farsça hükümler cetveli, 180 hane). Bütün haneler aktarım dipnotlarındadır (dn. 53, 54).
+- Sayfalar 200 dpi görüntüden okundu, şüpheli yerler büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+
+### Baskı hataları ve notlar
+
+- s. 75 «غربيه‌لرى» (dn. 2), «جاملنى», «وضعــۀ»; s. 76 «منطعه‌سى» (dn. 3), «وسطح واحده» (dn. 5), «خسوقدر» (dn. 6), «انداضيا» (dn. 7), «رقمرك»; s. 79 «بر..ب» (dn. 16), «بر شوقدر» (dn. 19); s. 80 «ربعينك» (erba‘îniñ), «بيل يوز» (biñ yüz), «اجد» (ebced), harf dizileri (dn. 23, 27), «هپين» ve «در ر يو م احد» (dn. 25); s. 81 «سرج السماء», «امام النجوم», «عجب» (dn. 33); s. 82 «ببر» (dn. 35), «يا پمه» (dn. 36), «ايدوب» (dn. 37); s. 83 «شمسدن» (dn. 40); s. 85 «ايتمشدر» (dn. 45), «صنفده» ve «بكار» (dn. 46); s. 88 «الافلاك» (dn. 52); s. 90 «كنت», «كوسفته», «حرمى» (dn. 54).
+- **Hesaplar denetlendi:** 87.524 − 82.546 = 4.978; 82.546 − 43.198 = 39.348; 43.198 − 1.272 = 41.926 fersah tutar. Son sayı 1.272’nin yaklaşık otuz üç katıdır, metin “otuz iki” der (dn. 11). Felek sayısı yirmi dört tutar (dn. 38).
+- **Takvim denetlendi:** Rûmî ve kamerî ay harfleri ay uzunluklarıyla, yirmi sekiz yıllık pazar harfi dizisi artık yıl atlamasıyla, 1 Mart 1753’ün pazartesi oluşuyla tutar. Gün ve gece hâkimleri de sonraki beyitlerle tutar. s. 89 cetvelinin 144 hanesi tek kurala uyar.
+- s. 80’in son beyti iki sayfaya bölünmüştür; ikinci mısra s. 80’e alındı (dn. 27).
+- **Dikkat:** s. 78’de Ay’a “cehl, mehânet” gibi vasıflar ve “mü’ennes” denir; s. 81’de köle alma ve kadınlarla sohbet geçer (dn. 29). s. 79’da Ay ışığının hastalığa etkisi, s. 81–82’de müshil ve hacamat zamanı, s. 82–83’te mûsikî ile tedâvi, s. 85–86’da melankolinin eftîmûn şerbetiyle tedâvisi ve ilâhî da‘vete bağlanması yazılıdır (dn. 15, 29, 39, 47). s. 90 ölüm ve hastalık haberleri veren bir fal cetvelidir. Hepsi eksiltilmeden aktarıldı; tarihî görüş olduğu dipnotta belirtildi. Dipnotlar seslendirilmez.
+- Âyet: Yâsîn 36:38 iki kez (dn. 8, 10). Hadîs: “inne’l-belâ’e müvekkelün …” lafzının kaynağı tespit edilemedi, yakın hadîs gösterildi (dn. 49); s. 86 tesbîhinin sonu Müslim, Salât 223’e dayanır (dn. 50). “Levlâk” sözünün sıhhati dn. 34’te söylendi. “Lâ sâkine fi’l-eflâk” sözünün kaynağı tespit edilemedi (dn. 4).
+- Aktarılmayanlar: süslü sayfa numaraları, müteakip kelimeleri, s. 81 ve 89’daki forma işaretleri («ـ ١١ ـ معرفتنامه», «ـ ١٢ ـ»), “TBMM KÜTÜPHANESİ” damgası. s. 87’deki birinci şeklin küçük yazılarının bir kısmı okunamadı.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım ~7.395, sadeleştirme ~9.040 (manzûmelerin aslı ve anlam paragrafları birlikte).
+- Dipnot: 54. Başlık: 13. Düz paragraf ve blok alıntı: 42 (5’i blok alıntı, 135 beyit). Sayfa imi: 17. Metindeki ✱: 63; «…»: 8.
+- `[?]` yoktur. Tahmini okuma: 27 satır (7’si zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 75 | «غربيه‌لرى» | hareket-i garbiyyeleri | Anlamca “şarkıyyeleri” beklenir; sadeleştirmede düzeltildi. |
+| 76 | «انداضيا» | ebedâ ziyâ | Cümlenin gelişi. |
+| 78 | «عناودار دنيا» | ‘anâ ve dâr-ı dünyâdır | “Sıkıntı ve dünya yurdu”; “ve” bitişik dizilmiş. |
+| 78 | «واثرياتن» | ve eseriyyâtın | **Zayıf.** “Esîriyyâtın” olabilir. |
+| 79 | «بر..ب» | bulub | Silik; eş cümleler gereği. |
+| 79 | «اثقال جذوب» | eskâl[e] cezûb | **Zayıf.** Ek vezin ve anlam gereği tamamlandı; “eskâl-i cezûb” olabilir. |
+| 79 | «بر شوقدر» | pür-şevkdir | Vezin ve anlam. |
+| 80 | «اوجنده» | her üçinde | “Ucunda” da okunur; üç burç bir mevsim eder. |
+| 80 | «طباخ حار» | tabbâh-ı hârr | **Zayıf.** Ağustos’un vasfı sayıldı. |
+| 80 | «ماهرى» | temâm ol mâhiri | “Bunda usta ol”; kafiye gereği. |
+| 80 | «وزوابد هوز بجد / هزايح هوزا جد هو» | vezâb ü dehvez becdeh / zâbec ü hevzâ vü cedhev | Yirmi sekiz yıllık dizi hesapla kuruldu. |
+| 80 | «كيرى» | geri | “Kiri” anlam vermez. |
+| 80 | «هپين» | hemîn | “Hepin” olabilir. |
+| 80 | «در ر يو م احد» | heftedir yevm-i ehad | “Rûz-ı ehad” da düşünülür; anlam aynı. |
+| 80 | «اهيج زديبود» | ehecz debûd | Sekiz yıllık dizi hesapla kuruldu. |
+| 81 | «سرج السماء» | şerecü’s-semâ’ | Sözlüklerdeki ad; “sirâc” uymaz. |
+| 81 | «امام النجوم» | ümmü’n-nücûm | Samanyolu’nun bilinen adı. |
+| 81 | «عجب» | ‘Acem | “Kehkeşân” Farsçadır. |
+| 82 | «ببر» | beyer | Sonraki beyitler Müşterî der; ى gerekir. |
+| 82 | «يا پمه ساعاتى» | yapma sâ‘âtı | **Zayıf.** Mekanik saat anlamı verildi. |
+| 82 | «ايدوب» | îcâd | **Zayıf.** “İdüb” de okunabilir; anlam aynı. |
+| 85 | «اول منزلده» | evvel menzilde | **Zayıf.** “Ol menzilde” olabilir. |
+| 85 | «بكار» | begler | Nakîb kelimesinin açıklaması. |
+| 85 | «صنفده» | vasfında | Harfler yer değiştirmiş. |
+| 85 | «ايتمشدر» | itmemişdir | Cümle olumsuzluk ister. |
+| 88 | dokuzuncu ev | beytü’n-nakle ve’s-sefer | **Zayıf.** Küçük yazı. |
+| 90 | «كنت», «كوسفته», «حرمى» | kişt, gûsfend, hurremî | Farsça kelimeler, noktalar eksik. |
+
+## 40 · Sadeleştirme
+
+Dosya: `sadelestirilmis/40-fenn-i-evvel-bab-2-fasl-9-10.md`.
+
+- Başlıklar `### Dokuzuncu Fasıl`, `### Onuncu Fasıl`; altlarında `#### Birinci Tür` ….
+- 38–39’daki kalıp cümleler aynı karşılıkla yazıldı. Yeni başlıca karşılıklar: cevzeher feleği “düğüm feleği”, mahâk “mahak”, terbî‘ “dördün”, kemâl “dolunay”, ihtiyârât “uygun vakitler”, müneccim “yıldız falcısı”, tabî‘î “tabiatçı”.
+- Uzun manzûmeler sayfa sayfa tek blokta verildi, altlarına italik anlam paragrafı yazıldı (9 paragraf). Takvim harfleri anlam paragrafında sayıyla söylendi.
+- Sonunda dipnot imi olan mısralara, seslendirmede mısralar birleşmesin diye imden önce nokta kondu. Aktarımda bu nokta yoktur.
+- Düzeltilen yer: s. 75’te Ay feleklerinin hareket yönü (dn. 2). Aktarımda baskıdaki gibidir.
+- s. 84, 87–90’daki şekil ve cetveller birkaç cümleyle anlatıldı; s. 89’un kuralı ve üç dört örnek söylendi.
+- Başlık (13), düz paragraf ve blok alıntı (42), sayfa imi (17), dipnot (54), ✱ (63) ve «…» (8) aktarımla aynı sıradadır.
+- `hazirla.py` 815 parça, 8.657 kelime (~67 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 40 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 40.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 80’deki harfli beyitler (ay harfleri, yirmi sekiz ve sekiz harflik diziler) ile s. 82’deki yedi lafız seste anlaşılmaz bir hece dizisi gibi duyulur; anlam paragrafı açıklar. Seslendirmede dinlenerek denetlenmelidir.
+- Bölüm uzundur; istenirse s. 78’deki Onuncu Fasıl başlığından iki videoya bölünebilir.
+- s. 82 “yapma sâ‘âtı” ve s. 78 “eseriyyât” başka bir nüshayla karşılaştırılabilir.
