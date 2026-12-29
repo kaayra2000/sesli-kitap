@@ -1,0 +1,579 @@
+1
+00:00:00,000 --> 00:00:00,740
+İkinci Bâb
+
+2
+00:00:02,340 --> 00:00:12,400
+Bu bâb, âlemin küre biçiminde olduğunu ispat eder; feleklerin ve yıldızların hâllerini on fasıl içinde, hikmet ehline yakışır biçimde ayrıntılı olarak anlatır.[^1]
+
+3
+00:00:13,400 --> 00:00:14,290
+Birinci Fasıl
+
+4
+00:00:15,890 --> 00:00:28,100
+Bu fasıl, cisimler âleminin küre biçiminde oluşunu, âlem küresi üzerinde çizilen büyük daireleri, feleklerin ve unsurların katlarının sırasını, en büyük feleğin şeklini ve yapısını altı tür içinde açıklar.
+
+5
+00:00:29,100 --> 00:00:29,760
+Birinci Tür
+
+6
+00:00:31,360 --> 00:00:39,000
+Bu tür, feleklerin ve unsurların küre biçiminde olduğunun kabul edilmesini ve bu kürelikle ilgili şaşırtıcı meseleleri bildirir.
+
+7
+00:00:40,000 --> 00:00:55,000
+Ey aziz dost! Bilinsin ki astronomi ehli şöyle demiştir: Feleklerin ve unsurların küre olduğunu ispat için ileri sürülen deliller bir yana, astronomi ilminde cisimler âleminin yuvarlaklığı ve Dünya’nın küre oluşu baştan kabul edilmelidir.
+
+8
+00:00:55,550 --> 00:01:07,100
+Çünkü bu ilmin bütün kuralları o temel üzerine kurulmuştur, başka türlüsüne imkân yoktur. Filozofların bu görüşü yüce şeriata aykırı sanılırsa diye, kuşkuyu gidermek ve gönlü yatıştırmak için,
+
+9
+00:01:07,400 --> 00:01:27,320
+tükenmez feyzin kaynağı İmam Muhammed Gazzâlî’nin (yüce Allah’ın rahmeti onun üzerine olsun) Filozofların Tutarsızlığı (Tehâfütü’l-felâsife) adlı kitabında yazdığı Arapça sözler burada olduğu gibi Türkçeye çevrilmiştir.[^2] O büyük imam şöyle buyurmuştur ✱ Bilinsin ki filozoflarla öbür topluluklar arasındaki anlaşmazlık üç kısımdır.
+
+10
+00:01:27,870 --> 00:01:39,660
+Bir kısmında çekişme yalnız sözdedir. Mesela onlar âlemin Yaratıcısına “cevher” derler ve cevheri, “bir konuda bulunmayan, yani mekândan münezzeh olan, kendi zatıyla var olan” diye açıklarlar.
+
+11
+00:01:40,210 --> 00:01:55,700
+İkinci kısım, filozofların, dinin temellerinden hiçbirine karşı çıkmayan görüşleridir ✱ Bu konularda onlarla çekişmek, peygamberleri tasdik etmenin bir gereği değildir. Yani o görüşleri doğrulamak peygamberleri yalanlamayı gerektirmez; tersi de böyledir ✱ Mesela şöyle derler:
+
+12
+00:01:56,250 --> 00:02:11,420
+Ay tutulması, Dünya küresinin Güneş ile Ay arasına girmesiyle Ay’ın ışığının kaybolmasıdır. Çünkü Ay ışığını Güneş’ten alır; Dünya bir küredir, gök de onu her yandan kuşatmıştır. Ay, Dünya’nın gölgesine girince Güneş’in ışığı ondan kesilir.
+
+13
+00:02:11,970 --> 00:02:25,710
+Yine derler ki Güneş tutulması, yeryüzünden Güneş’e bakan kimse ile Güneş arasına Ay’ın girip perde olmasıdır. Bu da Güneş ile Ay, Ay’ın yolundaki iki düğümde (baş ve kuyruk) aynı dakikada bir araya geldiği zaman olur.
+
+14
+00:02:26,260 --> 00:02:31,830
+Bunun gibi sözlerini de yalnız sözde kalan çekişme kısmı gibi sayar, çürütmeye uğraşmayız;
+
+15
+00:02:32,380 --> 00:02:48,160
+çünkü bunları çürütmek ne mümkündür ne de gereklidir ✱ Bu tür konuları çürütmek için tartışmayı dinin gereği sanan kimse, dini zayıflatmış, küçük düşürmüş ve dine karşı suç işlemiş olur. Çünkü anılan olayların gerçekliğini geometri ve hesap delilleri gösterir.
+
+16
+00:02:48,710 --> 00:03:03,020
+Bu delilleri bilen ve doğrulayabilen kimse, tutulmanın sebebini, vaktini, miktarını ve ne kadar süreceğini haber verir. Ona “Bu, yüce şeriata aykırıdır.” denilse, kesin delille bildiği işten şüphe etmez;
+
+17
+00:03:03,570 --> 00:03:15,530
+tersine şeriat hakkında duraksar, “Kesin bilgiye aykırı şeriat nasıl olur?” diye yorum aramaya başlar ✱ Bu yüzden yüce şeriata yolunca saldıranların zararından, ona yolsuzca yardım edenlerin zararı daha çoktur.
+
+18
+00:03:16,080 --> 00:03:24,400
+Nitekim “Akıllı düşman, cahil dosttan iyidir.” demişlerdir.[^3] Bundan sonra o büyük imam, Ay ve Güneş tutulması hadisini nakledip şöyle demiştir:
+
+19
+00:03:24,950 --> 00:03:40,030
+Denilse ki, “Hadisin sonunda buyurulduğuna göre tutulma, ilahî tecelli sebebiyle bir boyun eğiştir.” Bu fazlalığın nakli sahih değildir.[^4] Sahih olduğu varsayılsa bile, onu yorumlamak, kesin olan şeylere inatla karşı çıkmaktan kolaydır.
+
+20
+00:03:40,580 --> 00:03:58,190
+Açıklıkta bu dereceye varmayan kesin bilgiler karşısında bile birçok delilin görünen anlamı yorumlanmıştır; nakli sahih olmayan söz için bu haydi haydi yapılır. Dinsizleri tartışma sırasında en çok sevindiren şey, şeriata yardım edenin bu gibi konuları “Şeriata aykırıdır.” diye açıkça söylemesidir.
+
+21
+00:03:58,740 --> 00:04:09,750
+Çünkü artık şeriatı çürütmenin yolu kolaylaşır. Anılan konuları kabul etmek gerekir, çünkü filozoflarla asıl tartışma, âlemin sonradan mı yaratıldığı yoksa öncesiz mi olduğudur.
+
+22
+00:04:10,300 --> 00:04:23,340
+Âlemin sonradan yaratıldığı sabit olunca, küre biçiminde olsun, düz olsun, feleklerin ve unsurların katları onların bulduğu gibi on üç kat olsun,[^5] daha az ya da daha çok olsun, bunların hiçbiri apaçık dine zarar vermez.
+
+23
+00:04:23,890 --> 00:04:43,020
+Âlem nasıl olursa olsun, amaç onun Yaratıcı’nın işiyle var olduğudur ✱ Üçüncü kısım ise dinin temellerinden biriyle ilgili çekişmelerdir. Âlemin sonradan yaratılması, Yaratıcı’nın sıfatları ve bedenlerin diriltilmesi böyledir. Bu konularda onları susturacak biçimde tartışmak ve sözlerini çürütmek gerekir.
+
+24
+00:04:43,570 --> 00:05:00,050
+Mesela onlar derler ki: “Âlem öncesizdir. Çünkü öncesiz olana dayanır; öncesiz olana dayanan her şey de öncesizdir. Öyleyse âlem öncesizdir.” ✱ Biz bu sözleri çürütüp deriz ki: “Âlem sonradan olmuştur. Çünkü değişir; değişen her şey sonradan olmuştur.
+
+25
+00:05:00,600 --> 00:05:09,990
+Öyleyse âlem sonradan olmuştur.” Gazzâlî’nin sözü burada biter ✱ O büyük imamın (Allah’ın rahmeti onun üzerine olsun) bu sözü buraya şunun için yazılmıştır:
+
+26
+00:05:10,540 --> 00:05:20,030
+Kuru sofular aşağıda anlatılacak konuları “Yüce şeriata aykırıdır.” diye reddetmesin, bunları reddedilecek türden sanmasın ve inkâr yoluna gitmesin.
+
+27
+00:05:21,030 --> 00:05:21,720
+İkinci Tür
+
+28
+00:05:23,320 --> 00:05:28,160
+Bu tür, âlemin küre biçiminde olduğunu ispat eden akıl delillerini bildirir.
+
+29
+00:05:29,160 --> 00:05:30,100
+Ey aziz dost!
+
+30
+00:05:31,100 --> 00:05:49,440
+Bilinsin ki astronomi ehli şöyle demiştir: Âlemdeki bütün işler birbirine bağlıdır. Âlemin kendisi de birbirini kuşatan, birbirine değen kürelerdir. Aralarında iğne atacak kadar boş yer yoktur; hepsi yukarı âlemin ve aşağı âlemin cisimleriyle doludur. Âlemin tabii biçimi yuvarlak olmaktır.
+
+31
+00:05:49,990 --> 00:06:08,650
+Bu sav, âlemin tabiatının gereğine dayanan birçok delille ispat edilmiştir. Bunlardan biri şudur: Âlemin hangi yanına bakılsa kabarık bir şekil görünür. Her parçasının bir yay olduğu, düşünme ve inceleme kurallarıyla, insan aklının denemesiyle bilinir. Yuvarlak şekil, şekillerin en genişidir.
+
+32
+00:06:09,200 --> 00:06:26,660
+Bundan başka, yerde ve gökte görülen hâllerin yuvarlak olmayan bir şekilde bulunması imkânsızdır. Yeryüzünün topunu düz sanıp yassı olduğunu düşünenler, kuruntuya ve hayale yenilmişlerdir ✱ Karalar ve denizler, dağlar ve çukurlar, biçimleri ayrı ayrı olsa da hep birlikte bir küredir.
+
+33
+00:06:27,210 --> 00:06:47,000
+Ay’ın Dünya’nın gölgesiyle tutulması, tutulma sırasında bu gölgenin Ay’ın yüzünde yuvarlak görünmesi, yeryüzünde gezenler yer değiştirdikçe bulundukları yerin boylamının ve enleminin değişmesi, hep yuvarlaklığın delilleridir. Sabit yıldızlar da bunu gösterir. Onlar âlemin kutbu çevresinde paralel daireler üzerinde döner.
+
+34
+00:06:47,550 --> 00:07:01,670
+Kutba yakın yerdekiler en küçük yörüngededir ve hiç batmaz. Ufuk dairesine değer gibi görünen yıldızdan kuşağa doğru gidildikçe, yıldızın görünmediği süre uzaklığa göre artar; bir yerde görünme ve görünmeme süreleri eşitlenir.
+
+35
+00:07:02,220 --> 00:07:21,590
+Ondan sonra görünmeme süresi gitgide uzar, görünme süresi aynı oranda kısalır; sonunda öbür kutbun yakınındaki yıldızlar hiç görünmez. Doğan yıldız ufuktan meridyene (nısfü’n-nehar: gün ortası dairesi) gelinceye kadar yavaş yavaş yükselir, parçaları azar azar doğar; yine aynı biçimde batmaya gider.
+
+36
+00:07:22,140 --> 00:07:37,570
+Yıldızın büyüklüğü dönüşü boyunca aynıdır; yalnız doğarken ve batarken yerin buharı yüzünden değişmiş ve büyümüş görünür. Yeryüzünden her zaman göğün yarısı ya da yarısına yakını görünür. Yıldız, doğudakiler için batıdakilerden önce doğar ve önce batar;
+
+37
+00:07:38,120 --> 00:07:52,090
+Ay ve Güneş tutulmaları da buna uygun saatlerde görünür. Kuzeye gidenler için kuzey kutbu ve kuzey yıldızları gitgide yükselir, güney yıldızları alçalır. Güneye gidenler için güney kutbu ve güney yıldızları yükselir, kuzey yıldızları alçalır.
+
+38
+00:07:52,640 --> 00:08:11,110
+Deniz suyunun kabarıklığı,[^6] kıyıları ve dağları gemidekilerden gizler; onlara doğru gidenlere önce tepeleri görünür, yaklaştıkça aşağıları da görünür. Yıldızların görünme süresinde yükselme zamanı ile alçalma zamanı eşittir. Güneş, gök ekvatorunun (muaddilü’n-nehar) üzerindeyken gündüz ile gece eşit olur;
+
+39
+00:08:11,660 --> 00:08:19,080
+o gün doğarken ve batarken gölgesi doğru çizgi üzerinde batı ve doğu noktalarını gösterir, iki gölge birbirine uyar.
+
+40
+00:08:19,630 --> 00:08:31,670
+Bunların hepsi yerin ve göğün yuvarlaklığının delilleridir ✱ Ay tutulduğu zaman Ay’ın yüzünde daire biçiminde görünen şeyin Dünya küresinin gölgesi olması, Dünya’nın küre oluşunun apaçık delilidir.
+
+41
+00:08:32,220 --> 00:08:46,680
+Çünkü Dünya küre olmayıp üçgen, dörtgen ya da altıgen olsaydı, tutulma sırasında Ay’ın yüzünde görünen gölgesi de daire olmaz, üçgen, dörtgen ya da altıgen görünürdü. Oysa bunların hiçbiri gerçekte yoktur. Gök olayları birçok yerde gözlenmiştir.
+
+42
+00:08:47,230 --> 00:09:04,160
+Doğuda seher vakti olan Ay tutulması ile Güneş doğarken olan Güneş tutulması batıdakilere görünmez. Batıda Güneş batarken olan Güneş tutulması ile yatsı vakti olan Ay tutulması da doğudakilere görünmez. Göğün ortasında olan tutulmalar, yerin altında, karşı tarafta oturanlara görünmez.
+
+43
+00:09:04,710 --> 00:09:16,970
+Yerin altında göğün ortasında olan tutulmalar da yerin üstünde, karşı tarafta oturanlara görünmez. Buna göre yerin üstünde göğün ortasında olan bir tutulma, batıdakilere doğudakilerden daha erken bir saatte görünür.
+
+44
+00:09:17,520 --> 00:09:32,030
+Mesela batıdakilere seher ya da kuşluk vakti görünürse doğudakilere ikindi ya da yatsı vakti görünür. Demek ki Güneş’in doğudakiler için batıdakilerden önce doğup battığı, tutulmalarla bilinir ✱ Nitekim şehirlerin boylamı da tutulmalarla bulunur.
+
+45
+00:09:32,580 --> 00:09:46,770
+Oysa bu hâllerin küreden başka bir şekilde olması ihtimali yoktur. Bütün bunlar bir yana, Doğu Hindi denilen Hindistan’a ve Batı Hindi adı verilen Yeni Dünya’ya okyanustan yolculuk edenler için doğuya ve batıya doğru gezip dolaşma imkânı ortaya çıkmıştır.
+
+46
+00:09:47,320 --> 00:09:59,140
+Batıdan gidip yerin altından, o okyanusla dolaşarak doğudan gelen gemilerin hâli,[^7] Dünya’nın yuvarlak olduğu savını ispat etmiş, bütün delillerin sonuncusu olmuş ve tartışma kapısını kapatmıştır.
+
+47
+00:10:00,140 --> 00:10:00,880
+Üçüncü Tür
+
+48
+00:10:02,480 --> 00:10:06,550
+Bu tür, yuvarlaklık kuralına dayanan şaşırtıcı meseleleri bildirir.
+
+49
+00:10:07,550 --> 00:10:22,720
+Ey aziz dost! Bilinsin ki astronomi ehli şöyle demiştir: Yuvarlaklık kuralına dayanan bu ilmin öyle garip meseleleri vardır ki bunlar hem sorulur hem de şaşkınlık uyandırır. Birinci mesele, aynı günün üç kişiye göre başka başka gün olmasıdır.
+
+50
+00:10:23,270 --> 00:10:31,890
+Mesela bir yerden üç kişinin biri doğuya, biri batıya gitse, biri de yerinde kalsa; gidenler doğru bir çizgi üzerinde eşit hızla yol alsa;
+
+51
+00:10:32,440 --> 00:10:46,260
+doğuya giden batıdan, batıya giden doğudan gelse ve aynı gün, yerinde kalanın yanında buluşsalar, o gün yerinde kalana göre cuma ise batıya gidene göre perşembe, doğuya gidene göre cumartesi olur.[^8] Bunun sırrı şudur:
+
+52
+00:10:46,810 --> 00:10:57,570
+Mesela batıya gidenin yolculuğu yedi gün sürse, Güneş’in gidişine uyarak gittiği için, onun için Güneş, yerinde kalana göre her gün feleğin dönüşünün yedide biri kadar geç batar.
+
+53
+00:10:58,120 --> 00:11:07,430
+Bu farktan yedi günde bir gün, gecesiyle birlikte eksilir ve yerine döndüğü gün ona göre perşembeye düşer. Doğuya giden ise Güneş’in gidişine karşı gider.
+
+54
+00:11:07,980 --> 00:11:23,180
+Batıya gidenin tersine, onun için Güneş, yerinde kalana göre her gün dönüşün yedide biri kadar erken batar. Bu erken batışların parçaları yedi günde toplanıp bir gün bir gece eder; o gün ona göre cumartesiye düşer ✱ İkinci mesele şudur:
+
+55
+00:11:23,730 --> 00:11:40,760
+Yeryüzünde derin bir kuyu ve üzerinde yüksek bir minare olsa, o kuyunun dibinde bir kâseyi ağzına kadar suyla doldurup aynı suyu minarenin tepesinde aynı kâseye koysalar, su kâseye sığmaz, artar. Çünkü daire merkezden uzaklaştıkça yayının kabarıklığı azalır.
+
+56
+00:11:41,310 --> 00:11:55,710
+Unsurların parçaları da hangi yerde bulunursa bulunsun âlem küresinden bir parçadır ✱ Kâsenin ağzındaki dairenin yayı, kuyunun dibinde Dünya’nın merkezine yakın olduğu için daha kabarık olur. Minarenin tepesinde ise ona göre doğruya yakındır;
+
+57
+00:11:56,260 --> 00:12:09,120
+bu yüzden bir miktar su artar ✱ Üçüncü mesele şudur: Çok yüksek bir minarenin şerefesinde iki yerden birer taş bırakılsa, taşların düştüğü yerlerin arası, şerefede bırakıldıkları yerlerin arasından daha az olur.
+
+58
+00:12:09,670 --> 00:12:25,040
+Mesela şerefenin bir kenarından öbür kenarına on arşın olsa, taşların düştüğü yerlerin arası on arşından az gelir. İki duvarın tavandaki ve temeldeki aralığı da bunun gibi eşit değildir. Çünkü iki çekülün başı ile sonu arasındaki uzaklık aynı olmaz;
+
+59
+00:12:25,590 --> 00:12:34,360
+ipler gitgide yaklaşır ve sonunda Dünya’nın merkezinde buluşması gerekir ✱ Yuvarlaklık kuralına dayanan dinî meseleler de sorulur ✱ Birinci mesele:
+
+60
+00:12:34,910 --> 00:12:46,430
+Zeyd, İngiliz gemileriyle doksanıncı enleme, yani kutba varsa, orada altı ay gündüz, altı ay gece olduğuna göre o sürede beş vakit namazı ve ramazan orucunu nasıl yerine getirir? ✱ İkinci mesele:
+
+61
+00:12:46,980 --> 00:13:05,760
+Zeyd ile Amr, kıyamet alametlerinden olan Güneş’in batıdan doğması üzerine tartışırlar. Zeyd, “Bu meseleyi astronomi ilminin kurallarına uydurmak mümkündür.” der, Amr inkâr eder. Zeyd, Takıyyüddin er-Râsıd’ın[^9] sözüne dayanarak uyuşmayı şöyle açıklar: “Tutulum dairesi (mıntıkatü’l-büruc:
+
+62
+00:13:06,310 --> 00:13:18,650
+Güneş’in yıllık yolu), eğiminin en büyük derecesini geçip uzun zaman içinde yavaş yavaş ekvatorun ufkuyla çakışır. Öbür gezegenlerin kuşakları da onun gibi çakışır; böylece Güneş battığı yerden doğmuş olur.
+
+63
+00:13:19,200 --> 00:13:31,350
+Nitekim şimdi de altmış altıncı enlemde Güneş battığı yerden doğar.”[^10] Amr ise inkârında direnip “Bu yolla uyuşma mümkün değildir. Eğer mümkünse karım boş olsun.” dese, boşama gerçekleşir mi? ✱ Üçüncü mesele:
+
+64
+00:13:31,900 --> 00:13:47,810
+Zeyd, “Mekke şehrinden başka yerde bir mekân vardır ki orada dört yön de kıbledir; orası Kâbe’nin tam ayakucu noktasıdır.” der. Amr bunu inkâr edip reddeder. İkisi, bunun doğru olup olmamasına bir köle azat etmeyi bağlasalar, hangisininki gerçekleşir?
+
+65
+00:13:48,360 --> 00:13:50,600
+Bu üç sorunun cevabına burada girilmedi.
+
+66
+00:13:51,600 --> 00:13:52,460
+Dördüncü Tür
+
+67
+00:13:54,060 --> 00:14:01,680
+Bu tür, feleklerin ve yerin işlerini[^11] belirlemek için âlem küresi üzerinde düşünülen ve çizilen on büyük daireyi bildirir.
+
+68
+00:14:02,680 --> 00:14:20,010
+Ey aziz dost! Bilinsin ki astronomi ehli, feleklerin ve yerin işlerini belirlemek ve birbirine bağlamak için âlem küresi üzerinde, kutuplarıyla birlikte birçok daire tanımlamıştır. Tanınmış daireleri iki kısma ayırmış, bir kısmını büyük daireler, bir kısmını küçük daireler saymıştır.
+
+69
+00:14:20,560 --> 00:14:34,580
+Büyük daire, yukarıda açıklandığı gibi, âlem küresini iki eşit parçaya bölen ve merkezi şüphesiz âlemin merkezi olan dairedir. Küçük daire ise âlem küresini ikiye bölmez. Kendi küresine göre büyük olsa da ona küçük derler.
+
+70
+00:14:35,130 --> 00:14:55,870
+Gezegenlerin üzerinde döndüğü küçük feleklerin (tedvir) kuşakları böyledir. Büyük daireler ondur: gök ekvatoru, tutulum dairesi, dört kutuptan geçen daire, ufuk dairesi, meridyen dairesi, yükseklik dairesi, birinci düşey daire, eğim dairesi, enlem dairesi ve görünen göğün ortasından geçen daire.
+
+71
+00:14:56,420 --> 00:15:13,230
+Bu tanınmış dairelerin bazısı âlem küresi üzerinde ayrı ve hareketli olarak konmuş, bazısı bitişik ve sabit olarak çizilmiştir. Ayrı ve hareketli büyük daireler altıdır: ufuk, meridyen, yükseklik, birinci düşey, eğim ve enlem daireleri.
+
+72
+00:15:13,780 --> 00:15:29,660
+Bitişik ve sabit olanlar ise bu altısının dışındaki büyük dairelerle küçük dairelerdir. On büyük dairenin birincisi gök ekvatorudur.[^12] Ona doğru felek (felek-i müstakim) de derler. Eskilerin buna “gündüzü eşitleyen” anlamında muaddil demesinin sebebi şudur:
+
+73
+00:15:30,210 --> 00:15:46,920
+Güneş onun hizasına gelince, doksanıncı enlem dışındaki bütün bölgelerde gece ile gündüz yaklaşık olarak eşitlenir. Gök ekvatorunun düzleminde, yer küresi üzerinde çizilen daireye ekvator (hatt-ı istiva) derler; çünkü felek orada dosdoğru, dolap gibi döner.
+
+74
+00:15:47,470 --> 00:16:00,360
+Yani gök ekvatorunun âlemi kestiği düşünülürse ekvator, bu kesişmenin yeryüzünde oluşturduğu dairenin çevresidir. Gök ekvatoruna paralel dairelere günlük yörüngeler derler. Bunlar varlığı düşünülen küçük dairelerdir.
+
+75
+00:16:00,910 --> 00:16:15,810
+En büyük felekte alınan her nokta, o felek dönerken, âlemin kutupları ile gök ekvatoru arasında böyle bir daire çizer. Günlük hareketle çizildikleri için bunlara günlük yörüngeler denir. İkinci daire tutulum dairesidir. Ona burçlar feleği de derler;
+
+76
+00:16:16,360 --> 00:16:30,620
+on iki burç onun üzerinde sayıldığı için burçlar dairesi adını da verirler. Buna paralel dairelere enlem yörüngeleri derler. Çünkü bir yıldızın merkezi bunlardan birinin düzleminde bulunursa, burçlar dairesinden kuzeye ya da güneye sapmış olur.
+
+77
+00:16:31,170 --> 00:16:44,320
+O yıldızın enlemi, bulunduğu daire ile burçlar dairesi arasındaki uzaklıktır. Bu daireler de günlük yörüngeler gibi varlığı düşünülen küçük dairelerdir. Burçlar feleğinin iki kutbu, burçlar dairesinin de iki kutbudur;
+
+78
+00:16:44,870 --> 00:17:01,630
+bunlar âlemin iki kutbu olan gök ekvatoru kutuplarından başkadır ✱ Öyleyse gök ekvatoru ile burçlar dairesi, âlemin çevresinde karşılıklı iki noktada kesişmelidir. Bu iki nokta arasında her birinin yarım dairesi kalır; çünkü burçlar dairesi de gök ekvatoru gibi büyük dairedir.
+
+79
+00:17:02,180 --> 00:17:18,290
+Bu noktalardan, burçlar feleğinin gök ekvatorundan kuzeye sapmaya başladığı noktaya ilkbahar ılımı (nokta-i itidal-i rebiî) derler; çünkü Güneş oraya gelince insanların yaşadığı yerlerin çoğunda ilkbahar olur. Karşısındakine de sonbahar ılımı derler.
+
+80
+00:17:18,840 --> 00:17:31,030
+Yine burçlar dairesinin gök ekvatoruna en uzak olduğu yerler, yarımlarının ortasındaki iki nokta olmalıdır. Biri kuzey kutbu tarafındadır, ona yaz gün dönümü (nokta-i inkılab-ı sayfî) derler.
+
+81
+00:17:31,580 --> 00:17:42,420
+Öbürü güney kutbu tarafındadır, ona kış gün dönümü derler ✱ Bu iki kesişme ve iki uzaklıkla burçlar dairesinin dört noktası belirlenmiş olur ve daire bunlarla dört çeyreğe bölünür.
+
+82
+00:17:42,970 --> 00:17:57,940
+Sonra bu dört çeyrekten bitişik iki tanesinin her biri üzerinde ikişer nokta alınmış, böylece o çeyrekler üçer eşit parçaya bölünmüştür. Ardından altı büyük daire düşünülmüştür; hepsi karşılıklı iki noktada, yani burçların iki kutbunda kesişir.
+
+83
+00:17:58,490 --> 00:18:11,330
+Üçüncü daire, dört kutuptan geçen dairedir ve bu altı daireden biridir. Âlem küresi üzerinde bunun iki kutbu, iki ılım noktasıdır. Bu daire âlemin iki kutbundan, burçların iki kutbundan ve iki gün dönümünden geçer;
+
+84
+00:18:11,880 --> 00:18:26,730
+onun için ona dört kutuptan geçen daire derler. Altı daireden bir başkası iki ılım noktasından geçer; onun kutupları da iki gün dönümüdür. Kalan dört daire, o iki çeyrek üzerinde alınan dört noktadan ve bunların karşısındaki dört noktadan geçer;
+
+85
+00:18:27,280 --> 00:18:42,370
+bunların kutupları da burçlar dairesi üzerinde alınan noktalardır. Böylece sekizinci felek bu altı daireyle on iki kısma ayrılmış, her kısmını iki yarım daire kuşatmıştır. Her kısımda burçlar kuşağından düşen yay, burç adıyla ün kazanmıştır.
+
+86
+00:18:42,920 --> 00:18:59,190
+Sekizinci feleğe bunun için burçlar feleği denilmiştir. Bu altı dairenin âlemi kestiği düşünülürse, en büyük felek ve gezegenlerin temsilci felekleri (mümessel)[^13] hep on iki burca bölünür. Dördüncü daire ufuk dairesidir. Bu, hareketli bir büyük dairedir;
+
+87
+00:18:59,740 --> 00:19:14,790
+feleğin görünen yarısını görünmeyen yarısından ayırır. Yıldızların doğuşu ve batışı ona göre belirlenir ve bilinir. İki kutbu, başucu ve ayakucu noktalarıdır (semt-i re’s ve semt-i kadem). Ufuk dairesi gök ekvatorunu iki noktada ortadan böler.
+
+88
+00:19:15,340 --> 00:19:31,810
+Birine doğu noktası ve ılım doğuşu, öbürüne batı noktası ve ılım batışı derler. Bu iki noktayı birleştiren doğru çizgiye doğu batı çizgisi ve ılım çizgisi derler. Ufuk dairesinin burçlar dairesiyle kesiştiği iki noktaya doğan (tâli) ve batan (gârib) derler.
+
+89
+00:19:32,360 --> 00:19:49,460
+Doğu noktası ile burçlar dairesi ya da yıldızın merkezi arasında, ufuk dairesinde kalan en kısa yaya doğu genişliği, batı noktası ile bunların arasında kalan en kısa yaya da batı genişliği derler. Ufuk dairesine paralel küçük dairelere yükseklik çemberleri (mukantarat) derler.
+
+90
+00:19:50,010 --> 00:20:06,450
+Ufkun üstündekilere yükselme çemberleri, altındakilere alçalma çemberleri adını verirler. Beşinci daire meridyen dairesidir. Bu da hareketli bir büyük dairedir; âlemin iki kutbundan, başucu ve ayakucu noktalarından geçer. İki kutbu, doğu noktası ile batı noktasıdır.
+
+91
+00:20:07,000 --> 00:20:20,900
+Meridyen dairesi, ufuk dairesini iki noktada ortadan böler. Biri güney noktası, öbürü kuzey noktasıdır. Bu iki noktayı birleştiren çizgiye meridyen çizgisi, öğle (zeval) çizgisi ve güney kuzey çizgisi derler.
+
+92
+00:20:21,450 --> 00:20:33,160
+Bütün bu anlatılanlar doksanıncı enlemin dışındaki yerler içindir ✱ Altıncı daire yükseklik dairesidir (daire-i irtifa); ona semt dairesi de derler. Bu, hareketli bir büyük dairedir.
+
+93
+00:20:33,710 --> 00:20:49,690
+Başucu ve ayakucu noktalarından geçer;[^14] bir de âlemin merkezinden gelip Güneş’in ya da yıldızın merkezinden geçen ve en yüce feleğin yüzeyine çıkan çizginin ucundan geçer. Yükseklik dairesi, ufuk dairesini iki noktada dik açıyla keser. O noktalar sabit değildir;
+
+94
+00:20:50,240 --> 00:21:01,500
+Güneş ve yıldız ilerledikçe ufuk dairesi üzerinde yer değiştirir. Her birine semt noktası derler. Bu noktalarla doğu ve batı noktaları arasında, ufuk dairesinde kalan yaya semt yayı derler.
+
+95
+00:21:02,050 --> 00:21:19,080
+Semt noktalarıyla güney ve kuzey noktaları arasında kalan yaya da semt tamamlayıcısı derler. Yükseklik dairesi bir gün bir gecede iki kez meridyen dairesiyle çakışır ✱ Yedinci daireye gelince ✱ o, birinci düşey dairedir (evvelü’s-sümut). Bu, hareketli bir büyük dairedir;
+
+96
+00:21:19,630 --> 00:21:36,710
+başucu ve ayakucu noktalarından, doğu ve batı noktalarından geçer. Kutupları güney ve kuzey noktalarıdır. Bu daire, meridyen dairesiyle başucu ve ayakucu noktalarında dik açıyla kesişir. Âlem küresi bu daire, meridyen dairesi ve ufuk dairesiyle sekiz eşit parçaya ayrılır;
+
+97
+00:21:37,260 --> 00:21:53,930
+dördü yerin üstünde, dördü ufkun altındadır. Buna semtlerin ilki anlamındaki bu adı vermelerinin sebebi şudur: Yükseklik dairesi bununla çakışınca ne semt yayı ne de semt tamamlayıcısı kalır. Birinci düşey daireye değen günlük yörüngeye de şehrin yörüngesi derler;
+
+98
+00:21:54,480 --> 00:22:09,210
+o şehir halkının başucu noktasının yörüngesidir ✱ Sekizinci daire eğim dairesidir (daire-i meyil). Bu da hareketli bir büyük dairedir ve gök ekvatorunun iki kutbundan geçer. Yıldızın gök ekvatoruna uzaklığı ve tutulum dairesinin eğimi bununla bilinir;
+
+99
+00:22:09,760 --> 00:22:26,680
+buna birinci eğim denilmiştir ✱ Dokuzuncu daire enlem dairesidir (daire-i arz). Bu da hareketli bir büyük dairedir. Burçlar feleğinin iki kutbundan geçer; bir de âlemin merkezinden gelip yıldızın merkezinden geçen ve burçlar feleğinin yüzeyine çıkan çizginin ucundan geçer.
+
+100
+00:22:27,230 --> 00:22:43,790
+Yıldızın enlemi bu daireyle bilinir. Burçlar feleğinin gök ekvatoruna göre ikinci eğimi de bununla bulunur ✱ Onuncu daire, görünen göğün ortasından geçen dairedir. Bu daire tutulum dairesinin ve ufuk dairesinin kutuplarından geçer. İki kutbu, doğan ve batan noktalardır.
+
+101
+00:22:44,340 --> 00:22:58,210
+Ufuk dairesi ile tutulum dairesinin kutbu arasında, ya da tersine, bu dairede kalan en kısa yay, görünen iklimin enlemidir. Burada bu büyük daireleri açıklamakla yetinildi; kalan dairelerin yeri geldikçe yazılması uygun görüldü.
+
+102
+00:22:59,210 --> 00:22:59,850
+Beşinci Tür
+
+103
+00:23:01,450 --> 00:23:14,350
+Bu tür, büyük feleklerin katlarının yapısını, onların içindeki küçük feleklerin hareketlerini, günlük dönüş hareketinin nasıl olduğunu, yönlerin belirlenmesini ve gök cisimlerinin ne olduğunu kısaca bildirir.
+
+104
+00:23:15,350 --> 00:23:35,180
+Ey aziz dost! Bilinsin ki astronomi ehli şöyle demiştir: Eşsiz eserleri örneksiz yaratan, hikmet sahibi, kâinatın Yaratıcısı (yüceliği ulu olsun) hazretlerinin dilemesi ve sanatıyla bütün felekler ve toprağa varıncaya kadar unsur cisimleri, lahana yaprakları gibi[^15] birbirinin içine yerleşmiş birçok küredir.
+
+105
+00:23:35,730 --> 00:23:48,530
+Sırasıyla büyüğü küçüğünü kuşatıp çevreler. Her yandan birbirine değer ve birbirini örter; hepsi tek bir küre biçimine girer. Cisimler âlemi, Rabbin kudreti ve hikmetiyle bu eşsiz ve hikmetli düzen üzere kurulmuştur.
+
+106
+00:23:49,080 --> 00:24:06,130
+İslâm filozoflarının hepsi ve din âlimlerinin çoğu, bu şaşırtıcı yapının şeklini ve düzenini isabetli görüşleriyle şöyle kabul etmiştir: Cisimler âlemi birbirini kuşatan kürelerdir. Unsurların üzerinde felekler soğan gibi kat kattır ve hepsi birden bir top biçimine girmiştir.
+
+107
+00:24:06,680 --> 00:24:23,770
+Esîrî cisimler, yani büyük felekler dokuz tanedir. Bütün yüce cisimlerin ve aşağıdaki unsurların tam ortasında, varlığı düşünülen bir nokta vardır; o, âlemin merkezidir ve bütün insanların ayağının altındadır. Bu dokuz göğün en büyüğü ve en ulusu atlas feleğidir.
+
+108
+00:24:24,320 --> 00:24:34,330
+Cihanın yönlerini belirleyen ve zamanın vakitlerini gösteren odur. Bu felek öbür felekleri hükmünün avucuna alıp yirmi dört saatte bir kez bütün parlak yıldızlarla,
+
+109
+00:24:34,630 --> 00:24:48,100
+sabit yıldızlarla ve gezegenlerle birlikte doğudan batıya döner ✱ Gece ile gündüzde, aydınlık günde ve karanlık gecede sürekli görülen bütün doğuşlar ve batışlar onun hareketine bağlıdır. Bu dokuz feleğin sonuncusu Ay feleğidir.
+
+110
+00:24:48,650 --> 00:25:05,570
+O, hava boşluğundaki varlıkları, oluş ve bozuluş âlemini ve eşyayı her yandan kuşatmıştır. Dört unsurun küreleri bu feleğin içinde, mertebelerine göre yerleşip kalmıştır. Her durumda çevre tarafı yukarı, merkez tarafı aşağıdır. Yerin yüzünde ve suda[^16] duran ve gezen insanların başları
+
+111
+00:25:06,570 --> 00:25:21,090
+Ay feleğine doğru, ayakları âlemin merkezine doğrudur; bu kesinleşmiş bir şeydir. Bu dokuz felek ve içindekiler duru, parlak ve saydamdır. Son derece duru oldukları için bunlara kimi zaman billur gibi, kimi zaman buz gibi, kimi zaman su gibi demişlerdir.
+
+112
+00:25:21,640 --> 00:25:29,450
+Feleklerin ve unsurların büyükleriyle küçükleri arasında artık bir yer ya da boşluk bulunmadığında filozofların hepsi birleşmiştir.
+
+113
+00:25:30,000 --> 00:25:48,480
+En büyük feleğin ötesinde bulunduğu söylenegelen boşluğu ise eski filozoflar “maddeden ayrı, var olan bir uzaklık” diye, kelam âlimleri “var sanılan bir uzaklık” diye açıklamışlardır. Büyük felekleri belirlemek, göklerin hâllerini açıklamaya yetmemiştir. Çünkü astronomi ehli yedi gezegende değişen durumlar gördü.
+
+114
+00:25:49,030 --> 00:25:56,670
+Bu yıldızlar kimi zaman ileri gidiyor, kimi zaman duruyor, kimi zaman yavaşlıyor, kimi zaman hızlanıyor, kimi zaman da geri dönüyordu.
+
+115
+00:25:57,220 --> 00:26:10,000
+Kimi zaman Güneş gibi, en büyük eğimi gösteren iki gün dönümü noktası arasında kalıyor, kimi zaman öbür gezegenler gibi bu noktaları kuzeye ve güneye doğru çok aşıyorlardı. Işıkları kimi zaman artıyor, kimi zaman eksiliyordu;
+
+116
+00:26:10,550 --> 00:26:20,330
+bu hâllerle kimi zaman Dünya’ya yaklaşıyor, kimi zaman uzaklaşıyorlardı. Ay ve Güneş tutulmaları da hep aynı biçimde olmuyor, kimi zaman tam, kimi zaman kısmi oluyordu.
+
+117
+00:26:20,880 --> 00:26:33,660
+Kısacası göklerin bunlara benzer değişik işlerini kendi gözleriyle gördüler ✱ Bunların sebeplerini açıklamak, hesaplarını doğrultup denkleştirmek ve düzene koymak için pek çok küçük felek varsaymak zorunda kaldılar.
+
+118
+00:26:34,210 --> 00:26:50,210
+Bu küçük felekler büyük feleklerin içinde, yani aynı merkezli iki paralel yüzeyin arasındaki kalınlıkta bulunur. Kimi Dünya’yı içine alır, kimi almaz; kiminin merkezi ve kutupları ortaktır, kimininki ayrıdır; kalınlık ve inceliği kiminin her yerde eşittir, kiminin değildir.
+
+119
+00:26:50,760 --> 00:27:09,210
+Bunları bedenin organlarına benzetip ikinci felekler ve tedvirler saydılar. Şimdi biz de gökleri ve yeri örneksiz yaratan, hikmet sahibi Yaratıcı’nın sanatının inceliklerini ve hikmetinin gerçeklerini düşünüp anarak O’nu tanımak isteyenlere, feleklerin parçalarını zihinde canlandırmak kolay olsun istedik.
+
+120
+00:27:09,760 --> 00:27:25,070
+Akılla kavranan bu şeyler elle tutulur gibi açıkça görünsün diye büyük feleklerin şekillerini buraya çizdik. Feleklerin kabuklarından toprağın özünün özüne girip oradan kendine gelesin ve Rabbini bulasın diye de göklerin sırasını anlatırken yukarıdan aşağıya inme yolunu tuttuk.
+
+121
+00:27:25,620 --> 00:27:27,070
+Büyük feleklerin şekli budur.
+
+122
+00:27:28,070 --> 00:27:44,350
+Burada iç içe dairelerle çizilmiş bir felekler şekli vardır. En dışta felekler feleği, onun içinde on iki burcun yazıldığı felek, sonra sırasıyla Zuhal, Müşteri, Merih, Güneş, Zühre, Utarit ve Ay felekleri, ortada da Dünya küresi görülür.[^17]
+
+123
+00:27:45,350 --> 00:27:46,110
+Altıncı Tür
+
+124
+00:27:47,710 --> 00:27:56,970
+Bu tür, atlas feleğinin yapısını, günlük hareketinin hızını, bütün feleklere ve unsurlara hükmedişini ve kapladığı yerin genişliğini bildirir.
+
+125
+00:27:57,970 --> 00:28:16,830
+Ey aziz dost! Bilinsin ki astronomi ehli şöyle demiştir: En yüce felek, Ay feleğinden sayılınca dokuzuncu felektir; yukarıda açıklandığı gibi birçok ad ve sanla ün kazanmıştır. Merkezi âlemin merkezi, kutbu âlemin kutbudur; iki paralel yüzeyle kuşatılmış küre biçiminde bir cisimdir.
+
+126
+00:28:17,380 --> 00:28:29,310
+Üzerinde hiç yıldız bulunmadığı için atlas feleği adını almıştır. Bütün gök cisimlerini ve öbür cisimleri kuşattığı için cisimler âlemi onda son bulur; gerçek yukarı odur, yönleri de o belirler.
+
+127
+00:28:29,860 --> 00:28:45,790
+Göklerin ötesinde ne boşluk ne doluluk olabileceği varsayıldığı için, onun dış bükey yüzeyi hiçbir şeye değmez. Billur gibi basit ve duru bir cisimdir, bütün nakışlardan arınmıştır. İç bükey yüzeyi ise kendi içindeki sabit yıldızlar feleğinin dış bükey yüzeyine değer.
+
+128
+00:28:46,340 --> 00:28:50,790
+Bu en büyük feleğin altında ona ait küçük felekler varsaymaya gerek yoktur.
+
+129
+00:28:51,340 --> 00:29:06,930
+Yalnız büyük dairelerden gök ekvatoru, bunun çevresinde iki kutbunun tam ortasında, bir de eğim dairesi varsayılmıştır.[^18] Bu felek bunca genişliği ve büyüklüğüyle, âlemin merkezi çevresinde, yerinden ayrılmadan doğudan batıya hızla döner.
+
+130
+00:29:07,480 --> 00:29:19,400
+İçindeki bütün felekleri, ateş küresini ve hava küresinin bir kısmını da birlikte döndürüp yirmi dört eşit saatte bir dönüşünü tamamlar. Her feleğin bir mekânı ve yeri vardır, oradan asla ayrılmaz.
+
+131
+00:29:19,950 --> 00:29:25,150
+Ama kendi yerinde bütün parçalarıyla döner, göz açıp kapayıncaya kadar bile durmaz.
+
+132
+00:29:25,700 --> 00:29:41,370
+En büyük feleğin kuşağının hareketi son derece hızlıdır ✱ Nitekim geometri deliliyle sabittir ki bir at en hızlı koşusunda iki ayağını kaldırıp koyuncaya kadar en büyük felek üç bin fersah yol alır.[^19] Hikmet sahibi Yaratıcı her eksiklikten uzaktır!
+
+133
+00:29:41,920 --> 00:29:52,770
+Bu ne şaşırtıcı hız, ne görülmemiş güçtür ki bir anda Dünya küresinin çapından daha uzun bir yol boyunca Güneş’i feleğiyle birlikte alıp götürür. Bu hıza şu hadis de tanıklık eder:
+
+134
+00:29:53,320 --> 00:30:09,340
+Allah’ın en sevgili kulu Peygamberimiz (Allah’ın salât ve selâmı onun üzerine olsun) öğle vaktinde Cebrail’e (selâm üzerine olsun) sormuştur: “Ey kardeşim, ey Cebrail! Güneş tepe noktasını geçti mi?” Cebrail, “Hayır, evet.” diye cevap vermiştir.
+
+135
+00:30:09,890 --> 00:30:26,270
+Peygamberimiz (Allah’ın salât ve selâmı onun üzerine olsun), “Hayır dedikten sonra niçin evet dedin?” diye sormuştur. Cebrail şöyle cevap vermiştir: “Sen sorduğunda Güneş henüz tepe noktasını geçmemişti. Ben hayır deyinceye kadar Güneş beş yüz fersahlık yol alıp gün ortasını geçti;
+
+136
+00:30:26,820 --> 00:30:33,390
+onun için evet dedim.” Yüce Hak bunu açık bir âyetle buyurmuştur: “Güneş de kendi karar yerine doğru akıp gider.
+
+137
+00:30:33,940 --> 00:30:50,290
+Bu, aziz ve her şeyi bilen Allah’ın takdiridir.” Bu, âyeti “Güneş’in durup dinleneceği yer yoktur” anlamına gelecek biçimde, olumsuzluk ekiyle okuyanların rivayetine göredir. Onlar İbn Abbas, İbn Mesud, İkrime ve Atâ hazretleridir (Allah onlardan razı olsun).
+
+138
+00:30:50,840 --> 00:31:00,030
+Hesap ve geometri ehli, feleklerin ve yıldızların uzaklıklarını, cisimlerinin kalınlıklarını ve ölçülerini hesap ve kıyasla uzun uzun açıklamıştır.
+
+139
+00:31:00,580 --> 00:31:14,000
+Ama en büyük feleğin büyüklüğünü bilmekte, genişliğini ölçmekte ve dış bükey yüzeyinin âlemin merkezine uzaklığını hesaplamakta âciz kaldıklarını itiraf etmişler, “Onu ancak yaratan Yaratıcı bilir.” demişlerdir.
+
+140
+00:31:14,550 --> 00:31:24,520
+Öbür felekleri, sabit yıldızları ve gezegenleri ise hesap ve geometri ehlinin gözlem aletleriyle ölçtükleri kadarıyla burada kısaca anlatmak uygun görülmüştür.
+
+141
+00:31:25,070 --> 00:31:43,910
+Ta ki en son amacımız olan Mevla’yı tanımaya vesile olan türlü sanatlarını düşünen, hikmetlerinin sırlarını anan, kudretinin ve büyüklüğünün eserlerini inceleyip seyreden akıl sahiplerine kolaylık olsun. Onlar her şeyi kendi varlıklarında mevcut görüp nefislerini tanısınlar, oradan Rablerini tanımaya yol bulsunlar.
+
+142
+00:31:44,460 --> 00:32:02,960
+Felekleri ve yıldızları ölçmek, matematik ilminden payı olmayanlara uzak ve imkânsız görünür. Gerçekte ise bunlar, kesin ilimlerin kurallarına dayanan, doğruluğu ortaya konmuş akıl hükümleridir ✱ Gök cisimlerinin ne olduğuna gelince, eski filozoflara göre bütün felekler ve yıldızlar basit cisimlerdir.
+
+143
+00:32:03,510 --> 00:32:20,340
+Ne ağır ne hafiftirler; ne sıcak ne soğukturlar; ne yaş ne kurudurlar. Ne yırtılır ne de yeniden bitişirler; son derece ince ve durudurlar ✱ Nitekim yüce Hak buyurmuştur: “Göklerin ve yerin yaratılışı, insanların yaratılışından elbette daha büyüktür;
+
+144
+00:32:20,890 --> 00:32:39,900
+fakat insanların çoğu bilmez.” “Kudret ve ululuk sahibi yüce Allah’ı tesbih ederim. Âlemi var eden, onu örneksiz yaratan, feleklerin hareketlerini, günlerle gecelerin birbirini izlemesini takdir eden Allah her eksiklikten uzaktır.” “Rabbimiz! Sen bunu boşuna yaratmadın. Sen her eksiklikten uzaksın;
+
+145
+00:32:40,450 --> 00:32:48,530
+bizi ateş azabından koru.” “Bizi, göklerin ve yerin yaratılışını, geceyle gündüzün birbiri ardınca gelişini düşünenlerden eyle.”
