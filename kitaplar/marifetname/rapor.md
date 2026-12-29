@@ -4723,3 +4723,69 @@ Dosya: `sadelestirilmis/40-fenn-i-evvel-bab-2-fasl-9-10.md`.
 - s. 80’deki harfli beyitler (ay harfleri, yirmi sekiz ve sekiz harflik diziler) ile s. 82’deki yedi lafız seste anlaşılmaz bir hece dizisi gibi duyulur; anlam paragrafı açıklar. Seslendirmede dinlenerek denetlenmelidir.
 - Bölüm uzundur; istenirse s. 78’deki Onuncu Fasıl başlığından iki videoya bölünebilir.
 - s. 82 “yapma sâ‘âtı” ve s. 78 “eseriyyât” başka bir nüshayla karşılaştırılabilir.
+
+## 41 · Fenn-i Evvel, Bâb-ı Sâlis, Fasl-ı Evvel, Sânî ve Sâlis (s. 91–99)
+
+Dosya: `aktarim/41-fenn-i-evvel-bab-3-fasl-1-3.md`. Kaynak: PDF s. 106–114 (matbu s. 91–99, sayfa + 15; sayfa numaraları görüntüde doğrulandı).
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 91’in başında, ayrı satırdaki «﴿باب ثالث﴾» başlığı (dn. 1). Bâbın giriş cümlesi bu bölüme girer.
+- **İç sınırlar:** Fasl-ı Sânî s. 92’de (dn. 6), Fasl-ı Sâlis s. 94’te (dn. 11) başlar.
+- **Bitiş:** s. 99’un sondan ikinci satırında “ve lâ ilâhe gayruhu” sözüyle biter (dn. 31). Aynı satırdaki «﴿فصل رابع﴾» başlığı ve sonrası 42. bölüme aittir.
+- Yapı: Fasl-ı Evvel dört nev‘ (s. 91–92), Fasl-ı Sânî dört nev‘ (s. 92–94), Fasl-ı Sâlis sekiz nev‘ (s. 94–99).
+- **Manzûme, şekil, tablo:** yoktur. Sınırlarda da manzûme yoktur.
+- Sayfalar 200 dpi görüntüden örtüşen şeritlerle okundu, şüpheli yerler büyütüldü. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+
+### Baskı hataları ve notlar
+
+- s. 91 «حرمين» (dn. 4), «ايدرى» (iderdi); s. 92 «يتمشلردر» (yetmişlerdir); s. 93 «مزاجسر» (mizâcsız), «تكاسفدن», «اجازء», «بر شديد» (dn. 9); s. 94 ikinci nev‘in başlığı «﴿نوع ثالث﴾» (dn. 14), «يهد الله» (dn. 13), «حرات» (harâret); s. 95 «ثخونت» (dn. 15), «هوتخلخليله» (hevâ tahalhuliyle); s. 96 «خاط» (dn. 18), «اول وهواى» (dn. 19), «سته‌دن» (dn. 20), «ذواياى» (zevâyâ-yı), «الوب» (olub); s. 97 «متصرف», «ممثلنده» (dn. 23), «اثخن»; s. 98 «دريا بارد» (dn. 24); s. 99 «مزه» (dn. 28), «غزبى» (dn. 29).
+- **Hesaplar denetlendi:** 41.926 − 15.026 = 26.900 fersah tutar (dn. 2). Hava katları 10.000 + 5.010 + 16 = 15.026 fersah tutar.
+- **Dikkat (sağlık ve güvenlik):** s. 92’de mağara havasının mum aleviyle yoklanması (dn. 5); s. 98–99’da vebânın havadan doğduğu görüşü (dn. 26); s. 99’da havanın ve rüzgârların hastalıklara etkisi, felçliye sıcak havanın, hastaya sabâ rüzgârının iyi geldiği sözü (dn. 28) vardır. Hepsi eksiltilmeden aktarıldı, dipnotta belirtildi. Dipnotlar seslendirilmez. Halkları, kadınları ya da bir topluluğu aşağılayan yer yoktur.
+- Âyet: Talâk 65:12 (dn. 3), Nûr 24:35 (dn. 13). Hadîs: “Nusirtü bi’s-sabâ …” Buhârî, İstiskâ 26; Müslim, İstiskâ 17 (dn. 30). “Leyse hünâlike sabâhun …” ve “Levle’r-rîhu …” sözlerinin kaynağı tespit edilemedi (dn. 12, 17). Hadîs ve söz kaynakları ezberden verildi, basılı nüshadan denetlenmedi.
+- Aktarılmayanlar: süslü sayfa numaraları, s. 97’deki forma işareti («ـ ١٣ ـ معرفتنامه»), s. 98’deki müteakip kelimesi («والدخان»), “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım 6299, sadeleştirme 5538.
+- Dipnot: 31. Başlık: 20. Düz paragraf: 44. Sayfa imi: 9. Metindeki ✱: 30; «…»: 6.
+- `[?]` yoktur. Tahmini okuma: 18 satır (6’sı zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 91 | «اثريات» | esîriyyât | “Eseriyyât” olabilir; 40’ta (s. 78) öyle okundu. |
+| 91 | «حرمين» | Haremeyn | Baskı biçimi korundu; doğrusu “Harreteyn”. Sadeleştirmede düzeltildi. |
+| 93 | «تكاسفدن», «اجازء سحابه», «بر شديد» | tekâsüfden, eczâ’-i sehâba, berd-i şedîd | Cümlenin gelişi. |
+| 94 | «شموخ» | şümûh | Yükselme; harfler açık, anlam seyrek. |
+| 95 | «ثخونت» | suhûnet | Hareketin ısıtması anlatılıyor. |
+| 95 | «هوتخلخليله» | hevâ tahalhuliyle | Elif düşmüş. |
+| 95 | «اصول جهان جهات اشخاصه» | usûl-i cihân cihât-ı eşhâsa | **Zayıf.** “Usûl-i cihât-ı cihân eşhâsa” beklenir; anlam aynı. |
+| 96 | «خاط فاضلى» | hılt-ı fâzılı | Lâm yerine elif dizilmiş. |
+| 96 | «اول وهواى خارج» | ve ol hevâ-yı hâric | **Zayıf.** “Evvel” de okunabilir. |
+| 96 | «سته‌دن» | seneden | “Sitteden” (altı) dört mevsimle çelişir. |
+| 97 | «متصرف» | munsarif | Güneş’in dönüşü anlatılıyor. |
+| 97 | «ممثلنده» | mümâsilinde | **Zayıf.** “Mümesselinde” olabilir; anlam aynı. |
+| 97 | «اثخن» | eshan | “Esahn” (daha kalın) olabilir; sıcak ışığın hapsi anlatılıyor. |
+| 98 | «ايتمسيله دريا بارد حار» | itmesiyledir yâ bâd-ı hârr | Rüzgâr hem soğuk hem sıcak olamaz. |
+| 99 | «چكللى» | çakıllı | **Zayıf.** Suyun taş bağlaması. |
+| 99 | «عرقنه» | ‘ırkına | **Zayıf.** Nefes borusunun açıklaması. |
+| 99 | «مزه‌يى» | mirreyi | Rengi sarartan safradır. |
+| 99 | «ارواح رياح» | ervah-ı riyâh | **Zayıf.** “Ervâh-ı riyâh” olabilir. |
+
+## 41 · Sadeleştirme
+
+Dosya: `sadelestirilmis/41-fenn-i-evvel-bab-3-fasl-1-3.md`.
+
+- Başlıklar `## Üçüncü Bâb`, `### Birinci Fasıl`, `### İkinci Fasıl`, `### Üçüncü Fasıl`; altlarında `#### Birinci Tür` ….
+- Yeni başlıca karşılıklar: tabaka-i zemherîriyye “dondurucu kat”, tabaka-i duhâniyye “duman katı”, küretü’n-nesîm “meltem küresi”, ümm-i zevba‘a “kasırga anası”, müsâmete “başucunda bulunma”, ta‘affün “kokuşma”.
+- Düzeltilen yerler: s. 91 “iki Harre’nin ateşi” (dn. 4), s. 94 “İkinci Tür” başlığı (dn. 14). Aktarımda baskıdaki gibidir.
+- Başlık (20), düz paragraf (44), sayfa imi (9), dipnot (31), ✱ (30) ve «…» (6) aktarımla aynı sıradadır.
+- `hazirla.py` 554 parça, 5538 kelime (~43 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 45 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 41.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 96’daki solunum ve ışık yansıması cümleleri çok kapalıdır; sadeleştirmede açılarak yazıldı.
+- s. 97’deki “eğim” anlatımı dinlerken zor izlenebilir; İkizler ve Aslan örneği korundu.
