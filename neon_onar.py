@@ -7,7 +7,12 @@
   python3 neon_onar.py sec <konu>
       iterasyonlar/<konu>/ (sonuc.json, secilen/) adaylarını dinletir; temiz olanı paketteki cümlenin yerine koyar,
       paketin ornek.mp3 ve altyazi.srt dosyalarını yeniden kurar, açık kalanları <no>.acik.json'a yazar
+  python3 neon_onar.py kes <konu> <kesim.json>
+      GPU'suz onarım: ünsüz öbeğine giren fazla ünlüyü ("Delvi", "necmindir") ya da gereksiz durağı eldeki adaydan keser;
+      iterasyonlar/<konu>/ altında yeni adaylar kurar, ardından `sec <konu>` çalıştırılır
 
+kesim.json: {"<no>_<parça id>_s1_t<tohum>": {"ana": "<konu>/<aday id>", "at": [[baş, son], ...]}}  saniye; sınırlar kelime_zaman ve
+10 ms'lik enerji dökümüyle bulunur, ünlünün başından sonraki ünsüzün kapanışına kadar alınır.
 v.json: {"<no>:<parça id>": [[["eski", "yeni"], ...], ...]}  her öğe bir okunuş varyantı (değiştirme çiftleri).
 Yalnız yayınlanmamış bölümlerde kullanılır. Sonuçlar deneyler/neon-onarim.tsv'ye eklenir; aynı kelimede tekrar tekrar kazanan
 varyant metin/okunus.tsv'ye kural olarak alınır.
@@ -195,6 +200,34 @@ def yerlestir(no, pid, kaynak):
     shutil.copy(kaynak, y)
 
 
+def kes(a):
+    d = KOK / f"iterasyonlar/{a.konu}"
+    (d / "secilen").mkdir(parents=True, exist_ok=True)
+    k, parcalar = int(0.008 * SR), []  # 8 ms çapraz geçiş
+    for yeni, b in oku(a.kesim).items():
+        konu, ana = b["ana"].split("/")
+        kay = next(p for p in oku(KOK / f"iterasyonlar/{konu}/sonuc.json")["parcalar"] if p["id"] == ana)
+        x = coz(KOK / f"iterasyonlar/{konu}/secilen/{ana}.opus")
+        r = np.linspace(0, 1, k, dtype=np.float32)
+        for bas, son in sorted(b["at"], reverse=True):
+            i, j = int(bas * SR), int(son * SR)
+            x = np.concatenate([x[:i - k], x[i - k:i] * (1 - r) + x[j:j + k] * r, x[j + k:]])
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "libopus",
+                        "-b:a", "96k", str(d / "secilen" / f"{yeni}.opus")], input=x.tobytes(), check=True)
+        # Konuşma tanıma yeniden çalıştırılmaz (GPU ister): ana adayın işaretleri kalır, son sözü sec'te Neon söyler
+        parcalar.append(kay | {"id": yeni, "ana": b["ana"], "sure": round(len(x) / SR, 2)})
+        print(yeni, parcalar[-1]["sure"], "sn")
+    yaz(d / "sonuc.json", {"parcalar": parcalar})
+
+
+def isaret_kalkar(k, kelimeler):
+    """ASR işareti tek dinlemede kalkar mı: işaretli kelime hiç kusurlu duyulmadıysa (önem 1 bile) ve başka kelimede önem ≥ 2
+    yoksa. Başka kelimedeki önem 1 notu sayılmaz: taramada da sayılmıyor, nazımda eski yazım yüzünden hep çıkıyor."""
+    return bool(k.get("duydum")) and not any(
+        b["onem"] >= 2 or any(w in sade(b["kelime"]) or sade(b["kelime"]) in w for w in kelimeler if sade(b["kelime"]))
+        for b in k["kusurlar"])
+
+
 def duyuldu_mu(kayitlar):
     """Kota biterse ya da Neon sesi alamazsa yarım sonuç yazılmaz; yeniden çalıştırınca biten dinlemeler atlanır."""
     n = sum(bool(k.get("duydum")) for k in kayitlar)
@@ -258,15 +291,17 @@ def sec(a):
             duyuldu_mu(yeni)
             son.update({k["id"]: k for k in yeni})
     # Temizi çıkmayan cümlede adayı yalnız ASR kuralı elediyse ("rıtıl" söyleyişi) son sözü yargi'deki gibi Neon söyler:
-    # tek başına üç dinlemenin üçünde de hiç kusur duyulmazsa aday temiz sayılır
+    # tek başına üç dinlemenin üçünde de işaret kalkarsa aday temiz sayılır
+    def isaretli(i):
+        return [sade(w) for w, *_ in adaylar[i].get("yanlis_kelime") or []]
     sorulan = [bul[i] for v in sira.values() if not any(i in son and gecti(i) for i in v)
-               for i in [i for i in v if adaylar[i].get("yanlis_kelime") and ilk[i].get("duydum") and not ilk[i]["kusurlar"]][:1]]
+               for i in [i for i in v if isaretli(i) and isaret_kalkar(ilk[i], isaretli(i))][:1]]
     if sorulan:
         with ThreadPoolExecutor(3) as h:
             turlar = list(h.map(lambda t: tur_kos(sorulan, NEON / f"{a.konu}.yargi{t}.jsonl", t, 0, a.model, 6), range(3)))
         for x in sorulan:
             ks = [k for t in turlar for k in t if k["id"] == x["id"]]
-            if len(ks) == 3 and all(k.get("duydum") and not k["kusurlar"] for k in ks):
+            if len(ks) == 3 and all(isaret_kalkar(k, isaretli(x["id"])) for k in ks):
                 adaylar[x["id"]]["yanlis_kelime"], son[x["id"]] = [], ks[0]
                 print("ASR işareti Neon'la kalktı:", x["id"])
     acik, satirlar = {}, []
@@ -317,9 +352,8 @@ def sec(a):
 
 
 def yargi(a):
-    """Yalnız ASR kuralının işaretlediği cümle GPU'ya gitmeden Neon'a sorulur. Üç ayrı dinlemenin hiçbirinde
-    işaretli kelime kusurlu (önem 1 bile) ve başka bir kelime önemli (önem ≥ 2) kusurlu duyulmazsa işaret kalkar. Başka kelimedeki
-    önem 1 notu sayılmaz: taramada da sayılmıyor, nazımda eski yazım yüzünden hep çıkıyor. Duyulamayan cümle listede kalır."""
+    """Yalnız ASR kuralının işaretlediği cümle GPU'ya gitmeden Neon'a sorulur. Üç ayrı dinlemenin üçünde de isaret_kalkar
+    derse cümle listeden düşer. Duyulamayan cümle listede kalır."""
     no, d = a.no, KOK / f"iterasyonlar/ornek{a.no}"
     liste = kusurlular(no)
     neon = {b["id"] for b in oku(NEON / f"{no}.kesin.json") if max(x["onem"] for x in b["bulgular"]) >= 2}
@@ -328,9 +362,7 @@ def yargi(a):
     temiz = {x["id"] for x in isler}
     with ThreadPoolExecutor(3) as h:
         for ks in h.map(lambda t: tur_kos(isler, NEON / f"{no}.yargi{t}.jsonl", t, 0, a.model, 6), range(3)):
-            temiz &= {k["id"] for k in ks if k.get("duydum") and not any(
-                b["onem"] >= 2 or any(w in sade(b["kelime"]) or sade(b["kelime"]) in w for w in liste[k["id"]] if sade(b["kelime"]))
-                for b in k["kusurlar"])}
+            temiz &= {k["id"] for k in ks if isaret_kalkar(k, liste[k["id"]])}
     for x in isler:
         print(x["id"], ",".join(liste[x["id"]]), "TEMİZ, listeden düştü" if x["id"] in temiz else "kusurlu kalıyor")
     yaz(NEON / f"{no}.acik.json", {i: w for i, w in liste.items() if i not in temiz})
@@ -352,8 +384,11 @@ if __name__ == "__main__":
     s.add_argument("konu")
     s.add_argument("--model", default="gemini-4-neon-medium")
     s.add_argument("--kosut", type=int, default=16)
+    c = alt.add_parser("kes")
+    c.add_argument("konu")
+    c.add_argument("kesim")
     y = alt.add_parser("yargi")
     y.add_argument("no")
     y.add_argument("--model", default="gemini-4-neon-medium")
     a = ap.parse_args()
-    {"paket": paket, "sec": sec, "yargi": yargi}[a.komut](a)
+    {"paket": paket, "sec": sec, "kes": kes, "yargi": yargi}[a.komut](a)
