@@ -360,9 +360,11 @@ def yargi(a):
     okunus = {p["id"]: p["okunus"] for p in oku(d / "sonuc.json")["parcalar"]}
     isler = [{"id": i, "ses": str(next((d / "secilen").glob(i + ".*"))), "okunus": okunus[i]} for i in liste if i not in neon]
     temiz = {x["id"] for x in isler}
-    with ThreadPoolExecutor(3) as h:
-        for ks in h.map(lambda t: tur_kos(isler, NEON / f"{no}.yargi{t}.jsonl", t, 0, a.model, 6), range(3)):
-            temiz &= {k["id"] for k in ks if isaret_kalkar(k, liste[k["id"]])}
+    for t in range(3):  # kota: bir dinlemede kalan cümle sonrakilere gönderilmez
+        kalan = [x for x in isler if x["id"] in temiz]
+        if kalan:
+            ks = tur_kos(kalan, NEON / f"{no}.yargi{t}.jsonl", t, 0, a.model, 12)
+            temiz = {k["id"] for k in ks if k["id"] in temiz and isaret_kalkar(k, liste[k["id"]])}
     for x in isler:
         print(x["id"], ",".join(liste[x["id"]]), "TEMİZ, listeden düştü" if x["id"] in temiz else "kusurlu kalıyor")
     yaz(NEON / f"{no}.acik.json", {i: w for i, w in liste.items() if i not in temiz})
