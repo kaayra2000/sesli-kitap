@@ -4789,3 +4789,82 @@ Dosya: `sadelestirilmis/41-fenn-i-evvel-bab-3-fasl-1-3.md`.
 
 - s. 96’daki solunum ve ışık yansıması cümleleri çok kapalıdır; sadeleştirmede açılarak yazıldı.
 - s. 97’deki “eğim” anlatımı dinlerken zor izlenebilir; İkizler ve Aslan örneği korundu.
+
+## 42 · Fenn-i Evvel, Bâb-ı Sâlis, Fasl-ı Râbi‘ (s. 99–107)
+
+Dosya: `aktarim/42-fenn-i-evvel-bab-3-fasl-4.md`. Kaynak: PDF s. 114–122 (matbu s. 99–107, sayfa + 15; sayfa numaraları görüntüde doğrulandı).
+
+### Kapsam ve yöntem
+
+- **Başlangıç:** s. 99’un sondan ikinci satırında, satır ortasındaki «﴿فصل رابع﴾» başlığı (dn. 1). Aynı satırda Fasl-ı Sâlis (41. bölüm) biter.
+- **Bitiş:** s. 107’deki “temmet” sözü ve altındaki “sâ‘ât-ı cenûbiyye” cedveli (dn. 42–43). Fasl-ı Hâmis s. 108’in (PDF s. 123) başında, «﴿فصل خامس﴾» başlığıyla açılır; 43. bölüme aittir. Görevde s. 99–108 yazıyordu, bölüm s. 107’de biter.
+- Yapı: beş nev‘. Nev‘-i Evvel s. 100–101, Nev‘-i Sânî s. 101–102, Nev‘-i Sâlis s. 102, Nev‘-i Râbi‘ s. 102–103, Nev‘-i Hâmis s. 103’te başlar.
+- **Manzûme:** faslın sonundaki gurre-nâme (yirmi iki beyit; altısı s. 103, on altısı s. 104) ile onun dört anahtar beyti (s. 104) Fasl-ı Râbi‘’e aittir. Metin onu “hâtime-i fasl” diye anar. Sınırda başka manzûme yoktur. Gurre-nâme üç sütundur; satır satır, sağdan sola okundu, sıra kâfiyeyle doğrulandı (dn. 29). Altıncı beytin ikinci mısraı s. 104’ün başındadır, s. 103’e alındı (dn. 30).
+- **Şekil:** s. 100’de üç şekil (gökkuşağı, yansıma, Ay hâlesi). `[Şekil: …]` notuyla verildi, içindeki adlar dn. 5’tedir.
+- **Cedveller:** hepsi `[Tablo: …]` notuyla, bütün hâneleri dipnotta: eyyâm-ı hefte (s. 104, dn. 35), hicret yılları ve medhal-i Âzer (s. 105, dn. 38), sâl ü şuhûr (s. 105, dn. 39), sâ‘ât-ı şimâliyye (s. 106, dn. 41), sâ‘ât-ı cenûbiyye (s. 107, dn. 43). Saat hâneleri “saat.dakika” biçiminde, dakika iki haneli yazıldı.
+- Sayfalar 200 dpi görüntüden örtüşen şeritlerle okundu, cedveller hâne hâne 3–4 kat büyütülerek en az iki kez okundu. Gömülü OCR, model, modern baskılar ve internetteki aktarımlar kullanılmadı.
+
+### Baskı hataları ve notlar
+
+- s. 100 «ماورد» (dn. 3); s. 101 «ظفاره … ضم ظا» (dn. 7), «اوفق» (dn. 9), «زمينده» (dn. 11); s. 102 «كاى» (dn. 16), «بر وقوس» (dn. 17), «ابتدا متساوى» (dn. 18); s. 103 «شهر قمريه» (şuhûr-ı kameriyye), «هجره‌تك» (hicretiñ), «هوالردن» (dn. 29); s. 104 «واز», «وغال» (dn. 36). “Meselâ” kelimesi s. 106’nın sonunda ve s. 107’nin başında iki kez dizilmiştir (dn. 40).
+- **Takvim cedvelleri hesapla sınandı.** Pazar ve kebîse harfleri, on dokuz yıllık sıra ve medhal ayları tutar; birkaç sınır yılında (ör. 1179, 1258) bir günlük fark vardır. Tutmayan hâneler düzeltilmedi, dipnotta gösterildi:
+  - s. 105 üst cedvel: 1176 yerine «١٢٧٦», 1214 yerine «١٢٩٤», 1235 yerine «١١٣٥»; 1189’un sırası 2 (6 olmalı), medhali boş; 26. satırın harfi bozuk (dn. 38).
+  - s. 105 alt cedvel: 2. yıl Kânûn-ı Sânî 2 (25), 6. yıl Mârt 23 (22), 10. yıl Teşrîn-i Evvel 20 (30), 15. yıl Mârt 13 (12), 16. yıl Kânûn-ı Sânî 2 (20), 18. yıl Agustos boş (3) (dn. 39). Ayraç içindekiler beklenen değerlerdir.
+- **Vakit cedvelleri** (s. 106–107) 41 derece enlem için yapılan Güneş hesabıyla sınandı; hânelerin çoğu birkaç dakika farkla tutar. On hâne açık dizgi hatasıdır (dn. 41, 43). Sevr’in sonlarındaki gece sütunu 9–14 dakika kısadır. Burç başlıklarındaki gün sayılarından Seretân, Esed, Mîzân ve ‘Akreb’inki cedvelin kendi ay işaretleriyle uyuşmaz.
+- **Metindeki hesaplar:** burç aylarının (dn. 21) ve Rûmî ayların (dn. 23) gün toplamı 365’tir; 48,5 derece enlemde yatsı vaktinin kalmaması doğrudur (dn. 13). Ay yılı ile Güneş yılı farkı metinde 10 gün 20,5 saat, hesapta 10 gün 21 saat 12 dakikadır (dn. 25). 1154’te Nevruz ile Âşûrâ’nın aynı güne rastlaması yaklaşıktır, arada bir hafta kadar vardır (dn. 26). Burç aylarını veren beyit (31, 31, 32, 31, 31, 31 …) ile s. 106–107 cedvellerinin burç günleri (30, 31, 31, 31, 31, 31 …) ayrıdır; ikisi de 365 eder (dn. 21).
+- **Gurre-nâme kuralı sınandı:** ay harfleri, hâkim harfleri ve 1165–1166 örnekleri tutar (dn. 31–37).
+- Dikkat (sağlık): s. 106–107’deki namaz ve imsâk vakitleri eski ezânî saattir, bugün kullanılmaz (dn. 41). Sağlık bakımından zararlı ya da halkları, kadınları, bir topluluğu aşağılayan yer yoktur.
+- Âyet: En‘âm 6:96’ya işaret (dn. 15). Hadîs yoktur.
+- Aktarılmayanlar: süslü sayfa numaraları ve cedvel süsleri, “TBMM KÜTÜPHANESİ” damgası.
+
+### Sayılar
+
+- Kelime (dipnot, sayfa imi ve Arap harfli ibare hariç): aktarım 3381, sadeleştirme 3451.
+- Dipnot: 43. Başlık: 6. Düz paragraf: 27 (bunların 6’sı şekil ve tablo notu). Manzûme bloğu: 6. Sayfa imi: 9. Metindeki ✱: 10; «…»: 4.
+- `[?]` yoktur. Tahmini okuma: 21 satır (8’i zayıf).
+
+### Tahmini okumalar
+
+| Sayfa | Baskı | Seçilen okuma | Öbür ihtimaller / gerekçe |
+|---|---|---|---|
+| 99–101 | «قرغى», «قراغى» | kırağı | Aynı kelime iki imlâyla yazılmış. |
+| 100 | «ماورد» | Mâverd | Baskı biçimi korundu; Bâverd (Ebîverd) olmalı. Sadeleştirmede düzeltildi. |
+| 100 | birinci şeklin düşey yazısı | yalnız anlamı verildi | **Zayıf.** Puntosu çok küçük. |
+| 100 | ikinci şeklin ayna dâ’iresi | okunamadı | **Zayıf.** “el-Mir’ât” dışındaki bir kelime seçilmiyor. |
+| 101 | «ظفاره», «ضم ظا» | tufâve, zamm-ı tâ | Güneş hâlesinin bilinen adı. |
+| 101 | «اوفق» | ufak | “Evfak” (daha uygun) anlama uymaz. |
+| 101 | «طوپ زمينده» | top-ı zemînden | Karşılaştırma anlatılıyor. |
+| 102 | «حركت كاى» | hareket-i küllî | Aşağıda “hareket-i küll” geçer. |
+| 102 | «بر وقوس اولان» | bir kavs olan | **Zayıf.** Cümle eksik dizilmiş olabilir. |
+| 102 | «ابتدا متساوى» | ebedâ mütesâvî | “İbtidâ” (başta) da okunabilir; aşağıdaki “ebedâ” sözüne göre. |
+| 102 | «معوجه» | mu‘vecce | “Mu‘avvece” de okunabilir; anlam aynı (eğri). |
+| 103 | «فيلفوس» | Filfûs | Filippos’un bozulmuş biçimi. |
+| 103 | «هوالردن» | hevâlardan | Elif düşmüş; “heves” ile söz oyunu. |
+| 103 | «روز شب» | rûz u şeb | Ölçü için “u” eklendi. |
+| 104 | «دوكانى» | dü kânı | **Zayıf.** “Dükkânı” da okunabilir; aynı mısrada “dükânda” var. |
+| 104 | «زين» | zeyn | **Zayıf.** Baş harf ve sayı (7) uyar. |
+| 104 | «واز» | vâr | Baş harf vâv (6); son harfteki nokta fazla. |
+| 104 | «وغال» | visâl | **Zayıf.** En belirsiz okuma; yalnız baş harfi (vâv, 6) ve kâfiyesi kesin. |
+| 104 | eyyâm-ı hefte’nin ilk üç hânesindeki küçük yazı | pazar, pazartesi, salı | **Zayıf.** Bozuk dizilmiş; Farsça günlerin karşılığı olmalı. |
+| 105 | 1. yıl Kânûn-ı Evvel | 7 | **Zayıf.** Rakam bozuk; dizinin gidişine göre. |
+| 106–107 | küçük puntolu ٢ ile ٣ | dizinin gidişine göre | Hesapla denetlendi. |
+
+## 42 · Sadeleştirme
+
+Dosya: `sadelestirilmis/42-fenn-i-evvel-bab-3-fasl-4.md`.
+
+- Başlık `### Dördüncü Fasıl`; altında `#### Birinci Tür` … `#### Beşinci Tür`.
+- Yeni başlıca karşılıklar: subh “tan aydınlığı”, şafak “akşam alacası”, subh-ı kâzib “yalancı tan”, subh-ı sâdık “gerçek tan”, tuman “sis”, şu‘â‘-ı basar “göz ışını”, hareket-i küll “feleklerin günlük hareketi”, sâ‘ât-ı mu‘tedile “eşit saatler”, sâ‘ât-ı mu‘vecce “eğri saatler”, zıll-ı ma‘kûs “ters gölge”.
+- **Özetlenen yerler:** s. 104 (eyyâm-ı hefte), s. 105, s. 106 ve s. 107 cedvelleri. Her biri ne işe yaradığını ve nasıl okunduğunu anlatan birkaç düz cümleyle, birer örnekle verildi; bütün hâneler aktarımdadır. s. 104’teki 1165 örneği ile s. 105’teki 1170 örneği sadeleştirenindir, hesapla denetlendi. s. 100’deki üç şekil üç cümleyle anlatıldı.
+- Dört anahtar beytin “(Beyt-i evvel)” gibi başlıkları, dinleyen ne duyduğunu bilsin diye birer cümleye çevrildi (“Arabi ayların sayılarını veren birinci beyit şudur:”). Harflerin sayı değeri anlam paragrafında birkaç örnekle söylendi, tam dizi dipnottadır.
+- s. 102 ve 103’teki satır içi iki beytin ardından ay uzunlukları sayıyla söylendi. Ay adları bugünkü adlarıyla yazıldı, eski adlar dn. 22’dedir.
+- Düzeltilen yer: s. 100 “Baverd” (dn. 3).
+- Başlık (6), düz paragraf (27), manzume bloğu (6), sayfa imi (9), dipnot (43), ✱ (10) ve «…» (4) aktarımla aynı sıradadır. Altı italik anlam paragrafı bu sayıma girmez.
+- `hazirla.py` 332 parça, 3451 kelime (~27 dk) üretti. Okunuşta Arap harfi, rakam, `s. N`, dipnot imi, ✱, `ˇ`, `[?]`, «» sızıntısı yoktur.
+- Sözlüğe 49 satır eklendi. Yeni genel karar: Karar günlüğü, Mârifetnâme 42.
+
+### Zor yerler (gözden geçirilmeli)
+
+- s. 101’deki üçgen anlatımı (beyazlığın ufuktan önce görünmesi) ve s. 102’deki “burç yayının farkı” cümlesi çok kapalıdır; sadeleştirmede açılarak yazıldı.
+- s. 104’ün manzumesi kural anlatır; şiiri dinlerken izlemek zordur, anlam paragrafı bunun için uzun tutuldu.
+- “Dü kânı bula gör vîrân dükânda” mısraının anlamı kesin değildir; “hazineyi o yıkık dükkânda bulmaya bak” diye verildi.
