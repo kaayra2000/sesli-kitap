@@ -317,8 +317,9 @@ def sec(a):
 
 
 def yargi(a):
-    """Yalnız ASR kuralının işaretlediği cümle GPU'ya gitmeden Neon'a sorulur. Üç ayrı dinlemenin hepsinde o cümlede
-    hiç kusur duyulmazsa (önem 1 bile) işaret kalkar; tek bir dinleme bile kusur duyarsa ya da duyamazsa cümle listede kalır."""
+    """Yalnız ASR kuralının işaretlediği cümle GPU'ya gitmeden Neon'a sorulur. Üç ayrı dinlemenin hiçbirinde
+    işaretli kelime kusurlu (önem 1 bile) ve başka bir kelime önemli (önem ≥ 2) kusurlu duyulmazsa işaret kalkar. Başka kelimedeki
+    önem 1 notu sayılmaz: taramada da sayılmıyor, nazımda eski yazım yüzünden hep çıkıyor. Duyulamayan cümle listede kalır."""
     no, d = a.no, KOK / f"iterasyonlar/ornek{a.no}"
     liste = kusurlular(no)
     neon = {b["id"] for b in oku(NEON / f"{no}.kesin.json") if max(x["onem"] for x in b["bulgular"]) >= 2}
@@ -327,7 +328,9 @@ def yargi(a):
     temiz = {x["id"] for x in isler}
     with ThreadPoolExecutor(3) as h:
         for ks in h.map(lambda t: tur_kos(isler, NEON / f"{no}.yargi{t}.jsonl", t, 0, a.model, 6), range(3)):
-            temiz &= {k["id"] for k in ks if k.get("duydum") and not k["kusurlar"]}
+            temiz &= {k["id"] for k in ks if k.get("duydum") and not any(
+                b["onem"] >= 2 or any(w in sade(b["kelime"]) or sade(b["kelime"]) in w for w in liste[k["id"]] if sade(b["kelime"]))
+                for b in k["kusurlar"])}
     for x in isler:
         print(x["id"], ",".join(liste[x["id"]]), "TEMİZ, listeden düştü" if x["id"] in temiz else "kusurlu kalıyor")
     yaz(NEON / f"{no}.acik.json", {i: w for i, w in liste.items() if i not in temiz})

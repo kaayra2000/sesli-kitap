@@ -134,8 +134,10 @@ def _bloklar(md: str):
                 misralar = [m for m in misralar if not re.fullmatch(r"\[s\. [^\]]+\]", m)]
                 if not misralar:
                     continue
-                misralar = [m if re.search(r"[.!?:;,»]$|\]$", m) else m + "," for m in misralar]
-                cumleler.append(re.sub(r",$", ".", " ".join(misralar)))
+                # Noktalama dipnot iminden önceye konur; yoksa dipnotla biten mısra sonrakine yapışık okunur
+                ayrik = [re.fullmatch(r"(.*?)((?:\s*\[\^[^\]]+\])*)", m).groups() for m in misralar]
+                misralar = [(g if re.search(r"[.!?:;,»\]]$", g) else g + ",") + d for g, d in ayrik]
+                cumleler.append(re.sub(r",((?:\s*\[\^[^\]]+\])*)$", r".\1", " ".join(misralar)))
             yield "paragraf", sayfa, " ".join(cumleler)
         else:
             yield "paragraf", sayfa, " ".join(blok.split())
