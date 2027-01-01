@@ -25,6 +25,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -89,6 +90,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -153,6 +155,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -217,6 +220,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -281,6 +285,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -345,6 +350,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -409,6 +415,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -473,6 +480,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -537,6 +545,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -601,6 +610,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -665,6 +675,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -729,6 +740,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -793,6 +805,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -857,6 +870,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -921,6 +935,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -985,6 +1000,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1049,6 +1065,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1113,6 +1130,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1177,6 +1195,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1241,6 +1260,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1305,6 +1325,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1369,6 +1390,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1433,6 +1455,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1497,6 +1520,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1561,6 +1585,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1625,6 +1650,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1689,6 +1715,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1753,6 +1780,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1817,6 +1845,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1881,6 +1910,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -1945,6 +1975,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2009,6 +2040,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2073,6 +2105,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2137,6 +2170,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2201,6 +2235,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2265,6 +2300,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2329,6 +2365,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2393,6 +2430,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2457,6 +2495,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2521,6 +2560,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2585,6 +2625,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2649,6 +2690,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2713,6 +2755,7 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
@@ -2777,6 +2820,72 @@ Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
 • 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
 • 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
 • 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
+• 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
+• 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
+• 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
+• 3. Fen 1. Bâb 4. Fasıl: Kalbin Hakikati
+• 3. Fen 2. Bâb 1. Fasıl: Az Yemenin Hikmeti
+• 3. Fen 2. Bâb 2. Fasıl: Az Uyumak ve Gece Kalkmak
+• 3. Fen 2. Bâb 3. Fasıl: Susmanın Hikmeti
+• 3. Fen 2. Bâb 4. Fasıl: Yalnızlığın Faydası: Uzlet
+• 3. Fen 2. Bâb 5. Fasıl: Daimî Zikir
+• 3. Fen 2. Bâb 6. Fasıl: Tefekkür ve Kalbin Korunması
+• 3. Fen 3. Bâb 1. Fasıl: Tevekkül ve Rızık
+• 3. Fen 3. Bâb 2. Fasıl: İşini Allah’a Bırakmak
+• 3. Fen 3. Bâb 3. Fasıl: Sabrın Meyvesi
+• 3. Fen 3. Bâb 4. Fasıl: Mevlâm Görelim Neyler: Rıza
+• 3. Fen 4. Bâb 1. Fasıl: Kendini Bilen Rabbini Bilir
+• 3. Fen 4. Bâb 2. Fasıl (1): Allah Sevgisi
+• 3. Fen 4. Bâb 2. Fasıl (2): Sevginin Dereceleri
+• 3. Fen 4. Bâb 2. Fasıl (3): İlahî Aşk
+• 3. Fen 4. Bâb 3. Fasıl: Velilerin Hikmeti
+• 3. Fen 4. Bâb 4. Fasıl: Evliyanın Sırları
+• 3. Fen 4. Bâb 5. Fasıl: Nakşibendî Yolu
+• 3. Fen 5. Bâb 1. Fasıl: Nefsin Yedi Makamı: Emmâre
+• 3. Fen 5. Bâb 2. Fasıl: Kendini Kınayan Nefis
+• 3. Fen 5. Bâb 3. Fasıl: İlham Alan Nefis
+• 3. Fen 5. Bâb 4, 5 ve 6. Fasıl: Huzura Eren Nefis
+• 3. Fen 5. Bâb 7. Fasıl: Kâmil İnsan ve Mürşid
+• 3. Fen 5. Bâb 8. Fasıl (1): Hocam İsmail Fakirullah
+• 3. Fen 5. Bâb 8. Fasıl (2): Bir Velinin Vedası
+• Hâtime 1. ve 2. Fasıl: Güzel Ahlâk ve İnsanlarla Muamele
+• Hâtime 3. Fasıl: Aile ve Komşuluk Adabı
+• Hâtime 4. Fasıl: Dostluk Adabı ve Dilin Âfetleri
+• Hâtimetü'l-Hâtime: Kitabın Sonu: Tevhid ve Münacat
+
+#SesliKitap #Mârifetnâme #ErzurumluİbrahimHakkı #Tasavvuf
+
+---
+
+## Marifetname-42-Gokkusagindan-Takvime
+
+**Başlık:** Mârifetnâme 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime | Sesli Kitap
+
+**Açıklama:**
+
+Erzurumlu İbrâhim Hakkı'nın «Mârifetnâme» adlı eserinden 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime.
+
+Erzurumlu İbrâhim Hakkı (ö. 1194/1780), Tillolu İsmâil Fakîrullah'ın müridi bir Osmanlı mutasavvıfı ve âlimidir. Mârifetnâme'de kâinat, insan ve gönül bilgisini bir arada anlatır. Bu seslendirme, eserin 1330 (1912) İstanbul baskısından aktarılıp sadeleştirilen metne dayanır.
+
+📖 Kaynak ve hazırlık: Metin, eserin 1330 (1912) yılında İstanbul'da Ahmed Kâmil Efendi Matbaası'nda Osmanlı harfleriyle basılan nüshasından hazırlanmıştır. Taranmış nüsha TBMM Kütüphanesi Açık Erişim'dedir: https://acikerisim.tbmm.gov.tr/items/37ceaca9-2499-4d5b-a0df-be6a757513c9 . Sayfalar yapay zekâ yardımıyla doğrudan bu baskıdan Latin harflerine aktarılmış, ardından anlam korunarak bugünkü Türkçeye sadeleştirilmiştir. Hiçbir modern yayının aktarımı veya sadeleştirmesi kullanılmamıştır. Okunması belirsiz kelimeler bağlama göre okunmuş ve listelenmiştir. Aktarım, sadeleştirilmiş metin, sözlük ve belirsiz okumalar listesi: https://github.com/kaayra2000/sesli-kitap/tree/main/kitaplar/marifetname
+
+⚠️ Bu seslendirme yapay zekâ ile üretilmiştir. Ses, bir metinden konuşma sentezi modeliyle (VoxCPM2) oluşturulmuştur, gerçek bir kişinin okuması değildir. Osmanlı Türkçesi ve Arapça kökenli bazı kelimelerin okunuşunda hatalar olabilir. Türkçe altyazı mevcuttur.
+
+Hazırlanan bölümler (oynatma listesinde kitap sırasıyla):
+• Mukaddime 1. Fasıl: Arş'tan Kalem'e Yaratılış
+• Mukaddime 2. ve 3. Fasıl: Cennet ve Gökler
+• Mukaddime 4. Fasıl: Kâf Dağı’ndan Kıyamete
+• 1. Fen 1. Bâb 1. ve 2. Fasıl: Varlığın Düzeni
+• 1. Fen 1. Bâb 3. Fasıl: Osmanlı’da Hesap İlmi
+• 1. Fen 1. Bâb 4. Fasıl: Geometri
+• 1. Fen 2. Bâb 1. Fasıl: Dünya Yuvarlaktır
+• 1. Fen 2. Bâb 2. Fasıl: Burçlar ve Ay’ın Menzilleri
+• 1. Fen 2. Bâb 3, 4 ve 5. Fasıl: Satürn, Jüpiter ve Mars
+• 1. Fen 2. Bâb 6, 7 ve 8. Fasıl: Güneş, Venüs ve Merkür
+• 1. Fen 2. Bâb 9. ve 10. Fasıl: Ay, Tutulmalar ve Yıldızların Tesiri
+• 1. Fen 3. Bâb 1, 2 ve 3. Fasıl: Ateş, Hava ve Rüzgârlar
+• 1. Fen 3. Bâb 4. Fasıl: Gökkuşağından Takvime
 • 3. Fen 1. Bâb 1. Fasıl: İnsan-ı Kâmil, Kur’ân, Sünnet ve Namaz
 • 3. Fen 1. Bâb 2. Fasıl: Dünyanın Hakikati ve Dünya Sevgisini Bırakmak
 • 3. Fen 1. Bâb 3. Fasıl: Gönül: İrfanın Evi
