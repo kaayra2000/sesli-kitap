@@ -115,6 +115,21 @@ def _karsilik(ref: str, hyp: str) -> list[tuple[str, str]]:
     return cikti
 
 
+def bolunen_sayilar(ref: str, whisper: str) -> list[list[str]]:
+    """Sayının ortasındaki yersiz durak: "dokuz yüz doksan | iki bin" okunursa Whisper "990, 2487" ya da "990.2487"
+    yazar. Kelimeler aynı kaldığı için CER bunu görmez. Yalnız hedefte arada noktalama yokken sayılır (deneyler/2026-12-23-neon.md, 38. bölüm)."""
+    h, c = re.sub(r"\s+", " ", ref.lower()), []
+    virgullu = re.finditer(r"(?=(?<![\d.])(\d[\d.]*), (\d[\d.]*))", whisper)
+    noktali = re.finditer(r"(?<!\d)(\d{1,3})\.(\d{4,6})(?!\d)", whisper)
+    for m in [*virgullu, *noktali]:
+        sol, sag = (re.sub(r"\D", "", x) for x in m.groups())
+        if max(len(sol), len(sag)) <= 9:
+            sol, sag = sayi_yazi(int(sol)), sayi_yazi(int(sag))
+            if re.search(rf"\b{sol} {sag}", h):
+                c.append([sol.split()[-1], f"{m.group(1)}, {m.group(2)}", ""])
+    return c
+
+
 def yanlis_kelimeler(ref: str, whisper: str, ctc: str) -> list[list[str]]:
     """İki hakemin de hedeften farklı VE birbirine yakın duyduğu kelimeler: [hedef, whisper, ctc].
 
@@ -127,4 +142,4 @@ def yanlis_kelimeler(ref: str, whisper: str, ctc: str) -> list[list[str]]:
         s, a, b = _sade_kelime(w), _sade_kelime(x), _sade_kelime(y)
         if len(s) >= 3 and w != "ile" and not _ayni(s, a) and not _ayni(s, b) and distance(a, b) <= min(distance(s, a), distance(s, b)):
             c.append([w, x, y])
-    return c
+    return c + bolunen_sayilar(ref, whisper)
