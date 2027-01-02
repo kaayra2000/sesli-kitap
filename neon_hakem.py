@@ -164,6 +164,9 @@ def main():
         isler = json.loads(yol.read_text(encoding="utf-8"))
     # 1. tarama: birleşik kesitler ucuz; 2. doğrulama: yalnız şüpheliler, tek başına
     tarama = tur_kos(isler, cikti, 0, a.saniye, a.model, a.kosut)
+    duyulan = sum(bool(k.get("duydum")) for k in tarama)
+    if duyulan < 0.9 * len(isler):  # kota bitmişse duyulmayanları tek tek sormak boşa çağrıdır
+        raise SystemExit(f"Neon {len(isler)} klibin yalnız {duyulan} tanesini duydu (kota?); doğrulama yapılmadı, sonra yeniden çalıştır")
     supheli = {k["id"] for k in tarama if k.get("kusurlar") or not k.get("duydum")}
     dogrulama = tur_kos([i for i in isler if i["id"] in supheli], cikti, 1, 0, a.model, a.kosut)
     metin, kesin = {i["id"]: i["okunus"] for i in isler}, []
