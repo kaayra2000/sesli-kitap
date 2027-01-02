@@ -13,6 +13,8 @@
 
 kesim.json: {"<no>_<parça id>_s1_t<tohum>": {"ana": "<konu>/<aday id>", "at": [[baş, son], ...]}}  saniye; sınırlar kelime_zaman ve
 10 ms'lik enerji dökümüyle bulunur, ünlünün başından sonraki ünsüzün kapanışına kadar alınır.
+"at" yerine "dilim": [["<konu>/<aday id>", baş, son, kazanç], ...] yazılırsa dilimler uç uca eklenir: aynı paketteki temiz bir
+söyleyiş kusurlu yerin üstüne konur. Ek yeri ünsüz kapanışındaki sessizliğe (ç, k, t, b) denk getirilir.
 v.json: {"<no>:<parça id>": [[["eski", "yeni"], ...], ...]}  her öğe bir okunuş varyantı (değiştirme çiftleri).
 Yalnız yayınlanmamış bölümlerde kullanılır. Sonuçlar deneyler/neon-onarim.tsv'ye eklenir; aynı kelimede tekrar tekrar kazanan
 varyant metin/okunus.tsv'ye kural olarak alınır.
@@ -204,16 +206,30 @@ def kes(a):
     d = KOK / f"iterasyonlar/{a.konu}"
     (d / "secilen").mkdir(parents=True, exist_ok=True)
     k, parcalar = int(0.008 * SR), []  # 8 ms çapraz geçiş
+    r = np.linspace(0, 1, k, dtype=np.float32)
+
+    def ac(yol):
+        konu, ad = yol.split("/")
+        return coz(KOK / f"iterasyonlar/{konu}/secilen/{ad}.opus")
     for yeni, b in oku(a.kesim).items():
         konu, ana = b["ana"].split("/")
         kay = next(p for p in oku(KOK / f"iterasyonlar/{konu}/sonuc.json")["parcalar"] if p["id"] == ana)
-        x = coz(KOK / f"iterasyonlar/{konu}/secilen/{ana}.opus")
-        r = np.linspace(0, 1, k, dtype=np.float32)
-        for bas, son in sorted(b["at"], reverse=True):
-            i, j = int(bas * SR), int(son * SR)
-            x = np.concatenate([x[:i - k], x[i - k:i] * (1 - r) + x[j:j + k] * r, x[j + k:]])
+        dilim, son = b.get("dilim"), 0
+        if not dilim:  # kesilecek aralıkların dışında kalanlar
+            dilim = []
+            for bas, bit in sorted(b["at"]):
+                dilim += [[b["ana"], son, bas]] if bas > 0 else []
+                son = bit
+            dilim.append([b["ana"], son, None])
+        x = None
+        for yol, bas, bit, *kazanc in dilim:
+            s = ac(yol)[int(bas * SR):int(bit * SR) if bit else None] * (kazanc[0] if kazanc else 1)
+            if x is None:
+                x = np.concatenate([s[:k] * r, s[k:]]) if bas else s
+            else:
+                x = np.concatenate([x[:-k], x[-k:] * (1 - r) + s[:k] * r, s[k:]])
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "libopus",
-                        "-b:a", "96k", str(d / "secilen" / f"{yeni}.opus")], input=x.tobytes(), check=True)
+                        "-b:a", "96k", str(d / "secilen" / f"{yeni}.opus")], input=x.astype(np.float32).tobytes(), check=True)
         # Konuşma tanıma yeniden çalıştırılmaz (GPU ister): ana adayın işaretleri kalır, son sözü sec'te Neon söyler
         parcalar.append(kay | {"id": yeni, "ana": b["ana"], "sure": round(len(x) / SR, 2)})
         print(yeni, parcalar[-1]["sure"], "sn")
