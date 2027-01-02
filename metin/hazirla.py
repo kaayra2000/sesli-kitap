@@ -99,6 +99,20 @@ def bloklar(md: str):
         yield tur, sayfa, metin
 
 
+def cumle_sonu(metin: str) -> str:
+    """Düzyazıda ✱ çoğu yerde noktanın yerini tutar: büyük harfle başlayan söz yeni cümledir, virgülle okununca iki cümle
+    yapışıyordu ("seyrettim, Sisin"; Neon: ✱ geçişlerinin 288'de 2'si kusurlu, noktalıların 1757'de 0'ı). Okunmayan Arapça
+    ibare de noktasız cümleyi ardındaki meale bağlıyordu ("denk olur Geceyi"): yüklemden sonra nokta, değilse iki nokta."""
+    im, buyuk = r"(?:\[\^[^\]]+\])*", "A-ZÇĞİÖŞÜÂÎÛ"
+    metin = re.sub(rf"([.!?:;][”’)]*{im})\s*✱\s*", r"\1 ", metin)
+    metin = re.sub(rf"(\w[”’)]*)({im})\s*✱\s*(?=[“(]*[{buyuk}]|«)", r"\1.\2 ", metin)
+
+    def ekle(m: re.Match) -> str:
+        yuklem = re.search(r"(?:[dt][ıiuü]r?|[aeıiuü]r|l[ae]r)$", m.group(1))
+        return m.group(1) + m.group(2) + ("." if yuklem else ":") + m.group(3)
+    return re.sub(rf"(\w+)([”’)]*)({im}\s*«[^»]*[{ARAP}][^»]*»{im}\s*)(?=“[{buyuk}])", ekle, metin)
+
+
 def _bloklar(md: str):
     md = re.sub(r"^---\n.*?\n---\n", "", md, flags=re.S)
     sayfa = 0
@@ -140,7 +154,7 @@ def _bloklar(md: str):
                 cumleler.append(re.sub(r",((?:\s*\[\^[^\]]+\])*)$", r".\1", " ".join(misralar)))
             yield "paragraf", sayfa, " ".join(cumleler)
         else:
-            yield "paragraf", sayfa, " ".join(blok.split())
+            yield "paragraf", sayfa, cumle_sonu(" ".join(blok.split()))
 
 
 def hazirla(md: str, en_cok: int = 28, ayar: dict | None = None, birlestir: bool = False,
